@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:23:49Z",
+ "updated": "2026-11-28T21:56:54Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,9 +24,9 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 6,
+   "waiting": 7,
    "vault_waiting": 1,
-   "posted": 31,
+   "posted": 32,
    "manual": false,
    "off": false,
    "mirror": true,
@@ -45,19 +45,6 @@
      "cover": null,
      "at": "2026-11-30T19:00:00Z",
      "platform": "tiktok"
-    },
-    {
-     "id": "027",
-     "title": "Generic cover letters get ignored instantly. Here are five easy fixes to make your application stand out.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/027_1.jpg"
     },
     {
      "id": "028",
@@ -110,10 +97,34 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/031_1.jpg"
+    },
+    {
+     "id": "032",
+     "title": "Got a job offer but need a few extra days to decide? Here is how to ask for an extension without risking the role.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "question"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/032_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "027",
+     "title": "Generic cover letters get ignored instantly. Here are five easy fixes to make your application stand out.",
+     "date": "2026-11-29",
+     "at": "2026-11-29T19:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-29T19:00:00.000Z, post 6b0b4e1ac2c05b6cf4a5c448)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/027_1.jpg"
+    },
     {
      "id": "026",
      "title": "Job hunting can be exhausting when replies go quiet. Here is how to break the slump and protect your energy.",
@@ -190,17 +201,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/022_1.jpg"
-    },
-    {
-     "id": "vault/20261127-0730-tt-tipreplytorejection",
-     "title": "got rejected? reply with this",
-     "date": "2026-11-27",
-     "at": "2026-11-27T11:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-27T11:00:00.000Z, post 6b082dc67ad5a1071f9ee854)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {
@@ -226,43 +226,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 2 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 4,
-   "vault_waiting": 4,
-   "posted": 13,
+   "waiting": 2,
+   "vault_waiting": 2,
+   "posted": 15,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261129-0730-tt-inboxstorypt5turningitdown",
-     "title": "two offers. here's how i said no to one.",
-     "slides": 5,
-     "tags": {
-      "format": "carousel",
-      "series": "Alex inbox",
-      "hook": "number"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261129-0730-tt-inboxstorypt5turningitdown_1.jpg",
-     "at": "2026-11-29T07:30:00Z",
-     "platform": "tiktok"
-    },
-    {
-     "id": "vault/20261129-1500-tt-memeadvancedexcel",
-     "title": "advanced excel (i can make a cell bold)",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Work memes",
-      "hook": "confession"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-11-29T15:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261130-1100-tt-memecompetitivesalary",
      "title": "very competitive salary",
@@ -296,6 +266,28 @@
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261129-1500-tt-memeadvancedexcel",
+     "title": "advanced excel (i can make a cell bold)",
+     "date": "2026-11-29",
+     "at": "2026-11-29T19:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-29T19:00:00.000Z, post 6b0b4e1c5e276ead9fd870dd)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
+    {
+     "id": "vault/20261129-0730-tt-inboxstorypt5turningitdown",
+     "title": "two offers. here's how i said no to one.",
+     "date": "2026-11-29",
+     "at": "2026-11-29T15:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-29T15:00:00.000Z, post 6b0b4e1b64285fb3373d6c03)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261129-0730-tt-inboxstorypt5turningitdown_1.jpg"
+    },
     {
      "id": "vault/20261128-1900-tt-memequicksync",
      "title": "it is never 15 minutes",
@@ -361,28 +353,6 @@
      "timed": true,
      "by_hand": false,
      "cover": null
-    },
-    {
-     "id": "vault/20261125-1500-tt-memeentrylevel",
-     "title": "entry level, apparently",
-     "date": "2026-11-25",
-     "at": "2026-11-25T19:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-25T19:00:00.000Z, post 6b06333091929194132b5860)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
-    },
-    {
-     "id": "vault/20261125-0730-tt-inboxstorypt3ghosted",
-     "title": "ghosted for 3 weeks. then they wanted a chat.",
-     "date": "2026-11-25",
-     "at": "2026-11-25T15:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-25T15:00:00.000Z, post 6b05b527f031340fefbfd7be)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261125-0730-tt-inboxstorypt3ghosted_1.jpg"
     }
    ],
    "connected": {
@@ -544,43 +514,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 2 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 4,
-   "vault_waiting": 4,
-   "posted": 12,
+   "waiting": 2,
+   "vault_waiting": 2,
+   "posted": 14,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261129-1100-tt-mostsuccessfulpt7nigeria",
-     "title": "the most successful person from every country. part 7: nigeria",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Most Successful",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-11-29T11:00:00Z",
-     "platform": "tiktok"
-    },
-    {
-     "id": "vault/20261129-1900-tt-obsessionlearningtocode",
-     "title": "they said ai would replace him. he kept coding.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Obsession",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-11-29T19:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261130-0730-tt-obsessionthesalesjob",
      "title": "212 calls. 0 deals. then the million pound one.",
@@ -614,6 +554,28 @@
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261129-1900-tt-obsessionlearningtocode",
+     "title": "they said ai would replace him. he kept coding.",
+     "date": "2026-11-29",
+     "at": "2026-11-29T19:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-29T19:00:00.000Z, post 6b0b4e1e6deb644351e13f2e)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
+    {
+     "id": "vault/20261129-1100-tt-mostsuccessfulpt7nigeria",
+     "title": "the most successful person from every country. part 7: nigeria",
+     "date": "2026-11-29",
+     "at": "2026-11-29T15:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-29T15:00:00.000Z, post 6b0b4e1d64285fb3373d6c7f)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261128-1500-tt-mostsuccessfulpt6southafrica",
      "title": "the most successful person from every country. part 6: south africa",
@@ -676,28 +638,6 @@
      "at": "2026-11-26T07:30:00Z",
      "instagram": false,
      "tiktok": "sent (scheduled in Buffer for 2026-11-26T07:30:00.000Z, post 6b06b121281032331e95a936)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
-    },
-    {
-     "id": "vault/20261125-1900-tt-obsessiongraduationday",
-     "title": "they all had a job lined up. he had a question mark.",
-     "date": "2026-11-25",
-     "at": "2026-11-25T19:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-25T19:00:00.000Z, post 6b063332f0b405190acaa56e)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
-    },
-    {
-     "id": "vault/20261125-1100-tt-mostsuccessfulpt3uk",
-     "title": "the most successful person from every country. part 3: the uk",
-     "date": "2026-11-25",
-     "at": "2026-11-25T15:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-25T15:00:00.000Z, post 6b05b52a7c92bc2c3c991472)",
      "timed": true,
      "by_hand": false,
      "cover": null
@@ -986,28 +926,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 4,
-   "vault_waiting": 4,
-   "posted": 27,
+   "waiting": 3,
+   "vault_waiting": 3,
+   "posted": 28,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261129-1500-ig-onetrayroastchicken",
-     "title": "A Sunday roast for under \u00a31.50 a portion, and only one tray to wash.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Budget meals",
-      "hook": "number"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261129-1500-ig-onetrayroastchicken_1.jpg",
-     "at": "2026-11-29T15:00:00Z",
-     "platform": "instagram"
-    },
     {
      "id": "vault/20261130-0730-ig-overnightoats",
      "title": "Make breakfast tonight, eat it tomorrow. Overnight oats for under \u00a31.",
@@ -1056,6 +981,17 @@
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261129-1500-ig-onetrayroastchicken",
+     "title": "A Sunday roast for under \u00a31.50 a portion, and only one tray to wash.",
+     "date": "2026-11-29",
+     "at": "2026-11-29T19:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261129-1500-ig-onetrayroastchicken_1.jpg"
+    },
     {
      "id": "vault/20261129-1100-ig-onepanshakshuka",
      "title": "Brunch for two for less than one caf\u00e9 coffee. One-pan shakshuka.",
@@ -1132,17 +1068,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261127-1500-ig-stickysoygarlicchicken_1.jpg"
-    },
-    {
-     "id": "vault/20261127-0730-ig-microwavejacketpotato",
-     "title": "A proper jacket potato without waiting an hour.",
-     "date": "2026-11-27",
-     "at": "2026-11-27T11:00:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261127-0730-ig-microwavejacketpotato_1.jpg"
     }
    ],
    "connected": {

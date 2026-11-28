@@ -117,6 +117,26 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-11-28T11:00:00.000Z, post 6b098dd0015034238d2fbdad)",
    "planned_at": "2026-11-28T15:00:00Z"
+  },
+  {
+   "post": "vault/20261129-1100-tt-mostsuccessfulpt7nigeria",
+   "date": "2026-11-29",
+   "at": "2026-11-29T15:00:00Z",
+   "media_id": null,
+   "title": "the most successful person from every country. part 7: nigeria",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-11-29T15:00:00.000Z, post 6b0b4e1d64285fb3373d6c7f)",
+   "planned_at": "2026-11-29T11:00:00Z"
+  },
+  {
+   "post": "vault/20261129-1900-tt-obsessionlearningtocode",
+   "date": "2026-11-29",
+   "at": "2026-11-29T19:00:00Z",
+   "media_id": null,
+   "title": "they said ai would replace him. he kept coding.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-11-29T19:00:00.000Z, post 6b0b4e1e6deb644351e13f2e)",
+   "planned_at": "2026-11-29T19:00:00Z"
   }
  ]
 }

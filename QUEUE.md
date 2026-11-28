@@ -4,7 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**6 waiting** (1 from the vault). 31 posted by the system so far.
+**7 waiting** (1 from the vault). 32 posted by the system so far.
 
 ### vault/20261130-1900-tt-tiprealinterviewquestions
 
@@ -16,30 +16,6 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 find the real interview questions before you walk in
 
 #jobsearch #careertips #graduatejobs #interviewtips #cvtips
-```
-
-</details>
-
-### 027
-
-<a href="posts/027_1.jpg"><img src="posts/027_1.jpg" width="110"></a> <a href="posts/027_2.jpg"><img src="posts/027_2.jpg" width="110"></a> <a href="posts/027_3.jpg"><img src="posts/027_3.jpg" width="110"></a> <a href="posts/027_4.jpg"><img src="posts/027_4.jpg" width="110"></a> <a href="posts/027_5.jpg"><img src="posts/027_5.jpg" width="110"></a> <a href="posts/027_6.jpg"><img src="posts/027_6.jpg" width="110"></a> <a href="posts/027_7.jpg"><img src="posts/027_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Generic cover letters get ignored instantly. Here are five easy fixes to make your application stand out.
-
-5 ways to stand out:
-1. Mention a specific project
-2. Link your skills to their need
-3. Ditch the buzzword list
-4. Use their exact terminology
-5. Keep each paragraph focused
-
-Which fix will you try?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #coverletter #coverlettertips #applicationform #jobsearchuk #hackerwei
 ```
 
 </details>
@@ -140,37 +116,57 @@ Save this and follow for a new hack every day.
 
 </details>
 
+### 032
+
+<a href="posts/032_1.jpg"><img src="posts/032_1.jpg" width="110"></a> <a href="posts/032_2.jpg"><img src="posts/032_2.jpg" width="110"></a> <a href="posts/032_3.jpg"><img src="posts/032_3.jpg" width="110"></a> <a href="posts/032_4.jpg"><img src="posts/032_4.jpg" width="110"></a> <a href="posts/032_5.jpg"><img src="posts/032_5.jpg" width="110"></a> <a href="posts/032_6.jpg"><img src="posts/032_6.jpg" width="110"></a> <a href="posts/032_7.jpg"><img src="posts/032_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Got a job offer but need a few extra days to decide? Here is how to ask for an extension without risking the role.
+
+5 steps to extend your deadline:
+1. Express your enthusiasm first
+2. Give a realistic date
+3. Contact other active teams
+4. Frame it around a big decision
+5. Acknowledge the offer early
+
+Which step will you try?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #joboffer #graduatescheme #offerletter #jobsearchuk #hackerwei
+```
+
+</details>
+
+### 033
+
+<a href="posts/033_1.jpg"><img src="posts/033_1.jpg" width="110"></a> <a href="posts/033_2.jpg"><img src="posts/033_2.jpg" width="110"></a> <a href="posts/033_3.jpg"><img src="posts/033_3.jpg" width="110"></a> <a href="posts/033_4.jpg"><img src="posts/033_4.jpg" width="110"></a> <a href="posts/033_5.jpg"><img src="posts/033_5.jpg" width="110"></a> <a href="posts/033_6.jpg"><img src="posts/033_6.jpg" width="110"></a> <a href="posts/033_7.jpg"><img src="posts/033_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Sending cold messages on LinkedIn and getting left on read? Here is how to fix your approach.
+
+5 fixes for cold messages:
+1. Keep your first note short
+2. Ask for a chat, not a job
+3. Mention something specific
+4. Drop the formal corporate tone
+5. Follow up just once
+
+Which fix will you use?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #networking #linkedin #graduatescheme #jobsearchuk #hackerwei
+```
+
+</details>
+
 ## Pirate Wei
 
-**4 waiting** (4 from the vault). 13 posted by the system so far.
-
-### vault/20261129-0730-tt-inboxstorypt5turningitdown
-
-<a href="vault/pirate/20261129-0730-tt-inboxstorypt5turningitdown_1.jpg"><img src="vault/pirate/20261129-0730-tt-inboxstorypt5turningitdown_1.jpg" width="110"></a> <a href="vault/pirate/20261129-0730-tt-inboxstorypt5turningitdown_2.jpg"><img src="vault/pirate/20261129-0730-tt-inboxstorypt5turningitdown_2.jpg" width="110"></a> <a href="vault/pirate/20261129-0730-tt-inboxstorypt5turningitdown_3.jpg"><img src="vault/pirate/20261129-0730-tt-inboxstorypt5turningitdown_3.jpg" width="110"></a> <a href="vault/pirate/20261129-0730-tt-inboxstorypt5turningitdown_4.jpg"><img src="vault/pirate/20261129-0730-tt-inboxstorypt5turningitdown_4.jpg" width="110"></a> <a href="vault/pirate/20261129-0730-tt-inboxstorypt5turningitdown_5.jpg"><img src="vault/pirate/20261129-0730-tt-inboxstorypt5turningitdown_5.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-two offers. here's how i said no to one.
-
-#joboffer #jobsearch #graduatejobs #emails #careeradvice #storytime
-```
-
-</details>
-
-### vault/20261129-1500-tt-memeadvancedexcel
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-advanced excel (i can make a cell bold)
-
-#excel #unemployed #jobsearch #corporatelife #corporatehumor #workhumor #officememes
-```
-
-</details>
+**2 waiting** (2 from the vault). 15 posted by the system so far.
 
 ### vault/20261130-1100-tt-memecompetitivesalary
 
@@ -220,35 +216,7 @@ the unwritten rule of corporate life
 
 ## You Are Unemployed
 
-**4 waiting** (4 from the vault). 12 posted by the system so far.
-
-### vault/20261129-1100-tt-mostsuccessfulpt7nigeria
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-the most successful person from every country. part 7: nigeria
-
-#alikodangote #dangote #success #mentality #discipline #obsession
-```
-
-</details>
-
-### vault/20261129-1900-tt-obsessionlearningtocode
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-they said ai would replace him. he kept coding.
-
-#learntocode #coding #obsession #ego #motivation #mindset #careertok
-```
-
-</details>
+**2 waiting** (2 from the vault). 14 posted by the system so far.
 
 ### vault/20261130-0730-tt-obsessionthesalesjob
 
@@ -358,21 +326,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**4 waiting** (4 from the vault). 27 posted by the system so far.
-
-### vault/20261129-1500-ig-onetrayroastchicken
-
-<a href="vault/chef/20261129-1500-ig-onetrayroastchicken_1.jpg"><img src="vault/chef/20261129-1500-ig-onetrayroastchicken_1.jpg" width="110"></a> <a href="vault/chef/20261129-1500-ig-onetrayroastchicken_2.jpg"><img src="vault/chef/20261129-1500-ig-onetrayroastchicken_2.jpg" width="110"></a> <a href="vault/chef/20261129-1500-ig-onetrayroastchicken_3.jpg"><img src="vault/chef/20261129-1500-ig-onetrayroastchicken_3.jpg" width="110"></a> <a href="vault/chef/20261129-1500-ig-onetrayroastchicken_4.jpg"><img src="vault/chef/20261129-1500-ig-onetrayroastchicken_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-A Sunday roast for under £1.50 a portion, and only one tray to wash.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
+**3 waiting** (3 from the vault). 28 posted by the system so far.
 
 ### vault/20261130-0730-ig-overnightoats
 
