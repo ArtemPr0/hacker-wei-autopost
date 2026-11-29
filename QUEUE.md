@@ -4,55 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**8 waiting** (0 from the vault). 33 posted by the system so far.
-
-### 028
-
-<a href="posts/028_1.jpg"><img src="posts/028_1.jpg" width="110"></a> <a href="posts/028_2.jpg"><img src="posts/028_2.jpg" width="110"></a> <a href="posts/028_3.jpg"><img src="posts/028_3.jpg" width="110"></a> <a href="posts/028_4.jpg"><img src="posts/028_4.jpg" width="110"></a> <a href="posts/028_5.jpg"><img src="posts/028_5.jpg" width="110"></a> <a href="posts/028_6.jpg"><img src="posts/028_6.jpg" width="110"></a> <a href="posts/028_7.jpg"><img src="posts/028_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Stuck because you need experience to get a job? Here is how to count what you already have.
-
-5 ways to count everyday work:
-1. List your society role
-2. Count your part time job
-3. Include group projects
-4. Note tutoring or mentoring
-5. Add volunteering hours
-
-Which number?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #graduatescheme #jobsearchuk #workexperience #graduates #hackerwei
-```
-
-</details>
-
-### 029
-
-<a href="posts/029_1.jpg"><img src="posts/029_1.jpg" width="110"></a> <a href="posts/029_2.jpg"><img src="posts/029_2.jpg" width="110"></a> <a href="posts/029_3.jpg"><img src="posts/029_3.jpg" width="110"></a> <a href="posts/029_4.jpg"><img src="posts/029_4.jpg" width="110"></a> <a href="posts/029_5.jpg"><img src="posts/029_5.jpg" width="110"></a> <a href="posts/029_6.jpg"><img src="posts/029_6.jpg" width="110"></a> <a href="posts/029_7.jpg"><img src="posts/029_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Waiting weeks for a reply that never comes is frustrating. Here is how to follow up politely.
-
-5 ways to chase:
-1. Wait two weeks before you chase
-2. Keep the opening line polite
-3. Ask a simple yes or no question
-4. State your interest in one sentence
-5. Send it mid morning on a tuesday
-
-Which message will you send?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #graduatescheme #jobsearchuk #careerhelp #graduates #hackerwei
-```
-
-</details>
+**6 waiting** (0 from the vault). 35 posted by the system so far.
 
 ### 030
 
@@ -206,21 +158,9 @@ Nothing waiting.
 
 ## The Only Wei
 
-**1 waiting** (1 from the vault). 8 posted by the system so far.
+**0 waiting** (0 from the vault). 9 posted by the system so far.
 
-### vault/20261130-1500-tt-unwrittenrulepromotion
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-the unwritten rule of corporate life
-
-#corporatelife #promotion #careeradvice #worklife #careers
-```
-
-</details>
+Nothing waiting.
 
 ## You Are Unemployed
 
@@ -230,21 +170,9 @@ Nothing waiting.
 
 ## Wei Stories
 
-**1 waiting** (1 from the vault). 8 posted by the system so far.
+**0 waiting** (0 from the vault). 9 posted by the system so far.
 
-### vault/20261130-1100-tt-theothercandidateep4thedeal
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-part 4. they offered you a deal. read clause nine.
-
-#scarystories #officehorror #animation #story #corporatelife #horrorstory
-```
-
-</details>
+Nothing waiting.
 
 ## Pathwei
 
@@ -308,101 +236,21 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**2 waiting** (2 from the vault). 29 posted by the system so far.
+**0 waiting** (0 from the vault). 31 posted by the system so far.
 
-### vault/20261130-1100-ig-tunasweetcornpastasalad
-
-<a href="vault/chef/20261130-1100-ig-tunasweetcornpastasalad_1.jpg"><img src="vault/chef/20261130-1100-ig-tunasweetcornpastasalad_1.jpg" width="110"></a> <a href="vault/chef/20261130-1100-ig-tunasweetcornpastasalad_2.jpg"><img src="vault/chef/20261130-1100-ig-tunasweetcornpastasalad_2.jpg" width="110"></a> <a href="vault/chef/20261130-1100-ig-tunasweetcornpastasalad_3.jpg"><img src="vault/chef/20261130-1100-ig-tunasweetcornpastasalad_3.jpg" width="110"></a> <a href="vault/chef/20261130-1100-ig-tunasweetcornpastasalad_4.jpg"><img src="vault/chef/20261130-1100-ig-tunasweetcornpastasalad_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Two lunches for under £2 in total. Tuna sweetcorn pasta salad.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
-
-### vault/20261130-1900-ig-chickpeacoconutcurry
-
-<a href="vault/chef/20261130-1900-ig-chickpeacoconutcurry_1.jpg"><img src="vault/chef/20261130-1900-ig-chickpeacoconutcurry_1.jpg" width="110"></a> <a href="vault/chef/20261130-1900-ig-chickpeacoconutcurry_2.jpg"><img src="vault/chef/20261130-1900-ig-chickpeacoconutcurry_2.jpg" width="110"></a> <a href="vault/chef/20261130-1900-ig-chickpeacoconutcurry_3.jpg"><img src="vault/chef/20261130-1900-ig-chickpeacoconutcurry_3.jpg" width="110"></a> <a href="vault/chef/20261130-1900-ig-chickpeacoconutcurry_4.jpg"><img src="vault/chef/20261130-1900-ig-chickpeacoconutcurry_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-A creamy curry from the cupboard, under £1 a portion.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
+Nothing waiting.
 
 ## Pathwei App
 
-**1 waiting** (1 from the vault). 2 posted by the system so far.
+**0 waiting** (0 from the vault). 3 posted by the system so far.
 
-### vault/20261130-1900-ig-cvcomparewithyouryear
-
-<a href="vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_1.jpg"><img src="vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_1.jpg" width="110"></a> <a href="vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_2.jpg"><img src="vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_2.jpg" width="110"></a> <a href="vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_3.jpg"><img src="vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_3.jpg" width="110"></a> <a href="vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_4.jpg"><img src="vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_4.jpg" width="110"></a> <a href="vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_5.jpg"><img src="vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_5.jpg" width="110"></a> <a href="vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_6.jpg"><img src="vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_6.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Three checks to run on your CV tonight, and a quicker way to see where you stand on the last slide.
-
-#cvtips #graduatejobs #jobsearch #ukstudents #careeradvice
-```
-
-</details>
+Nothing waiting.
 
 ## Mr Wei
 
-**2 waiting** (2 from the vault). 10 posted by the system so far.
+**0 waiting** (0 from the vault). 12 posted by the system so far.
 
-### vault/20261130-1100-ig-photojobcentre
-
-<a href="vault/mrpathwei/20261130-1100-ig-photojobcentre_1.jpg"><img src="vault/mrpathwei/20261130-1100-ig-photojobcentre_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-back again
-```
-
-</details>
-
-### vault/20261130-1100-li-adviceihavereceived
-
-<a href="vault/mrpathwei/20261130-1100-li-adviceihavereceived_1.jpg"><img src="vault/mrpathwei/20261130-1100-li-adviceihavereceived_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Advice I have received from humans this month:
-
-"Just be yourself."
-I am from another galaxy. They did not mean this.
-
-"Get your foot in the door."
-I tried this at an office in Canary Wharf. Security did not appreciate it.
-
-"Follow your passion."
-My passion is employment.
-
-"It's a numbers game."
-I have sent 94 applications. The numbers are winning.
-
-"Something will come up."
-Something did. It was a survey.
-
-What is the worst job advice you have been given?
-
-Regards,
-Mr Wei
-```
-
-</details>
+Nothing waiting.
 
 ## Pathwei LinkedIn
 

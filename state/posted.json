@@ -313,6 +313,24 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-11-30T07:30:00.000Z, post 6b0c19586bb6589bea74b9d4)",
    "planned_at": "2026-11-30T19:00:00Z"
+  },
+  {
+   "post": "028",
+   "date": "2026-11-30",
+   "at": "2026-11-30T15:00:00Z",
+   "media_id": null,
+   "title": "Stuck because you need experience to get a job? Here is how to count what you already have.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-11-30T15:00:00.000Z, post 6b0c8eb33e3c740122e53ad8)"
+  },
+  {
+   "post": "029",
+   "date": "2026-11-30",
+   "at": "2026-11-30T19:00:00Z",
+   "media_id": null,
+   "title": "Waiting weeks for a reply that never comes is frustrating. Here is how to follow up politely.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-11-30T19:00:00.000Z, post 6b0c8eb429c771e720d67dd6)"
   }
  ]
 }

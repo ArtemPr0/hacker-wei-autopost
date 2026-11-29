@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:24:06Z",
+ "updated": "2026-11-29T20:44:55Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,39 +24,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 8,
+   "waiting": 6,
    "vault_waiting": 0,
-   "posted": 33,
+   "posted": 35,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "028",
-     "title": "Stuck because you need experience to get a job? Here is how to count what you already have.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "question"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/028_1.jpg"
-    },
-    {
-     "id": "029",
-     "title": "Waiting weeks for a reply that never comes is frustrating. Here is how to follow up politely.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/029_1.jpg"
-    },
     {
      "id": "030",
      "title": "Working in a bar or running a uni society counts as real experience. Here is how to write it on your CV.",
@@ -108,10 +82,58 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/033_1.jpg"
+    },
+    {
+     "id": "034",
+     "title": "Watching classmates land job offers while you wait can feel tough. Here is how to handle peer comparison and keep going.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/034_1.jpg"
+    },
+    {
+     "id": "035",
+     "title": "Your uni careers service is free, but most students use it wrong. Here is how to get real value from your next appointment.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/035_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "029",
+     "title": "Waiting weeks for a reply that never comes is frustrating. Here is how to follow up politely.",
+     "date": "2026-11-30",
+     "at": "2026-11-30T19:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-30T19:00:00.000Z, post 6b0c8eb429c771e720d67dd6)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/029_1.jpg"
+    },
+    {
+     "id": "028",
+     "title": "Stuck because you need experience to get a job? Here is how to count what you already have.",
+     "date": "2026-11-30",
+     "at": "2026-11-30T15:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-30T15:00:00.000Z, post 6b0c8eb33e3c740122e53ad8)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/028_1.jpg"
+    },
     {
      "id": "vault/20261130-1900-tt-tiprealinterviewquestions",
      "title": "find the real interview questions before you walk in",
@@ -177,28 +199,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/024_1.jpg"
-    },
-    {
-     "id": "vault/20261128-1100-tt-tipsalaryexpectations",
-     "title": "what to say when they ask for your salary expectations",
-     "date": "2026-11-28",
-     "at": "2026-11-28T07:30:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-28T07:30:00.000Z, post 6b098dcab83ec61257d14203)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
-    },
-    {
-     "id": "023",
-     "title": "University careers fairs can feel chaotic. Here is how to make real connections and land job leads.",
-     "date": "2026-11-27",
-     "at": "2026-11-27T19:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-27T19:00:00.000Z, post 6b08b27fa784564d7d8e3a94)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/023_1.jpg"
     }
    ],
    "connected": {
@@ -342,34 +342,29 @@
    "linkedin": "",
    "per_day": 1,
    "has_writer": false,
-   "active": true,
+   "active": false,
    "paused": false,
    "schedule": "Up to 1 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 1,
-   "vault_waiting": 1,
-   "posted": 8,
+   "waiting": 0,
+   "vault_waiting": 0,
+   "posted": 9,
    "manual": false,
    "off": false,
    "mirror": true,
-   "next": [
+   "next": [],
+   "hand": [],
+   "recent": [
     {
      "id": "vault/20261130-1500-tt-unwrittenrulepromotion",
      "title": "the unwritten rule of corporate life",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Unwritten rules",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
+     "date": "2026-11-30",
      "at": "2026-11-30T15:00:00Z",
-     "platform": "tiktok"
-    }
-   ],
-   "hand": [],
-   "recent": [
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-30T15:00:00.000Z, post 6b0c8eb429c771e720d67e0f)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261129-1100-tt-quotenavalravikant",
      "title": "nobody can compete with you at being you",
@@ -446,17 +441,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261120-0730-tt-carousel-stevemartin-tenyears_1.jpg"
-    },
-    {
-     "id": "001",
-     "title": "\"If a schedule is long, it's wrong. If it's tight, it's right.\" Elon Musk (Starship update talk, 2019)",
-     "date": "2026-11-19",
-     "at": "2026-11-19T16:54:44Z",
-     "instagram": false,
-     "tiktok": "sent (shareNow, Buffer post 6aff29d61bbbe06957e04b8c)",
-     "timed": false,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {
@@ -598,34 +582,29 @@
    "linkedin": "",
    "per_day": 1,
    "has_writer": false,
-   "active": true,
+   "active": false,
    "paused": false,
    "schedule": "Up to 1 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 1,
-   "vault_waiting": 1,
-   "posted": 8,
+   "waiting": 0,
+   "vault_waiting": 0,
+   "posted": 9,
    "manual": false,
    "off": false,
    "mirror": true,
-   "next": [
+   "next": [],
+   "hand": [],
+   "recent": [
     {
      "id": "vault/20261130-1100-tt-theothercandidateep4thedeal",
      "title": "part 4. they offered you a deal. read clause nine.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "The Other Candidate",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-11-30T11:00:00Z",
-     "platform": "tiktok"
-    }
-   ],
-   "hand": [],
-   "recent": [
+     "date": "2026-11-30",
+     "at": "2026-11-30T15:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-30T15:00:00.000Z, post 6b0c8eb6f3fb620256667827)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261129-0730-tt-theothercandidateep3floorfour",
      "title": "part 3. floor four. they've been you for a while.",
@@ -699,17 +678,6 @@
      "at": "2026-11-20T21:30:00Z",
      "instagram": true,
      "tiktok": "sent (scheduled in Buffer for 2026-11-20T21:30:00.000Z, post 6aff7a5e5a09fa1760f3c1a1)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
-    },
-    {
-     "id": "vault/20261120-1830-tt-afterhours-ep1-331",
-     "title": "part 1. nobody should still be in the office at 3:31am",
-     "date": "2026-11-20",
-     "at": "2026-11-20T18:30:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-20T18:30:00.000Z, post 6aff7a5d00b0112893a9b542)",
      "timed": true,
      "by_hand": false,
      "cover": null
@@ -859,49 +827,40 @@
    "linkedin": "",
    "per_day": 3,
    "has_writer": false,
-   "active": true,
+   "active": false,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 2,
-   "vault_waiting": 2,
-   "posted": 29,
+   "waiting": 0,
+   "vault_waiting": 0,
+   "posted": 31,
    "manual": false,
    "off": false,
    "mirror": false,
-   "next": [
-    {
-     "id": "vault/20261130-1100-ig-tunasweetcornpastasalad",
-     "title": "Two lunches for under \u00a32 in total. Tuna sweetcorn pasta salad.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Under \u00a31",
-      "hook": "number"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261130-1100-ig-tunasweetcornpastasalad_1.jpg",
-     "at": "2026-11-30T11:00:00Z",
-     "platform": "instagram"
-    },
+   "next": [],
+   "hand": [],
+   "recent": [
     {
      "id": "vault/20261130-1900-ig-chickpeacoconutcurry",
      "title": "A creamy curry from the cupboard, under \u00a31 a portion.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Under \u00a31",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261130-1900-ig-chickpeacoconutcurry_1.jpg",
+     "date": "2026-11-30",
      "at": "2026-11-30T19:00:00Z",
-     "platform": "instagram"
-    }
-   ],
-   "hand": [],
-   "recent": [
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261130-1900-ig-chickpeacoconutcurry_1.jpg"
+    },
+    {
+     "id": "vault/20261130-1100-ig-tunasweetcornpastasalad",
+     "title": "Two lunches for under \u00a32 in total. Tuna sweetcorn pasta salad.",
+     "date": "2026-11-30",
+     "at": "2026-11-30T15:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261130-1100-ig-tunasweetcornpastasalad_1.jpg"
+    },
     {
      "id": "vault/20261130-0730-ig-overnightoats",
      "title": "Make breakfast tonight, eat it tomorrow. Overnight oats for under \u00a31.",
@@ -967,28 +926,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261128-1500-ig-loadedovennachos_1.jpg"
-    },
-    {
-     "id": "vault/20261128-1100-ig-eggfriedrice",
-     "title": "Fried rice that beats the takeaway, in 10 minutes, for under \u00a31.",
-     "date": "2026-11-28",
-     "at": "2026-11-28T07:30:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261128-1100-ig-eggfriedrice_1.jpg"
-    },
-    {
-     "id": "vault/20261127-1900-ig-cheesypastabake",
-     "title": "Cook once on Friday, eat all weekend. Cheesy pasta bake, under \u00a31.50 a portion.",
-     "date": "2026-11-27",
-     "at": "2026-11-27T19:00:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261127-1900-ig-cheesypastabake_1.jpg"
     }
    ],
    "connected": {
@@ -1009,34 +946,29 @@
    "linkedin": "",
    "per_day": 1,
    "has_writer": false,
-   "active": true,
+   "active": false,
    "paused": false,
    "schedule": "Up to 1 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 1,
-   "vault_waiting": 1,
-   "posted": 2,
+   "waiting": 0,
+   "vault_waiting": 0,
+   "posted": 3,
    "manual": false,
    "off": false,
    "mirror": false,
-   "next": [
+   "next": [],
+   "hand": [],
+   "recent": [
     {
      "id": "vault/20261130-1900-ig-cvcomparewithyouryear",
      "title": "Three checks to run on your CV tonight, and a quicker way to see where you stand on the last slide.",
-     "slides": 6,
-     "tags": {
-      "format": "carousel",
-      "series": "CV fixes",
-      "hook": "question"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_1.jpg",
-     "at": "2026-11-30T19:00:00Z",
-     "platform": "instagram"
-    }
-   ],
-   "hand": [],
-   "recent": [
+     "date": "2026-11-30",
+     "at": "2026-11-30T15:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20261130-1900-ig-cvcomparewithyouryear_1.jpg"
+    },
     {
      "id": "vault/20261127-1500-ig-interviewthisweek",
      "title": "Got the interview? Three things to do this week that most candidates skip, and the shortcut on the last slide.",
@@ -1079,49 +1011,40 @@
    "linkedin": "mr-wei",
    "per_day": 1,
    "has_writer": false,
-   "active": true,
+   "active": false,
    "paused": false,
    "schedule": "Up to 1 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 2,
-   "vault_waiting": 2,
-   "posted": 10,
+   "waiting": 0,
+   "vault_waiting": 0,
+   "posted": 12,
    "manual": false,
    "off": false,
    "mirror": false,
-   "next": [
-    {
-     "id": "vault/20261130-1100-ig-photojobcentre",
-     "title": "back again",
-     "slides": 1,
-     "tags": {
-      "format": "photo",
-      "series": "Mr Wei in London",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261130-1100-ig-photojobcentre_1.jpg",
-     "at": "2026-11-30T11:00:00Z",
-     "platform": "instagram"
-    },
+   "next": [],
+   "hand": [],
+   "recent": [
     {
      "id": "vault/20261130-1100-li-adviceihavereceived",
      "title": "Advice I have received from humans this month:",
-     "slides": 1,
-     "tags": {
-      "format": "photo",
-      "series": "Mr Wei job hunt",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261130-1100-li-adviceihavereceived_1.jpg",
-     "at": "2026-11-30T11:00:00Z",
-     "platform": "linkedin"
-    }
-   ],
-   "hand": [],
-   "recent": [
+     "date": "2026-11-30",
+     "at": "2026-11-30T15:00:00Z",
+     "instagram": false,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261130-1100-li-adviceihavereceived_1.jpg"
+    },
+    {
+     "id": "vault/20261130-1100-ig-photojobcentre",
+     "title": "back again",
+     "date": "2026-11-30",
+     "at": "2026-11-30T15:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261130-1100-ig-photojobcentre_1.jpg"
+    },
     {
      "id": "vault/20261129-1500-ig-photophonebox",
      "title": "no umbrella. no reply either",
@@ -1187,28 +1110,6 @@
      "timed": true,
      "by_hand": false,
      "cover": null
-    },
-    {
-     "id": "vault/20261125-1500-ig-carouselmonday",
-     "title": "monday",
-     "date": "2026-11-25",
-     "at": "2026-11-25T11:00:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261125-1500-ig-carouselmonday_1.jpg"
-    },
-    {
-     "id": "vault/20261125-1100-li-networkingtranslated",
-     "title": "I have now attended 9 networking events.",
-     "date": "2026-11-25",
-     "at": "2026-11-25T11:00:00Z",
-     "instagram": false,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261125-1100-li-networkingtranslated_1.jpg"
     }
    ],
    "connected": {

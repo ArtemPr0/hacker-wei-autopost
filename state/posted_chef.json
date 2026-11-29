@@ -252,6 +252,24 @@
    "title": "Make breakfast tonight, eat it tomorrow. Overnight oats for under \u00a31.",
    "timed": true,
    "planned_at": "2026-11-30T07:30:00Z"
+  },
+  {
+   "post": "vault/20261130-1100-ig-tunasweetcornpastasalad",
+   "date": "2026-11-30",
+   "at": "2026-11-30T15:00:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-11-30T15:00:00.000Z, post 6b0c8eb729c771e720d67e87)",
+   "title": "Two lunches for under \u00a32 in total. Tuna sweetcorn pasta salad.",
+   "timed": true,
+   "planned_at": "2026-11-30T11:00:00Z"
+  },
+  {
+   "post": "vault/20261130-1900-ig-chickpeacoconutcurry",
+   "date": "2026-11-30",
+   "at": "2026-11-30T19:00:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-11-30T19:00:00.000Z, post 6b0c8eb73e3c740122e53ba2)",
+   "title": "A creamy curry from the cupboard, under \u00a31 a portion.",
+   "timed": true,
+   "planned_at": "2026-11-30T19:00:00Z"
   }
  ]
 }
