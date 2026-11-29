@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T21:56:47Z",
+"updated": "2026-11-29T03:07:51Z",
 "days": 90,
 "channels": [
 {
@@ -4371,7 +4371,7 @@
 "brand": "The Only Wei",
 "brand_id": "only",
 "mode": "auto",
-"disconnected": false,
+"disconnected": true,
 "problems": [
 {
 "id": "6b073e5279540b3bd674c1ed",
@@ -5176,7 +5176,7 @@
 "brand": "Pirate Wei",
 "brand_id": "pirate",
 "mode": "auto",
-"disconnected": false,
+"disconnected": true,
 "problems": [
 {
 "id": "6b073e5137bb564f6765916a",
@@ -5754,7 +5754,7 @@
 "brand": "Hacker Wei",
 "brand_id": "hacker",
 "mode": "auto",
-"disconnected": false,
+"disconnected": true,
 "problems": [
 {
 "id": "6b06b11f59ee21d01df61312",
@@ -8896,6 +8896,18 @@
 ],
 "errors": [],
 "alerts": [
+{
+"kind": "disconnected",
+"channel": "The Only Wei Instagram (@weigradjobs)"
+},
+{
+"kind": "disconnected",
+"channel": "Pirate Wei Instagram (@pirate.wei)"
+},
+{
+"kind": "disconnected",
+"channel": "Hacker Wei Instagram (@hacker.weii)"
+},
 {
 "kind": "failed",
 "channel": "Chef Wei Instagram (@cheff.wei)",
