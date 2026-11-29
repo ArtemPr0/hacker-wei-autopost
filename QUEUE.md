@@ -4,21 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**7 waiting** (1 from the vault). 32 posted by the system so far.
-
-### vault/20261130-1900-tt-tiprealinterviewquestions
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-find the real interview questions before you walk in
-
-#jobsearch #careertips #graduatejobs #interviewtips #cvtips
-```
-
-</details>
+**8 waiting** (0 from the vault). 33 posted by the system so far.
 
 ### 028
 
@@ -164,37 +150,59 @@ Save this and follow for a new hack every day.
 
 </details>
 
+### 034
+
+<a href="posts/034_1.jpg"><img src="posts/034_1.jpg" width="110"></a> <a href="posts/034_2.jpg"><img src="posts/034_2.jpg" width="110"></a> <a href="posts/034_3.jpg"><img src="posts/034_3.jpg" width="110"></a> <a href="posts/034_4.jpg"><img src="posts/034_4.jpg" width="110"></a> <a href="posts/034_5.jpg"><img src="posts/034_5.jpg" width="110"></a> <a href="posts/034_6.jpg"><img src="posts/034_6.jpg" width="110"></a> <a href="posts/034_7.jpg"><img src="posts/034_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Watching classmates land job offers while you wait can feel tough. Here is how to handle peer comparison and keep going.
+
+5 ways to stay on track:
+1. Mute trigger accounts
+2. Remember the timeline gap
+3. Track your own progress
+4. Focus on your control list
+5. Celebrate small milestones
+
+Which hack will you try?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #jobsearchuk #graduatescheme #peerpressure #motivation #hackerwei
+```
+
+</details>
+
+### 035
+
+<a href="posts/035_1.jpg"><img src="posts/035_1.jpg" width="110"></a> <a href="posts/035_2.jpg"><img src="posts/035_2.jpg" width="110"></a> <a href="posts/035_3.jpg"><img src="posts/035_3.jpg" width="110"></a> <a href="posts/035_4.jpg"><img src="posts/035_4.jpg" width="110"></a> <a href="posts/035_5.jpg"><img src="posts/035_5.jpg" width="110"></a> <a href="posts/035_6.jpg"><img src="posts/035_6.jpg" width="110"></a> <a href="posts/035_7.jpg"><img src="posts/035_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Your uni careers service is free, but most students use it wrong. Here is how to get real value from your next appointment.
+
+5 ways to get better advice:
+1. Bring a specific job advert
+2. Book a mock interview slot
+3. Ask for alumni introductions
+4. Go beyond basic CV checks
+5. Use support after graduating
+
+Which hack will you try?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #unicareers #careersservice #cvadvice #mockinterview #hackerwei
+```
+
+</details>
+
 ## Pirate Wei
 
-**2 waiting** (2 from the vault). 15 posted by the system so far.
+**0 waiting** (0 from the vault). 17 posted by the system so far.
 
-### vault/20261130-1100-tt-memecompetitivesalary
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-very competitive salary
-
-#salary #unemployed #jobsearch #corporatelife #corporatehumor #workhumor #officememes
-```
-
-</details>
-
-### vault/20261130-1900-tt-memereplyall
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-reply all. goodbye.
-
-#unemployed #jobsearch #corporatelife #corporatehumor #workhumor #officememes
-```
-
-</details>
+Nothing waiting.
 
 ## The Only Wei
 
@@ -216,35 +224,9 @@ the unwritten rule of corporate life
 
 ## You Are Unemployed
 
-**2 waiting** (2 from the vault). 14 posted by the system so far.
+**0 waiting** (0 from the vault). 16 posted by the system so far.
 
-### vault/20261130-0730-tt-obsessionthesalesjob
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-212 calls. 0 deals. then the million pound one.
-
-#sales #salesjob #obsession #ego #motivation #mindset #careertok
-```
-
-</details>
-
-### vault/20261130-1500-tt-mostsuccessfulpt8japan
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-the most successful person from every country. part 8: japan
-
-#masayoshison #softbank #success #mentality #discipline #obsession
-```
-
-</details>
+Nothing waiting.
 
 ## Wei Stories
 
@@ -326,21 +308,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**3 waiting** (3 from the vault). 28 posted by the system so far.
-
-### vault/20261130-0730-ig-overnightoats
-
-<a href="vault/chef/20261130-0730-ig-overnightoats_1.jpg"><img src="vault/chef/20261130-0730-ig-overnightoats_1.jpg" width="110"></a> <a href="vault/chef/20261130-0730-ig-overnightoats_2.jpg"><img src="vault/chef/20261130-0730-ig-overnightoats_2.jpg" width="110"></a> <a href="vault/chef/20261130-0730-ig-overnightoats_3.jpg"><img src="vault/chef/20261130-0730-ig-overnightoats_3.jpg" width="110"></a> <a href="vault/chef/20261130-0730-ig-overnightoats_4.jpg"><img src="vault/chef/20261130-0730-ig-overnightoats_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Make breakfast tonight, eat it tomorrow. Overnight oats for under £1.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
+**2 waiting** (2 from the vault). 29 posted by the system so far.
 
 ### vault/20261130-1100-ig-tunasweetcornpastasalad
 

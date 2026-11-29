@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:07:58Z",
+ "updated": "2026-11-29T12:24:06Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,28 +24,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 7,
-   "vault_waiting": 1,
-   "posted": 32,
+   "waiting": 8,
+   "vault_waiting": 0,
+   "posted": 33,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261130-1900-tt-tiprealinterviewquestions",
-     "title": "find the real interview questions before you walk in",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Hacker tips",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-11-30T19:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "028",
      "title": "Stuck because you need experience to get a job? Here is how to count what you already have.",
@@ -110,10 +95,34 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/032_1.jpg"
+    },
+    {
+     "id": "033",
+     "title": "Sending cold messages on LinkedIn and getting left on read? Here is how to fix your approach.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "question"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/033_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261130-1900-tt-tiprealinterviewquestions",
+     "title": "find the real interview questions before you walk in",
+     "date": "2026-11-30",
+     "at": "2026-11-30T07:30:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-30T07:30:00.000Z, post 6b0c19586bb6589bea74b9d4)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "027",
      "title": "Generic cover letters get ignored instantly. Here are five easy fixes to make your application stand out.",
@@ -190,17 +199,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/023_1.jpg"
-    },
-    {
-     "id": "022",
-     "title": "Waiting for news after an interview or application? Here is how to chase a recruiter without sounding pushy.",
-     "date": "2026-11-27",
-     "at": "2026-11-27T15:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-27T15:00:00.000Z, post 6b08b27fa784564d7d8e3a59)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/022_1.jpg"
     }
    ],
    "connected": {
@@ -223,49 +221,40 @@
    "linkedin": "",
    "per_day": 2,
    "has_writer": false,
-   "active": true,
+   "active": false,
    "paused": false,
    "schedule": "Up to 2 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 2,
-   "vault_waiting": 2,
-   "posted": 15,
+   "waiting": 0,
+   "vault_waiting": 0,
+   "posted": 17,
    "manual": false,
    "off": false,
    "mirror": true,
-   "next": [
-    {
-     "id": "vault/20261130-1100-tt-memecompetitivesalary",
-     "title": "very competitive salary",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Work memes",
-      "hook": "pov"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-11-30T11:00:00Z",
-     "platform": "tiktok"
-    },
+   "next": [],
+   "hand": [],
+   "recent": [
     {
      "id": "vault/20261130-1900-tt-memereplyall",
      "title": "reply all. goodbye.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Work memes",
-      "hook": "pov"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-11-30T19:00:00Z",
-     "platform": "tiktok"
-    }
-   ],
-   "hand": [],
-   "recent": [
+     "date": "2026-11-30",
+     "at": "2026-11-30T11:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-30T11:00:00.000Z, post 6b0c1959c0909a51061782d5)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
+    {
+     "id": "vault/20261130-1100-tt-memecompetitivesalary",
+     "title": "very competitive salary",
+     "date": "2026-11-30",
+     "at": "2026-11-30T07:30:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-30T07:30:00.000Z, post 6b0c1959ddde5ee10f2559f2)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261129-1500-tt-memeadvancedexcel",
      "title": "advanced excel (i can make a cell bold)",
@@ -331,28 +320,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261127-0730-tt-inboxstorypt4thequestion_1.jpg"
-    },
-    {
-     "id": "vault/20261126-1900-tt-memeanyquestions",
-     "title": "every interview. every time.",
-     "date": "2026-11-26",
-     "at": "2026-11-26T11:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-26T11:00:00.000Z, post 6b073e501dafb303591f9470)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
-    },
-    {
-     "id": "vault/20261126-1100-tt-memewellbeintouch",
-     "title": "still waiting. they said they'd be in touch.",
-     "date": "2026-11-26",
-     "at": "2026-11-26T07:30:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-26T07:30:00.000Z, post 6b06b1204b4ef1d2ba653afe)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {
@@ -511,49 +478,40 @@
    "linkedin": "",
    "per_day": 2,
    "has_writer": false,
-   "active": true,
+   "active": false,
    "paused": false,
    "schedule": "Up to 2 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 2,
-   "vault_waiting": 2,
-   "posted": 14,
+   "waiting": 0,
+   "vault_waiting": 0,
+   "posted": 16,
    "manual": false,
    "off": false,
    "mirror": false,
-   "next": [
-    {
-     "id": "vault/20261130-0730-tt-obsessionthesalesjob",
-     "title": "212 calls. 0 deals. then the million pound one.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Obsession",
-      "hook": "number"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-11-30T07:30:00Z",
-     "platform": "tiktok"
-    },
+   "next": [],
+   "hand": [],
+   "recent": [
     {
      "id": "vault/20261130-1500-tt-mostsuccessfulpt8japan",
      "title": "the most successful person from every country. part 8: japan",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Most Successful",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-11-30T15:00:00Z",
-     "platform": "tiktok"
-    }
-   ],
-   "hand": [],
-   "recent": [
+     "date": "2026-11-30",
+     "at": "2026-11-30T11:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-30T11:00:00.000Z, post 6b0c195c6bb6589bea74bb99)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
+    {
+     "id": "vault/20261130-0730-tt-obsessionthesalesjob",
+     "title": "212 calls. 0 deals. then the million pound one.",
+     "date": "2026-11-30",
+     "at": "2026-11-30T07:30:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-11-30T07:30:00.000Z, post 6b0c195bd3271b9fa21ba378)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261129-1900-tt-obsessionlearningtocode",
      "title": "they said ai would replace him. he kept coding.",
@@ -616,28 +574,6 @@
      "at": "2026-11-27T15:00:00Z",
      "instagram": false,
      "tiktok": "sent (scheduled in Buffer for 2026-11-27T15:00:00.000Z, post 6b08b284a30b64e55ea1d323)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
-    },
-    {
-     "id": "vault/20261126-1500-tt-mostsuccessfulpt4china",
-     "title": "the most successful person from every country. part 4: china",
-     "date": "2026-11-26",
-     "at": "2026-11-26T11:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-26T11:00:00.000Z, post 6b073e5437bb564f67659418)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
-    },
-    {
-     "id": "vault/20261126-0730-tt-obsessiontheinternship",
-     "title": "no return offer. then they asked him back.",
-     "date": "2026-11-26",
-     "at": "2026-11-26T07:30:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-26T07:30:00.000Z, post 6b06b121281032331e95a936)",
      "timed": true,
      "by_hand": false,
      "cover": null
@@ -926,28 +862,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 3,
-   "vault_waiting": 3,
-   "posted": 28,
+   "waiting": 2,
+   "vault_waiting": 2,
+   "posted": 29,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261130-0730-ig-overnightoats",
-     "title": "Make breakfast tonight, eat it tomorrow. Overnight oats for under \u00a31.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Under \u00a31",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261130-0730-ig-overnightoats_1.jpg",
-     "at": "2026-11-30T07:30:00Z",
-     "platform": "instagram"
-    },
     {
      "id": "vault/20261130-1100-ig-tunasweetcornpastasalad",
      "title": "Two lunches for under \u00a32 in total. Tuna sweetcorn pasta salad.",
@@ -981,6 +902,17 @@
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261130-0730-ig-overnightoats",
+     "title": "Make breakfast tonight, eat it tomorrow. Overnight oats for under \u00a31.",
+     "date": "2026-11-30",
+     "at": "2026-11-30T07:30:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261130-0730-ig-overnightoats_1.jpg"
+    },
     {
      "id": "vault/20261129-1500-ig-onetrayroastchicken",
      "title": "A Sunday roast for under \u00a31.50 a portion, and only one tray to wash.",
@@ -1057,17 +989,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261127-1900-ig-cheesypastabake_1.jpg"
-    },
-    {
-     "id": "vault/20261127-1500-ig-stickysoygarlicchicken",
-     "title": "Fakeaway Friday: sticky soy garlic chicken in 20 minutes.",
-     "date": "2026-11-27",
-     "at": "2026-11-27T15:00:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261127-1500-ig-stickysoygarlicchicken_1.jpg"
     }
    ],
    "connected": {
