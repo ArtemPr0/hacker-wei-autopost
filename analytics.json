@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T20:44:42Z",
+"updated": "2026-11-30T02:47:32Z",
 "days": 90,
 "channels": [
 {
@@ -3368,28 +3368,6 @@
 "fmt": "",
 "series": "",
 "hook": "",
-"tagged": false
-},
-{
-"id": "6b0a3b7e8bcc012bcc7694bc",
-"at": "2026-08-31T20:49:09.000Z",
-"text": "you can keep it buddy",
-"link": "https://www.tiktok.com/@pathwei_ai/video/7680300641578650902?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-"thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b0a3b7e8bcc012bcc7694bc_thumbnail.jpg",
-"metrics": {
-"reactions": 61,
-"comments": 3,
-"engagementRate": 8.63,
-"views": 765,
-"shares": 2,
-"reach": 721,
-"totalTimeWatched": 61.65,
-"averageTimeWatched": 4.29
-},
-"metrics_at": "2026-11-28T02:25:02.083Z",
-"fmt": "video",
-"series": "",
-"hook": "statement",
 "tagged": false
 }
 ]
@@ -7427,28 +7405,6 @@
 "series": "",
 "hook": "statement",
 "tagged": false
-},
-{
-"id": "6b007614c406c308499d5cac",
-"at": "2026-08-31T16:00:57.000Z",
-"text": "Elon Musk has said the same thing for over a decade. He does not hire on credentials.",
-"link": "https://www.instagram.com/p/Dctd6jtCnTu/",
-"thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b006f8c04a139d78050b7f3/6b007611ece6dfde5f3474a2/6b007614c406c308499d5cac_thumbnail.jpg",
-"metrics": {
-"reactions": 11,
-"comments": 0,
-"engagementRate": 8.22,
-"views": 408,
-"shares": 0,
-"saves": 0,
-"follows": 0,
-"reach": 146
-},
-"metrics_at": "2026-11-29T15:40:45.356Z",
-"fmt": "carousel",
-"series": "",
-"hook": "statement",
-"tagged": false
 }
 ]
 },
@@ -9117,51 +9073,6 @@
 "reach": 26
 },
 "metrics_at": "2026-11-29T17:54:42.212Z",
-"fmt": "carousel",
-"series": "",
-"hook": "statement",
-"tagged": false
-},
-{
-"id": "6b00874f8413e93f5e7362df",
-"at": "2026-08-31T19:41:42.000Z",
-"text": "Always with these questions",
-"link": "https://www.instagram.com/reel/Dct3FsVx-z3/",
-"thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b008581eb618d8d2ca363b4/6b00874eece6dfde5f357891/6b00874f8413e93f5e7362df_thumbnail.jpg",
-"metrics": {
-"reactions": 12,
-"comments": 0,
-"engagementRate": 8.93,
-"views": 250,
-"shares": 1,
-"saves": 0,
-"totalTimeWatched": 50.56,
-"averageTimeWatched": 15.8,
-"reach": 168
-},
-"metrics_at": "2026-11-29T17:54:42.240Z",
-"fmt": "video",
-"series": "",
-"hook": "statement",
-"tagged": false
-},
-{
-"id": "6b00874f8413e93f5e7362bd",
-"at": "2026-08-31T16:41:56.000Z",
-"text": "Elon Musk has repeatedly said he doesn’t hire based on credentials. So what does he actually look for?",
-"link": "https://www.instagram.com/p/DctimrsF1Df/",
-"thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b008581eb618d8d2ca363b4/6b00874eece6dfde5f357891/6b00874f8413e93f5e7362bd_thumbnail.jpg",
-"metrics": {
-"reactions": 5,
-"comments": 0,
-"engagementRate": 28.57,
-"views": 58,
-"shares": 0,
-"saves": 0,
-"follows": 0,
-"reach": 21
-},
-"metrics_at": "2026-11-29T17:54:42.242Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
