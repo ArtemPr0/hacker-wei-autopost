@@ -4,31 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**6 waiting** (0 from the vault). 35 posted by the system so far.
-
-### 030
-
-<a href="posts/030_1.jpg"><img src="posts/030_1.jpg" width="110"></a> <a href="posts/030_2.jpg"><img src="posts/030_2.jpg" width="110"></a> <a href="posts/030_3.jpg"><img src="posts/030_3.jpg" width="110"></a> <a href="posts/030_4.jpg"><img src="posts/030_4.jpg" width="110"></a> <a href="posts/030_5.jpg"><img src="posts/030_5.jpg" width="110"></a> <a href="posts/030_6.jpg"><img src="posts/030_6.jpg" width="110"></a> <a href="posts/030_7.jpg"><img src="posts/030_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Working in a bar or running a uni society counts as real experience. Here is how to write it on your CV.
-
-5 ways to reframe student roles:
-1. Swap job duties for impact
-2. Name the tools you used
-3. Highlight money and budgets
-4. Show leadership in small tasks
-5. Group similar roles together
-
-Which hack will you use?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #cvtips #parttimejob #unisociety #studentcv #hackerwei
-```
-
-</details>
+**5 waiting** (0 from the vault). 36 posted by the system so far.
 
 ### 031
 

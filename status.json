@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:47:44Z",
+ "updated": "2026-11-30T14:04:47Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,26 +24,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 6,
+   "waiting": 5,
    "vault_waiting": 0,
-   "posted": 35,
+   "posted": 36,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "030",
-     "title": "Working in a bar or running a uni society counts as real experience. Here is how to write it on your CV.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/030_1.jpg"
-    },
     {
      "id": "031",
      "title": "The opening question in an interview sets the tone. Here is a simple structure to introduce yourself with confidence.",
@@ -112,6 +99,17 @@
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "030",
+     "title": "Working in a bar or running a uni society counts as real experience. Here is how to write it on your CV.",
+     "date": "2026-12-01",
+     "at": "2026-12-01T11:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-01T11:00:00.000Z, post 6b0d8270859bea0553155004)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/030_1.jpg"
+    },
     {
      "id": "029",
      "title": "Waiting weeks for a reply that never comes is frustrating. Here is how to follow up politely.",
@@ -188,17 +186,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/025_1.jpg"
-    },
-    {
-     "id": "024",
-     "title": "Numerical reasoning tests catch out hundreds of applicants every year. Here is how to pass the timed maths stage.",
-     "date": "2026-11-28",
-     "at": "2026-11-28T11:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-28T11:00:00.000Z, post 6b098dcbb83ec61257d1429f)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/024_1.jpg"
     }
    ],
    "connected": {
