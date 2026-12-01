@@ -4,55 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**5 waiting** (0 from the vault). 36 posted by the system so far.
-
-### 031
-
-<a href="posts/031_1.jpg"><img src="posts/031_1.jpg" width="110"></a> <a href="posts/031_2.jpg"><img src="posts/031_2.jpg" width="110"></a> <a href="posts/031_3.jpg"><img src="posts/031_3.jpg" width="110"></a> <a href="posts/031_4.jpg"><img src="posts/031_4.jpg" width="110"></a> <a href="posts/031_5.jpg"><img src="posts/031_5.jpg" width="110"></a> <a href="posts/031_6.jpg"><img src="posts/031_6.jpg" width="110"></a> <a href="posts/031_7.jpg"><img src="posts/031_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-The opening question in an interview sets the tone. Here is a simple structure to introduce yourself with confidence.
-
-5 steps to start your interview:
-1. Focus on the present first
-2. Highlight two key achievements
-3. Connect your past to this role
-4. End with your future goal
-5. Keep the pitch under two minutes
-
-Which step will you use?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #interviewtips #interviewprep #graduatescheme #jobinterview #hackerwei
-```
-
-</details>
-
-### 032
-
-<a href="posts/032_1.jpg"><img src="posts/032_1.jpg" width="110"></a> <a href="posts/032_2.jpg"><img src="posts/032_2.jpg" width="110"></a> <a href="posts/032_3.jpg"><img src="posts/032_3.jpg" width="110"></a> <a href="posts/032_4.jpg"><img src="posts/032_4.jpg" width="110"></a> <a href="posts/032_5.jpg"><img src="posts/032_5.jpg" width="110"></a> <a href="posts/032_6.jpg"><img src="posts/032_6.jpg" width="110"></a> <a href="posts/032_7.jpg"><img src="posts/032_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Got a job offer but need a few extra days to decide? Here is how to ask for an extension without risking the role.
-
-5 steps to extend your deadline:
-1. Express your enthusiasm first
-2. Give a realistic date
-3. Contact other active teams
-4. Frame it around a big decision
-5. Acknowledge the offer early
-
-Which step will you try?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #joboffer #graduatescheme #offerletter #jobsearchuk #hackerwei
-```
-
-</details>
+**5 waiting** (0 from the vault). 38 posted by the system so far.
 
 ### 033
 
@@ -122,6 +74,54 @@ Which hack will you try?
 Save this and follow for a new hack every day.
 
 #ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #unicareers #careersservice #cvadvice #mockinterview #hackerwei
+```
+
+</details>
+
+### 036
+
+<a href="posts/036_1.jpg"><img src="posts/036_1.jpg" width="110"></a> <a href="posts/036_2.jpg"><img src="posts/036_2.jpg" width="110"></a> <a href="posts/036_3.jpg"><img src="posts/036_3.jpg" width="110"></a> <a href="posts/036_4.jpg"><img src="posts/036_4.jpg" width="110"></a> <a href="posts/036_5.jpg"><img src="posts/036_5.jpg" width="110"></a> <a href="posts/036_6.jpg"><img src="posts/036_6.jpg" width="110"></a> <a href="posts/036_7.jpg"><img src="posts/036_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+The lunch break at an assessment centre is not off the record. Here is how to handle the informal moments.
+
+5 ways to handle AC lunch breaks:
+1. Treat breaks as informal tests
+2. Ask current grads real questions
+3. Pick easy lunch food
+4. Include quieter candidates
+5. Avoid talking about the tasks
+
+Which hack will you use?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #assessmentcentre #gradscheme #acprep #interviewtips #hackerwei
+```
+
+</details>
+
+### 037
+
+<a href="posts/037_1.jpg"><img src="posts/037_1.jpg" width="110"></a> <a href="posts/037_2.jpg"><img src="posts/037_2.jpg" width="110"></a> <a href="posts/037_3.jpg"><img src="posts/037_3.jpg" width="110"></a> <a href="posts/037_4.jpg"><img src="posts/037_4.jpg" width="110"></a> <a href="posts/037_5.jpg"><img src="posts/037_5.jpg" width="110"></a> <a href="posts/037_6.jpg"><img src="posts/037_6.jpg" width="110"></a> <a href="posts/037_7.jpg"><img src="posts/037_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Turning an internship into a graduate job takes more than just doing the work. Here is how to secure your return offer.
+
+5 moves to secure a return offer:
+1. Set goals in your first week
+2. Log your achievements daily
+3. Book a mid-point feedback chat
+4. Meet people outside your team
+5. Deliver a clean final hand-over
+
+Which move will you try?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #internshipuk #returnoffer #placementscheme #internshiptips #hackerwei
 ```
 
 </details>

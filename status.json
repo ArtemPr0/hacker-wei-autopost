@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:04:47Z",
+ "updated": "2026-12-01T04:56:27Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -26,37 +26,11 @@
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
    "waiting": 5,
    "vault_waiting": 0,
-   "posted": 36,
+   "posted": 38,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "031",
-     "title": "The opening question in an interview sets the tone. Here is a simple structure to introduce yourself with confidence.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/031_1.jpg"
-    },
-    {
-     "id": "032",
-     "title": "Got a job offer but need a few extra days to decide? Here is how to ask for an extension without risking the role.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "question"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/032_1.jpg"
-    },
     {
      "id": "033",
      "title": "Sending cold messages on LinkedIn and getting left on read? Here is how to fix your approach.",
@@ -95,10 +69,58 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/035_1.jpg"
+    },
+    {
+     "id": "036",
+     "title": "The lunch break at an assessment centre is not off the record. Here is how to handle the informal moments.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/036_1.jpg"
+    },
+    {
+     "id": "037",
+     "title": "Turning an internship into a graduate job takes more than just doing the work. Here is how to secure your return offer.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/037_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "032",
+     "title": "Got a job offer but need a few extra days to decide? Here is how to ask for an extension without risking the role.",
+     "date": "2026-12-01",
+     "at": "2026-12-01T19:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-01T19:00:00.000Z, post 6b0e5374d9c179bf3553fd14)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/032_1.jpg"
+    },
+    {
+     "id": "031",
+     "title": "The opening question in an interview sets the tone. Here is a simple structure to introduce yourself with confidence.",
+     "date": "2026-12-01",
+     "at": "2026-12-01T15:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-01T15:00:00.000Z, post 6b0e5373ea667602cb8a7697)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/031_1.jpg"
+    },
     {
      "id": "030",
      "title": "Working in a bar or running a uni society counts as real experience. Here is how to write it on your CV.",
@@ -164,28 +186,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/026_1.jpg"
-    },
-    {
-     "id": "vault/20261129-1500-tt-tipadvertwords",
-     "title": "use the advert's exact words on your cv",
-     "date": "2026-11-29",
-     "at": "2026-11-29T07:30:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-29T07:30:00.000Z, post 6b0ae3e9be536564e437862e)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
-    },
-    {
-     "id": "025",
-     "title": "Do not wait until probation to remember what you accomplished. Here is how to track your wins from day one.",
-     "date": "2026-11-28",
-     "at": "2026-11-28T15:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-28T15:00:00.000Z, post 6b0a09cfeada83daa6a5a222)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/025_1.jpg"
     }
    ],
    "connected": {
