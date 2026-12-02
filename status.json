@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:10:16Z",
+ "updated": "2026-12-02T21:50:47Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,52 +24,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 4,
+   "waiting": 3,
    "vault_waiting": 0,
-   "posted": 41,
+   "posted": 44,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "036",
-     "title": "The lunch break at an assessment centre is not off the record. Here is how to handle the informal moments.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/036_1.jpg"
-    },
-    {
-     "id": "037",
-     "title": "Turning an internship into a graduate job takes more than just doing the work. Here is how to secure your return offer.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/037_1.jpg"
-    },
-    {
-     "id": "038",
-     "title": "Getting a job offer is great until onboarding delays your start date. Here is how to prepare your papers early.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/038_1.jpg"
-    },
     {
      "id": "039",
      "title": "Starting your first job can feel overwhelming. Here is how to set healthy boundaries and protect your energy.",
@@ -82,10 +43,69 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/039_1.jpg"
+    },
+    {
+     "id": "040",
+     "title": "Applying for every graduate scheme you see leads to burnout. Here is how to stop and pivot toward what you actually want.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/040_1.jpg"
+    },
+    {
+     "id": "041",
+     "title": "Your email is the first formal impression you make. Keep it simple, clear and confident to stand out for the right reasons.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/041_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "038",
+     "title": "Getting a job offer is great until onboarding delays your start date. Here is how to prepare your papers early.",
+     "date": "2026-12-03",
+     "at": "2026-12-03T19:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-03T19:00:00.000Z, post 6b1092a7db5c55cc6afd6845)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/038_1.jpg"
+    },
+    {
+     "id": "037",
+     "title": "Turning an internship into a graduate job takes more than just doing the work. Here is how to secure your return offer.",
+     "date": "2026-12-03",
+     "at": "2026-12-03T11:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-03T11:00:00.000Z, post 6b1092a636b5ba7dbfecf7c6)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/037_1.jpg"
+    },
+    {
+     "id": "036",
+     "title": "The lunch break at an assessment centre is not off the record. Here is how to handle the informal moments.",
+     "date": "2026-12-03",
+     "at": "2026-12-03T07:30:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-03T07:30:00.000Z, post 6b1092a5db5c55cc6afd6772)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/036_1.jpg"
+    },
     {
      "id": "035",
      "title": "Your uni careers service is free, but most students use it wrong. Here is how to get real value from your next appointment.",
@@ -140,39 +160,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/031_1.jpg"
-    },
-    {
-     "id": "030",
-     "title": "Working in a bar or running a uni society counts as real experience. Here is how to write it on your CV.",
-     "date": "2026-12-01",
-     "at": "2026-12-01T11:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-01T11:00:00.000Z, post 6b0d8270859bea0553155004)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/030_1.jpg"
-    },
-    {
-     "id": "029",
-     "title": "Waiting weeks for a reply that never comes is frustrating. Here is how to follow up politely.",
-     "date": "2026-11-30",
-     "at": "2026-11-30T19:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-30T19:00:00.000Z, post 6b0c8eb429c771e720d67dd6)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/029_1.jpg"
-    },
-    {
-     "id": "028",
-     "title": "Stuck because you need experience to get a job? Here is how to count what you already have.",
-     "date": "2026-11-30",
-     "at": "2026-11-30T15:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-30T15:00:00.000Z, post 6b0c8eb33e3c740122e53ad8)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/028_1.jpg"
     }
    ],
    "connected": {

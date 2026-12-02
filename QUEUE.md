@@ -4,79 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**4 waiting** (0 from the vault). 41 posted by the system so far.
-
-### 036
-
-<a href="posts/036_1.jpg"><img src="posts/036_1.jpg" width="110"></a> <a href="posts/036_2.jpg"><img src="posts/036_2.jpg" width="110"></a> <a href="posts/036_3.jpg"><img src="posts/036_3.jpg" width="110"></a> <a href="posts/036_4.jpg"><img src="posts/036_4.jpg" width="110"></a> <a href="posts/036_5.jpg"><img src="posts/036_5.jpg" width="110"></a> <a href="posts/036_6.jpg"><img src="posts/036_6.jpg" width="110"></a> <a href="posts/036_7.jpg"><img src="posts/036_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-The lunch break at an assessment centre is not off the record. Here is how to handle the informal moments.
-
-5 ways to handle AC lunch breaks:
-1. Treat breaks as informal tests
-2. Ask current grads real questions
-3. Pick easy lunch food
-4. Include quieter candidates
-5. Avoid talking about the tasks
-
-Which hack will you use?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #assessmentcentre #gradscheme #acprep #interviewtips #hackerwei
-```
-
-</details>
-
-### 037
-
-<a href="posts/037_1.jpg"><img src="posts/037_1.jpg" width="110"></a> <a href="posts/037_2.jpg"><img src="posts/037_2.jpg" width="110"></a> <a href="posts/037_3.jpg"><img src="posts/037_3.jpg" width="110"></a> <a href="posts/037_4.jpg"><img src="posts/037_4.jpg" width="110"></a> <a href="posts/037_5.jpg"><img src="posts/037_5.jpg" width="110"></a> <a href="posts/037_6.jpg"><img src="posts/037_6.jpg" width="110"></a> <a href="posts/037_7.jpg"><img src="posts/037_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Turning an internship into a graduate job takes more than just doing the work. Here is how to secure your return offer.
-
-5 moves to secure a return offer:
-1. Set goals in your first week
-2. Log your achievements daily
-3. Book a mid-point feedback chat
-4. Meet people outside your team
-5. Deliver a clean final hand-over
-
-Which move will you try?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #internshipuk #returnoffer #placementscheme #internshiptips #hackerwei
-```
-
-</details>
-
-### 038
-
-<a href="posts/038_1.jpg"><img src="posts/038_1.jpg" width="110"></a> <a href="posts/038_2.jpg"><img src="posts/038_2.jpg" width="110"></a> <a href="posts/038_3.jpg"><img src="posts/038_3.jpg" width="110"></a> <a href="posts/038_4.jpg"><img src="posts/038_4.jpg" width="110"></a> <a href="posts/038_5.jpg"><img src="posts/038_5.jpg" width="110"></a> <a href="posts/038_6.jpg"><img src="posts/038_6.jpg" width="110"></a> <a href="posts/038_7.jpg"><img src="posts/038_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Getting a job offer is great until onboarding delays your start date. Here is how to prepare your papers early.
-
-5 fixes to speed it up:
-1. Locate your original passport
-2. Ask two referees in advance
-3. Gather recent proof of address
-4. Save your degree transcript
-5. Check your full address history
-
-Which fix do you need?
-Save this and follow for a new hack every day.
-
-#ukgraduates #graduatejobs #ukstudents #careeradvice #jobhunting #righttowork #onboarding #references #joboffer #hackerwei
-```
-
-</details>
+**3 waiting** (0 from the vault). 44 posted by the system so far.
 
 ### 039
 
@@ -98,6 +26,54 @@ Which move will you try?
 Save this and follow for a new hack every day.
 
 #ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #firstjob #worklifebalance #graduatescheme #worktips #hackerwei
+```
+
+</details>
+
+### 040
+
+<a href="posts/040_1.jpg"><img src="posts/040_1.jpg" width="110"></a> <a href="posts/040_2.jpg"><img src="posts/040_2.jpg" width="110"></a> <a href="posts/040_3.jpg"><img src="posts/040_3.jpg" width="110"></a> <a href="posts/040_4.jpg"><img src="posts/040_4.jpg" width="110"></a> <a href="posts/040_5.jpg"><img src="posts/040_5.jpg" width="110"></a> <a href="posts/040_6.jpg"><img src="posts/040_6.jpg" width="110"></a> <a href="posts/040_7.jpg"><img src="posts/040_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Applying for every graduate scheme you see leads to burnout. Here is how to stop and pivot toward what you actually want.
+
+5 ways to course correct:
+1. Audit your last five applications
+2. Sort your skills, not titles
+3. Block out one day to rethink
+4. Look at the problems they solve
+5. Start a side project today
+
+Which step will you take?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #graduatescheme #graduatelife #jobsearchuk #careerpivot #hackerwei
+```
+
+</details>
+
+### 041
+
+<a href="posts/041_1.jpg"><img src="posts/041_1.jpg" width="110"></a> <a href="posts/041_2.jpg"><img src="posts/041_2.jpg" width="110"></a> <a href="posts/041_3.jpg"><img src="posts/041_3.jpg" width="110"></a> <a href="posts/041_4.jpg"><img src="posts/041_4.jpg" width="110"></a> <a href="posts/041_5.jpg"><img src="posts/041_5.jpg" width="110"></a> <a href="posts/041_6.jpg"><img src="posts/041_6.jpg" width="110"></a> <a href="posts/041_7.jpg"><img src="posts/041_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Your email is the first formal impression you make. Keep it simple, clear and confident to stand out for the right reasons.
+
+5 edits for your messages:
+1. Write a clear subject line
+2. Keep the opening friendly
+3. State your purpose early
+4. Cut the polite fluff
+5. Check your contact details
+
+Which number will you try?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #emailtips #graduatescheme #professionalism #jobhunting #hackerwei
 ```
 
 </details>
