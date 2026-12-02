@@ -4,79 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**5 waiting** (0 from the vault). 38 posted by the system so far.
-
-### 033
-
-<a href="posts/033_1.jpg"><img src="posts/033_1.jpg" width="110"></a> <a href="posts/033_2.jpg"><img src="posts/033_2.jpg" width="110"></a> <a href="posts/033_3.jpg"><img src="posts/033_3.jpg" width="110"></a> <a href="posts/033_4.jpg"><img src="posts/033_4.jpg" width="110"></a> <a href="posts/033_5.jpg"><img src="posts/033_5.jpg" width="110"></a> <a href="posts/033_6.jpg"><img src="posts/033_6.jpg" width="110"></a> <a href="posts/033_7.jpg"><img src="posts/033_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Sending cold messages on LinkedIn and getting left on read? Here is how to fix your approach.
-
-5 fixes for cold messages:
-1. Keep your first note short
-2. Ask for a chat, not a job
-3. Mention something specific
-4. Drop the formal corporate tone
-5. Follow up just once
-
-Which fix will you use?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #networking #linkedin #graduatescheme #jobsearchuk #hackerwei
-```
-
-</details>
-
-### 034
-
-<a href="posts/034_1.jpg"><img src="posts/034_1.jpg" width="110"></a> <a href="posts/034_2.jpg"><img src="posts/034_2.jpg" width="110"></a> <a href="posts/034_3.jpg"><img src="posts/034_3.jpg" width="110"></a> <a href="posts/034_4.jpg"><img src="posts/034_4.jpg" width="110"></a> <a href="posts/034_5.jpg"><img src="posts/034_5.jpg" width="110"></a> <a href="posts/034_6.jpg"><img src="posts/034_6.jpg" width="110"></a> <a href="posts/034_7.jpg"><img src="posts/034_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Watching classmates land job offers while you wait can feel tough. Here is how to handle peer comparison and keep going.
-
-5 ways to stay on track:
-1. Mute trigger accounts
-2. Remember the timeline gap
-3. Track your own progress
-4. Focus on your control list
-5. Celebrate small milestones
-
-Which hack will you try?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #jobsearchuk #graduatescheme #peerpressure #motivation #hackerwei
-```
-
-</details>
-
-### 035
-
-<a href="posts/035_1.jpg"><img src="posts/035_1.jpg" width="110"></a> <a href="posts/035_2.jpg"><img src="posts/035_2.jpg" width="110"></a> <a href="posts/035_3.jpg"><img src="posts/035_3.jpg" width="110"></a> <a href="posts/035_4.jpg"><img src="posts/035_4.jpg" width="110"></a> <a href="posts/035_5.jpg"><img src="posts/035_5.jpg" width="110"></a> <a href="posts/035_6.jpg"><img src="posts/035_6.jpg" width="110"></a> <a href="posts/035_7.jpg"><img src="posts/035_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Your uni careers service is free, but most students use it wrong. Here is how to get real value from your next appointment.
-
-5 ways to get better advice:
-1. Bring a specific job advert
-2. Book a mock interview slot
-3. Ask for alumni introductions
-4. Go beyond basic CV checks
-5. Use support after graduating
-
-Which hack will you try?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #unicareers #careersservice #cvadvice #mockinterview #hackerwei
-```
-
-</details>
+**4 waiting** (0 from the vault). 41 posted by the system so far.
 
 ### 036
 
@@ -122,6 +50,54 @@ Which move will you try?
 Save this and follow for a new hack every day.
 
 #ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #internshipuk #returnoffer #placementscheme #internshiptips #hackerwei
+```
+
+</details>
+
+### 038
+
+<a href="posts/038_1.jpg"><img src="posts/038_1.jpg" width="110"></a> <a href="posts/038_2.jpg"><img src="posts/038_2.jpg" width="110"></a> <a href="posts/038_3.jpg"><img src="posts/038_3.jpg" width="110"></a> <a href="posts/038_4.jpg"><img src="posts/038_4.jpg" width="110"></a> <a href="posts/038_5.jpg"><img src="posts/038_5.jpg" width="110"></a> <a href="posts/038_6.jpg"><img src="posts/038_6.jpg" width="110"></a> <a href="posts/038_7.jpg"><img src="posts/038_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Getting a job offer is great until onboarding delays your start date. Here is how to prepare your papers early.
+
+5 fixes to speed it up:
+1. Locate your original passport
+2. Ask two referees in advance
+3. Gather recent proof of address
+4. Save your degree transcript
+5. Check your full address history
+
+Which fix do you need?
+Save this and follow for a new hack every day.
+
+#ukgraduates #graduatejobs #ukstudents #careeradvice #jobhunting #righttowork #onboarding #references #joboffer #hackerwei
+```
+
+</details>
+
+### 039
+
+<a href="posts/039_1.jpg"><img src="posts/039_1.jpg" width="110"></a> <a href="posts/039_2.jpg"><img src="posts/039_2.jpg" width="110"></a> <a href="posts/039_3.jpg"><img src="posts/039_3.jpg" width="110"></a> <a href="posts/039_4.jpg"><img src="posts/039_4.jpg" width="110"></a> <a href="posts/039_5.jpg"><img src="posts/039_5.jpg" width="110"></a> <a href="posts/039_6.jpg"><img src="posts/039_6.jpg" width="110"></a> <a href="posts/039_7.jpg"><img src="posts/039_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Starting your first job can feel overwhelming. Here is how to set healthy boundaries and protect your energy.
+
+5 ways to manage your workload:
+1. Clarify your top tasks
+2. Block focus time on calendar
+3. Confirm deadline expectations
+4. Log your extra hours
+5. Disconnect after work
+
+Which move will you try?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #firstjob #worklifebalance #graduatescheme #worktips #hackerwei
 ```
 
 </details>
