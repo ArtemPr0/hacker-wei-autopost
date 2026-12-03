@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:50:47Z",
+ "updated": "2026-12-03T21:44:05Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,16 +24,16 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 3,
+   "waiting": 2,
    "vault_waiting": 0,
-   "posted": 44,
+   "posted": 47,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
     {
-     "id": "039",
-     "title": "Starting your first job can feel overwhelming. Here is how to set healthy boundaries and protect your energy.",
+     "id": "042",
+     "title": "Applying for jobs without a tracker is chaos waiting to happen. Set this up in ten minutes.",
      "slides": 7,
      "tags": {
       "format": "carousel",
@@ -42,11 +42,11 @@
      },
      "video": false,
      "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/039_1.jpg"
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/042_1.jpg"
     },
     {
-     "id": "040",
-     "title": "Applying for every graduate scheme you see leads to burnout. Here is how to stop and pivot toward what you actually want.",
+     "id": "043",
+     "title": "Stop writing that you want to apply because they are a market leader. Here is how to actually answer why you want to work there.",
      "slides": 7,
      "tags": {
       "format": "carousel",
@@ -55,24 +55,44 @@
      },
      "video": false,
      "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/040_1.jpg"
-    },
-    {
-     "id": "041",
-     "title": "Your email is the first formal impression you make. Keep it simple, clear and confident to stand out for the right reasons.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/041_1.jpg"
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/043_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "041",
+     "title": "Your email is the first formal impression you make. Keep it simple, clear and confident to stand out for the right reasons.",
+     "date": "2026-12-04",
+     "at": "2026-12-04T19:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-04T19:00:00.000Z, post 6b11e29a5deb31a3695c2c5a)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/041_1.jpg"
+    },
+    {
+     "id": "040",
+     "title": "Applying for every graduate scheme you see leads to burnout. Here is how to stop and pivot toward what you actually want.",
+     "date": "2026-12-04",
+     "at": "2026-12-04T15:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-04T15:00:00.000Z, post 6b11e299830883ba95e15cda)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/040_1.jpg"
+    },
+    {
+     "id": "039",
+     "title": "Starting your first job can feel overwhelming. Here is how to set healthy boundaries and protect your energy.",
+     "date": "2026-12-04",
+     "at": "2026-12-04T07:30:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-04T07:30:00.000Z, post 6b11e2995deb31a3695c2c05)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/039_1.jpg"
+    },
     {
      "id": "038",
      "title": "Getting a job offer is great until onboarding delays your start date. Here is how to prepare your papers early.",
@@ -127,39 +147,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/034_1.jpg"
-    },
-    {
-     "id": "033",
-     "title": "Sending cold messages on LinkedIn and getting left on read? Here is how to fix your approach.",
-     "date": "2026-12-02",
-     "at": "2026-12-02T07:30:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-02T07:30:00.000Z, post 6b0f61d8667b9591ecf41817)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/033_1.jpg"
-    },
-    {
-     "id": "032",
-     "title": "Got a job offer but need a few extra days to decide? Here is how to ask for an extension without risking the role.",
-     "date": "2026-12-01",
-     "at": "2026-12-01T19:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-01T19:00:00.000Z, post 6b0e5374d9c179bf3553fd14)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/032_1.jpg"
-    },
-    {
-     "id": "031",
-     "title": "The opening question in an interview sets the tone. Here is a simple structure to introduce yourself with confidence.",
-     "date": "2026-12-01",
-     "at": "2026-12-01T15:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-01T15:00:00.000Z, post 6b0e5373ea667602cb8a7697)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/031_1.jpg"
     }
    ],
    "connected": {

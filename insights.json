@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T05:18:05Z",
+ "updated": "2026-12-03T21:43:59Z",
  "days": 28,
  "min_posts": 5,
  "windows": [
@@ -14,18 +14,18 @@
    "brand_id": "only",
    "service": "tiktok",
    "handle": "the.only.wei",
-   "posts": 41,
+   "posts": 36,
    "format": {
     "status": "testing",
     "groups": [
      {
       "value": "carousel",
-      "median": 304,
-      "posts": 3
+      "median": 340,
+      "posts": 4
      },
      {
       "value": "video",
-      "median": 170,
+      "median": 227,
       "posts": 27
      }
     ]
@@ -34,40 +34,50 @@
     "status": "testing",
     "groups": [
      {
-      "value": "07:30",
-      "median": 300,
-      "posts": 2
-     },
-     {
-      "value": "19:00",
-      "median": 184,
-      "posts": 9
-     },
-     {
       "value": "15:00",
-      "median": 90,
+      "median": 512,
       "posts": 2
      },
      {
       "value": "11:00",
-      "median": 4,
+      "median": 344,
       "posts": 2
+     },
+     {
+      "value": "07:30",
+      "median": 300,
+      "posts": 3
+     },
+     {
+      "value": "19:00",
+      "median": 234,
+      "posts": 8
      }
     ]
    },
    "hook": {
     "status": "known",
     "best": {
-     "value": "question",
-     "median": 189,
-     "posts": 9
+     "value": "statement",
+     "median": 294,
+     "posts": 20
     },
     "runner_up": {
-     "value": "statement",
-     "median": 180,
-     "posts": 22
+     "value": "question",
+     "median": 184,
+     "posts": 8
     },
     "groups": [
+     {
+      "value": "number",
+      "median": 300,
+      "posts": 1
+     },
+     {
+      "value": "statement",
+      "median": 294,
+      "posts": 20
+     },
      {
       "value": "confession",
       "median": 236,
@@ -75,13 +85,8 @@
      },
      {
       "value": "question",
-      "median": 189,
-      "posts": 9
-     },
-     {
-      "value": "statement",
-      "median": 180,
-      "posts": 22
+      "median": 184,
+      "posts": 8
      }
     ]
    },
@@ -89,13 +94,23 @@
     "status": "testing",
     "groups": [
      {
+      "value": "Unwritten rules",
+      "median": 692,
+      "posts": 1
+     },
+     {
       "value": "Real quotes",
-      "median": 382,
+      "median": 377,
+      "posts": 5
+     },
+     {
+      "value": "UK jobs news",
+      "median": 300,
       "posts": 1
      },
      {
       "value": "Steve Martin",
-      "median": 282,
+      "median": 283,
       "posts": 1
      }
     ]
@@ -106,44 +121,64 @@
    "brand_id": "hacker",
    "service": "tiktok",
    "handle": "hacker.wei",
-   "posts": 27,
+   "posts": 48,
    "format": {
-    "status": "testing",
+    "status": "known",
+    "best": {
+     "value": "video",
+     "median": 636,
+     "posts": 10
+    },
+    "runner_up": {
+     "value": "carousel",
+     "median": 1,
+     "posts": 30
+    },
     "groups": [
      {
       "value": "video",
-      "median": 622,
-      "posts": 4
+      "median": 636,
+      "posts": 10
      },
      {
       "value": "carousel",
-      "median": 12,
-      "posts": 15
+      "median": 1,
+      "posts": 30
      }
     ]
    },
    "window": {
-    "status": "testing",
+    "status": "known",
+    "best": {
+     "value": "07:30",
+     "median": 596,
+     "posts": 9
+    },
+    "runner_up": {
+     "value": "11:00",
+     "median": 243,
+     "posts": 7
+    },
     "groups": [
      {
-      "value": "11:00",
-      "median": 622,
-      "posts": 2
+      "value": "07:30",
+      "median": 596,
+      "posts": 9
      },
      {
-      "value": "15:00",
-      "median": 450,
-      "posts": 2
+      "value": "11:00",
+      "median": 243,
+      "posts": 7
      },
      {
       "value": "19:00",
-      "median": 32,
-      "posts": 8
+      "median": 7,
+      "posts": 14
      },
      {
-      "value": "07:30",
-      "median": 0,
-      "posts": 4
+      "value": "15:00",
+      "median": 1,
+      "posts": 7
      }
     ]
    },
@@ -151,49 +186,59 @@
     "status": "known",
     "best": {
      "value": "number",
-     "median": 113,
-     "posts": 5
+     "median": 211,
+     "posts": 7
     },
     "runner_up": {
      "value": "statement",
-     "median": 32,
-     "posts": 20
+     "median": 12,
+     "posts": 35
     },
     "groups": [
      {
-      "value": "question",
-      "median": 117,
-      "posts": 2
-     },
-     {
       "value": "number",
-      "median": 113,
-      "posts": 5
+      "median": 211,
+      "posts": 7
      },
      {
       "value": "statement",
-      "median": 32,
-      "posts": 20
+      "median": 12,
+      "posts": 35
+     },
+     {
+      "value": "question",
+      "median": 2,
+      "posts": 6
      }
     ]
    },
    "series": {
-    "status": "testing",
+    "status": "known",
+    "best": {
+     "value": "Hacker tips",
+     "median": 630,
+     "posts": 7
+    },
+    "runner_up": {
+     "value": "Job hacks",
+     "median": 1,
+     "posts": 28
+    },
     "groups": [
      {
       "value": "Cv",
-      "median": 679,
+      "median": 681,
       "posts": 1
      },
      {
       "value": "Hacker tips",
-      "median": 589,
-      "posts": 1
+      "median": 630,
+      "posts": 7
      },
      {
       "value": "Job hacks",
-      "median": 3,
-      "posts": 13
+      "median": 1,
+      "posts": 28
      }
     ]
    }
@@ -203,14 +248,14 @@
    "brand_id": "unemployed",
    "service": "tiktok",
    "handle": "yourareunemployed",
-   "posts": 11,
+   "posts": 21,
    "format": {
     "status": "testing",
     "groups": [
      {
       "value": "video",
-      "median": 172,
-      "posts": 11
+      "median": 0,
+      "posts": 21
      }
     ]
    },
@@ -218,24 +263,24 @@
     "status": "testing",
     "groups": [
      {
-      "value": "15:00",
-      "median": 287,
-      "posts": 2
-     },
-     {
       "value": "11:00",
       "median": 0,
-      "posts": 1
+      "posts": 4
      },
      {
       "value": "07:30",
       "median": 0,
-      "posts": 2
+      "posts": 5
      },
      {
       "value": "19:00",
       "median": 0,
-      "posts": 1
+      "posts": 4
+     },
+     {
+      "value": "15:00",
+      "median": 0,
+      "posts": 4
      }
     ]
    },
@@ -244,28 +289,43 @@
     "groups": [
      {
       "value": "question",
-      "median": 256,
-      "posts": 4
+      "median": 323,
+      "posts": 3
      },
      {
       "value": "statement",
-      "median": 170,
-      "posts": 7
+      "median": 0,
+      "posts": 16
+     },
+     {
+      "value": "number",
+      "median": 0,
+      "posts": 2
      }
     ]
    },
    "series": {
-    "status": "testing",
+    "status": "known",
+    "best": {
+     "value": "Most Successful",
+     "median": 0,
+     "posts": 8
+    },
+    "runner_up": {
+     "value": "Obsession",
+     "median": 0,
+     "posts": 7
+    },
     "groups": [
      {
       "value": "Most Successful",
       "median": 0,
-      "posts": 2
+      "posts": 8
      },
      {
       "value": "Obsession",
       "median": 0,
-      "posts": 1
+      "posts": 7
      }
     ]
    }
@@ -275,44 +335,34 @@
    "brand_id": "pathwei",
    "service": "tiktok",
    "handle": "pathwei_ai",
-   "posts": 38,
+   "posts": 21,
    "format": {
     "status": "testing",
     "groups": [
      {
       "value": "video",
-      "median": 703,
-      "posts": 33
+      "median": 5483,
+      "posts": 20
      }
     ]
    },
    "window": {
-    "status": "known",
-    "best": {
-     "value": "19:00",
-     "median": 699,
-     "posts": 6
-    },
-    "runner_up": {
-     "value": "15:00",
-     "median": 666,
-     "posts": 10
-    },
+    "status": "testing",
     "groups": [
      {
-      "value": "11:00",
-      "median": 826,
-      "posts": 2
+      "value": "15:00",
+      "median": 9065,
+      "posts": 5
      },
      {
       "value": "19:00",
-      "median": 699,
-      "posts": 6
+      "median": 6082,
+      "posts": 4
      },
      {
-      "value": "15:00",
-      "median": 666,
-      "posts": 10
+      "value": "11:00",
+      "median": 3811,
+      "posts": 1
      }
     ]
    },
@@ -320,34 +370,34 @@
     "status": "known",
     "best": {
      "value": "statement",
-     "median": 695,
-     "posts": 22
+     "median": 3811,
+     "posts": 11
     },
     "runner_up": {
      "value": "question",
-     "median": 681,
-     "posts": 8
+     "median": 2494,
+     "posts": 5
     },
     "groups": [
      {
       "value": "confession",
-      "median": 3954,
+      "median": 126610,
       "posts": 3
      },
      {
+      "value": "pov",
+      "median": 5879,
+      "posts": 1
+     },
+     {
       "value": "statement",
-      "median": 695,
-      "posts": 22
+      "median": 3811,
+      "posts": 11
      },
      {
       "value": "question",
-      "median": 681,
-      "posts": 8
-     },
-     {
-      "value": "pov",
-      "median": 630,
-      "posts": 1
+      "median": 2494,
+      "posts": 5
      }
     ]
    },
@@ -361,64 +411,94 @@
    "brand_id": "pirate",
    "service": "tiktok",
    "handle": "pirate.wei",
-   "posts": 20,
+   "posts": 32,
    "format": {
-    "status": "testing",
+    "status": "known",
+    "best": {
+     "value": "video",
+     "median": 588,
+     "posts": 26
+    },
+    "runner_up": {
+     "value": "carousel",
+     "median": 532,
+     "posts": 6
+    },
     "groups": [
      {
       "value": "video",
-      "median": 293,
-      "posts": 17
+      "median": 588,
+      "posts": 26
      },
      {
       "value": "carousel",
-      "median": 16,
-      "posts": 3
+      "median": 532,
+      "posts": 6
      }
     ]
    },
    "window": {
-    "status": "testing",
+    "status": "known",
+    "best": {
+     "value": "07:30",
+     "median": 633,
+     "posts": 5
+    },
+    "runner_up": {
+     "value": "19:00",
+     "median": 583,
+     "posts": 8
+    },
     "groups": [
      {
-      "value": "11:00",
-      "median": 623,
-      "posts": 1
+      "value": "07:30",
+      "median": 633,
+      "posts": 5
      },
      {
-      "value": "07:30",
-      "median": 346,
-      "posts": 2
+      "value": "11:00",
+      "median": 609,
+      "posts": 4
      },
      {
       "value": "19:00",
-      "median": 293,
-      "posts": 5
+      "median": 583,
+      "posts": 8
+     },
+     {
+      "value": "15:00",
+      "median": 564,
+      "posts": 3
      }
     ]
    },
    "hook": {
     "status": "known",
     "best": {
+     "value": "pov",
+     "median": 625,
+     "posts": 7
+    },
+    "runner_up": {
      "value": "question",
      "median": 275,
      "posts": 5
     },
-    "runner_up": {
-     "value": "statement",
-     "median": 112,
-     "posts": 8
-    },
     "groups": [
      {
       "value": "pov",
-      "median": 623,
-      "posts": 1
+      "median": 625,
+      "posts": 7
+     },
+     {
+      "value": "number",
+      "median": 605,
+      "posts": 3
      },
      {
       "value": "confession",
-      "median": 536,
-      "posts": 2
+      "median": 508,
+      "posts": 3
      },
      {
       "value": "question",
@@ -427,8 +507,8 @@
      },
      {
       "value": "statement",
-      "median": 112,
-      "posts": 8
+      "median": 207,
+      "posts": 10
      }
     ]
    },
@@ -436,14 +516,14 @@
     "status": "testing",
     "groups": [
      {
-      "value": "Alex inbox",
-      "median": 633,
-      "posts": 1
+      "value": "Work memes",
+      "median": 642,
+      "posts": 10
      },
      {
-      "value": "Work memes",
-      "median": 623,
-      "posts": 1
+      "value": "Alex inbox",
+      "median": 584,
+      "posts": 4
      },
      {
       "value": "Email Story",
@@ -458,14 +538,14 @@
    "brand_id": "stories",
    "service": "tiktok",
    "handle": "wei.stories5",
-   "posts": 17,
+   "posts": 23,
    "format": {
     "status": "testing",
     "groups": [
      {
       "value": "video",
-      "median": 649,
-      "posts": 17
+      "median": 612,
+      "posts": 23
      }
     ]
    },
@@ -474,13 +554,23 @@
     "groups": [
      {
       "value": "19:00",
-      "median": 656,
-      "posts": 5
+      "median": 634,
+      "posts": 6
+     },
+     {
+      "value": "11:00",
+      "median": 604,
+      "posts": 2
      },
      {
       "value": "07:30",
-      "median": 592,
-      "posts": 1
+      "median": 594,
+      "posts": 2
+     },
+     {
+      "value": "15:00",
+      "median": 570,
+      "posts": 2
      }
     ]
    },
@@ -489,12 +579,17 @@
     "groups": [
      {
       "value": "statement",
-      "median": 656,
-      "posts": 15
+      "median": 635,
+      "posts": 20
+     },
+     {
+      "value": "number",
+      "median": 557,
+      "posts": 1
      },
      {
       "value": "question",
-      "median": 412,
+      "median": 418,
       "posts": 2
      }
     ]
@@ -504,7 +599,12 @@
     "groups": [
      {
       "value": "After Hours",
-      "median": 606,
+      "median": 608,
+      "posts": 5
+     },
+     {
+      "value": "The Other Candidate",
+      "median": 583,
       "posts": 3
      }
     ]
@@ -515,19 +615,9 @@
    "brand_id": "only",
    "service": "instagram",
    "handle": "weigradjobs",
-   "posts": 32,
+   "posts": 27,
    "format": {
-    "status": "known",
-    "best": {
-     "value": "video",
-     "median": 130,
-     "posts": 23
-    },
-    "runner_up": {
-     "value": "carousel",
-     "median": 18,
-     "posts": 8
-    },
+    "status": "testing",
     "groups": [
      {
       "value": "video",
@@ -536,13 +626,8 @@
      },
      {
       "value": "carousel",
-      "median": 18,
-      "posts": 8
-     },
-     {
-      "value": "photo",
-      "median": 0,
-      "posts": 1
+      "median": 14,
+      "posts": 4
      }
     ]
    },
@@ -551,32 +636,32 @@
     "groups": [
      {
       "value": "19:00",
-      "median": 114,
-      "posts": 8
-     },
-     {
-      "value": "15:00",
-      "median": 111,
-      "posts": 1
+      "median": 116,
+      "posts": 7
      },
      {
       "value": "07:30",
-      "median": 66,
-      "posts": 2
+      "median": 14,
+      "posts": 3
+     },
+     {
+      "value": "11:00",
+      "median": 8,
+      "posts": 1
      }
     ]
    },
    "hook": {
     "status": "known",
     "best": {
-     "value": "question",
-     "median": 116,
-     "posts": 8
+     "value": "statement",
+     "median": 124,
+     "posts": 12
     },
     "runner_up": {
-     "value": "statement",
-     "median": 110,
-     "posts": 16
+     "value": "question",
+     "median": 119,
+     "posts": 7
     },
     "groups": [
      {
@@ -585,14 +670,19 @@
       "posts": 1
      },
      {
-      "value": "question",
-      "median": 116,
-      "posts": 8
+      "value": "statement",
+      "median": 124,
+      "posts": 12
      },
      {
-      "value": "statement",
-      "median": 110,
-      "posts": 16
+      "value": "question",
+      "median": 119,
+      "posts": 7
+     },
+     {
+      "value": "number",
+      "median": 0,
+      "posts": 1
      }
     ]
    },
@@ -602,11 +692,16 @@
      {
       "value": "Real quotes",
       "median": 14,
-      "posts": 1
+      "posts": 3
      },
      {
       "value": "Steve Martin",
-      "median": 10,
+      "median": 13,
+      "posts": 1
+     },
+     {
+      "value": "UK jobs news",
+      "median": 0,
       "posts": 1
      }
     ]
@@ -617,19 +712,19 @@
    "brand_id": "pirate",
    "service": "instagram",
    "handle": "pirate.wei",
-   "posts": 19,
+   "posts": 25,
    "format": {
     "status": "testing",
     "groups": [
      {
       "value": "video",
       "median": 130,
-      "posts": 17
+      "posts": 21
      },
      {
       "value": "carousel",
-      "median": 4,
-      "posts": 2
+      "median": 2,
+      "posts": 4
      }
     ]
    },
@@ -637,18 +732,23 @@
     "status": "testing",
     "groups": [
      {
-      "value": "11:00",
-      "median": 134,
-      "posts": 1
+      "value": "19:00",
+      "median": 132,
+      "posts": 6
      },
      {
-      "value": "19:00",
-      "median": 114,
-      "posts": 4
+      "value": "11:00",
+      "median": 68,
+      "posts": 2
      },
      {
       "value": "07:30",
-      "median": 70,
+      "median": 2,
+      "posts": 3
+     },
+     {
+      "value": "15:00",
+      "median": 0,
       "posts": 2
      }
     ]
@@ -658,13 +758,13 @@
     "groups": [
      {
       "value": "pov",
-      "median": 134,
-      "posts": 1
+      "median": 135,
+      "posts": 3
      },
      {
       "value": "statement",
       "median": 128,
-      "posts": 8
+      "posts": 10
      },
      {
       "value": "question",
@@ -675,6 +775,11 @@
       "value": "confession",
       "median": 61,
       "posts": 2
+     },
+     {
+      "value": "number",
+      "median": 0,
+      "posts": 2
      }
     ]
    },
@@ -683,8 +788,8 @@
     "groups": [
      {
       "value": "Work memes",
-      "median": 134,
-      "posts": 1
+      "median": 135,
+      "posts": 5
      },
      {
       "value": "Email Story",
@@ -693,8 +798,8 @@
      },
      {
       "value": "Alex inbox",
-      "median": 2,
-      "posts": 1
+      "median": 1,
+      "posts": 3
      }
     ]
    }
@@ -704,14 +809,24 @@
    "brand_id": "hacker",
    "service": "instagram",
    "handle": "hacker.weii",
-   "posts": 22,
+   "posts": 25,
    "format": {
-    "status": "testing",
+    "status": "known",
+    "best": {
+     "value": "video",
+     "median": 3,
+     "posts": 7
+    },
+    "runner_up": {
+     "value": "carousel",
+     "median": 2,
+     "posts": 18
+    },
     "groups": [
      {
       "value": "video",
       "median": 3,
-      "posts": 4
+      "posts": 7
      },
      {
       "value": "carousel",
@@ -721,17 +836,27 @@
     ]
    },
    "window": {
-    "status": "testing",
+    "status": "known",
+    "best": {
+     "value": "07:30",
+     "median": 3,
+     "posts": 5
+    },
+    "runner_up": {
+     "value": "19:00",
+     "median": 3,
+     "posts": 6
+    },
     "groups": [
      {
       "value": "11:00",
-      "median": 53,
-      "posts": 1
+      "median": 72,
+      "posts": 2
      },
      {
       "value": "07:30",
       "median": 3,
-      "posts": 3
+      "posts": 5
      },
      {
       "value": "19:00",
@@ -741,28 +866,44 @@
     ]
    },
    "hook": {
-    "status": "testing",
+    "status": "known",
+    "best": {
+     "value": "number",
+     "median": 13,
+     "posts": 5
+    },
+    "runner_up": {
+     "value": "statement",
+     "median": 2,
+     "posts": 17
+    },
     "groups": [
      {
-      "value": "number",
-      "median": 10,
-      "posts": 4
+      "value": "question",
+      "median": 47,
+      "posts": 2
      },
      {
-      "value": "question",
-      "median": 3,
-      "posts": 1
+      "value": "number",
+      "median": 13,
+      "posts": 5
      },
      {
       "value": "statement",
       "median": 2,
-      "posts": 16
+      "posts": 17
      }
     ]
    },
    "series": {
     "status": "testing",
-    "groups": []
+    "groups": [
+     {
+      "value": "Hacker tips",
+      "median": 91,
+      "posts": 3
+     }
+    ]
    }
   },
   {
@@ -770,24 +911,24 @@
    "brand_id": "pathwei",
    "service": "instagram",
    "handle": "pathwei.ai",
-   "posts": 30,
+   "posts": 18,
    "format": {
     "status": "testing",
     "groups": [
      {
+      "value": "photo",
+      "median": 2376,
+      "posts": 1
+     },
+     {
       "value": "video",
-      "median": 457,
-      "posts": 25
+      "median": 438,
+      "posts": 16
      },
      {
       "value": "carousel",
-      "median": 456,
-      "posts": 2
-     },
-     {
-      "value": "photo",
-      "median": 428,
-      "posts": 3
+      "median": 291,
+      "posts": 1
      }
     ]
    },
@@ -796,18 +937,18 @@
     "groups": [
      {
       "value": "19:00",
-      "median": 504,
-      "posts": 4
-     },
-     {
-      "value": "11:00",
-      "median": 365,
-      "posts": 4
+      "median": 336,
+      "posts": 3
      },
      {
       "value": "15:00",
-      "median": 244,
-      "posts": 5
+      "median": 321,
+      "posts": 1
+     },
+     {
+      "value": "11:00",
+      "median": 270,
+      "posts": 4
      }
     ]
    },
@@ -815,33 +956,33 @@
     "status": "known",
     "best": {
      "value": "statement",
-     "median": 670,
-     "posts": 16
+     "median": 641,
+     "posts": 10
     },
     "runner_up": {
      "value": "question",
-     "median": 301,
-     "posts": 9
+     "median": 306,
+     "posts": 6
     },
     "groups": [
      {
-      "value": "statement",
-      "median": 670,
-      "posts": 16
+      "value": "confession",
+      "median": 1086,
+      "posts": 1
      },
      {
-      "value": "confession",
-      "median": 640,
-      "posts": 3
+      "value": "statement",
+      "median": 641,
+      "posts": 10
      },
      {
       "value": "question",
-      "median": 301,
-      "posts": 9
+      "median": 306,
+      "posts": 6
      },
      {
       "value": "pov",
-      "median": 222,
+      "median": 253,
       "posts": 1
      }
     ]
@@ -856,7 +997,7 @@
    "brand_id": "chef",
    "service": "instagram",
    "handle": "cheff.wei",
-   "posts": 20,
+   "posts": 26,
    "format": {
     "status": "known",
     "best": {
@@ -867,7 +1008,7 @@
     "runner_up": {
      "value": "carousel",
      "median": 1,
-     "posts": 12
+     "posts": 18
     },
     "groups": [
      {
@@ -878,7 +1019,7 @@
      {
       "value": "carousel",
       "median": 1,
-      "posts": 12
+      "posts": 18
      }
     ]
    },
@@ -887,38 +1028,48 @@
     "groups": [
      {
       "value": "19:00",
-      "median": 6,
-      "posts": 2
-     },
-     {
-      "value": "11:00",
       "median": 2,
       "posts": 4
      },
      {
       "value": "15:00",
+      "median": 2,
+      "posts": 2
+     },
+     {
+      "value": "11:00",
       "median": 0,
-      "posts": 1
+      "posts": 6
      },
      {
       "value": "07:30",
       "median": 0,
-      "posts": 1
+      "posts": 2
      }
     ]
    },
    "hook": {
-    "status": "testing",
+    "status": "known",
+    "best": {
+     "value": "statement",
+     "median": 2,
+     "posts": 14
+    },
+    "runner_up": {
+     "value": "number",
+     "median": 0,
+     "posts": 6
+    },
     "groups": [
      {
       "value": "statement",
       "median": 2,
-      "posts": 10
+      "posts": 14
      },
      {
       "value": "number",
-      "median": 1,
-      "posts": 4
+      "median": 0,
+      "posts": 6
      }
     ]
    },
@@ -938,7 +1089,7 @@
      {
       "value": "Budget meals",
       "median": 3,
-      "posts": 1
+      "posts": 3
      },
      {
       "value": "One",
@@ -968,7 +1119,7 @@
      {
       "value": "Under £1",
       "median": 0,
-      "posts": 2
+      "posts": 5
      },
      {
       "value": "Chicken",
@@ -988,14 +1139,14 @@
    "brand_id": "stories",
    "service": "instagram",
    "handle": "weistories",
-   "posts": 17,
+   "posts": 20,
    "format": {
     "status": "testing",
     "groups": [
      {
       "value": "video",
-      "median": 114,
-      "posts": 17
+      "median": 112,
+      "posts": 20
      }
     ]
    },
@@ -1003,14 +1154,19 @@
     "status": "testing",
     "groups": [
      {
-      "value": "07:30",
-      "median": 122,
+      "value": "11:00",
+      "median": 110,
       "posts": 1
+     },
+     {
+      "value": "07:30",
+      "median": 61,
+      "posts": 2
      },
      {
       "value": "19:00",
       "median": 12,
-      "posts": 6
+      "posts": 7
      }
     ]
    },
@@ -1024,8 +1180,8 @@
      },
      {
       "value": "statement",
-      "median": 82,
-      "posts": 16
+      "median": 110,
+      "posts": 19
      }
     ]
    },
@@ -1033,9 +1189,14 @@
     "status": "testing",
     "groups": [
      {
+      "value": "The Other Candidate",
+      "median": 64,
+      "posts": 2
+     },
+     {
       "value": "After Hours",
-      "median": 3,
-      "posts": 3
+      "median": 56,
+      "posts": 4
      }
     ]
    }
@@ -1045,14 +1206,14 @@
    "brand_id": "mrpathwei",
    "service": "linkedin",
    "handle": "mr-wei",
-   "posts": 3,
+   "posts": 7,
    "format": {
     "status": "testing",
     "groups": [
      {
       "value": "photo",
-      "median": 159,
-      "posts": 1
+      "median": 166,
+      "posts": 5
      }
     ]
    },
@@ -1061,12 +1222,22 @@
     "groups": [
      {
       "value": "15:00",
-      "median": 2556,
-      "posts": 2
+      "median": 359,
+      "posts": 4
      },
      {
       "value": "07:30",
-      "median": 159,
+      "median": 185,
+      "posts": 1
+     },
+     {
+      "value": "19:00",
+      "median": 166,
+      "posts": 1
+     },
+     {
+      "value": "11:00",
+      "median": 117,
       "posts": 1
      }
     ]
@@ -1076,8 +1247,13 @@
     "groups": [
      {
       "value": "statement",
-      "median": 164,
-      "posts": 3
+      "median": 188,
+      "posts": 6
+     },
+     {
+      "value": "number",
+      "median": 117,
+      "posts": 1
      }
     ]
    },
@@ -1086,8 +1262,8 @@
     "groups": [
      {
       "value": "Mr Wei job hunt",
-      "median": 159,
-      "posts": 1
+      "median": 166,
+      "posts": 5
      }
     ]
    }
@@ -1097,19 +1273,24 @@
    "brand_id": "mrpathwei",
    "service": "instagram",
    "handle": "mr.pathwei",
-   "posts": 2,
+   "posts": 8,
    "format": {
     "status": "testing",
     "groups": [
      {
       "value": "video",
-      "median": 481,
+      "median": 314,
+      "posts": 2
+     },
+     {
+      "value": "carousel",
+      "median": 38,
       "posts": 1
      },
      {
       "value": "photo",
-      "median": 18,
-      "posts": 1
+      "median": 21,
+      "posts": 5
      }
     ]
    },
@@ -1117,9 +1298,24 @@
     "status": "testing",
     "groups": [
      {
-      "value": "07:30",
-      "median": 18,
+      "value": "15:00",
+      "median": 76,
+      "posts": 2
+     },
+     {
+      "value": "11:00",
+      "median": 30,
+      "posts": 2
+     },
+     {
+      "value": "19:00",
+      "median": 22,
       "posts": 1
+     },
+     {
+      "value": "07:30",
+      "median": 20,
+      "posts": 2
      }
     ]
    },
@@ -1127,14 +1323,19 @@
     "status": "testing",
     "groups": [
      {
-      "value": "statement",
-      "median": 481,
+      "value": "pov",
+      "median": 136,
       "posts": 1
      },
      {
       "value": "confession",
-      "median": 18,
-      "posts": 1
+      "median": 24,
+      "posts": 2
+     },
+     {
+      "value": "statement",
+      "median": 22,
+      "posts": 5
      }
     ]
    },
@@ -1142,9 +1343,14 @@
     "status": "testing",
     "groups": [
      {
-      "value": "Mr Wei in London",
-      "median": 18,
+      "value": "Spotted in London",
+      "median": 136,
       "posts": 1
+     },
+     {
+      "value": "Mr Wei in London",
+      "median": 22,
+      "posts": 6
      }
     ]
    }
@@ -1154,19 +1360,14 @@
    "brand_id": "pathweiapp",
    "service": "instagram",
    "handle": "pathwei.app",
-   "posts": 4,
+   "posts": 3,
    "format": {
     "status": "testing",
     "groups": [
      {
-      "value": "video",
-      "median": 373,
-      "posts": 3
-     },
-     {
       "value": "carousel",
-      "median": 98,
-      "posts": 1
+      "median": 26,
+      "posts": 3
      }
     ]
    },
@@ -1174,9 +1375,19 @@
     "status": "testing",
     "groups": [
      {
+      "value": "11:00",
+      "median": 35,
+      "posts": 1
+     },
+     {
+      "value": "19:00",
+      "median": 26,
+      "posts": 1
+     },
+     {
       "value": "15:00",
-      "median": 156,
-      "posts": 2
+      "median": 16,
+      "posts": 1
      }
     ]
    },
@@ -1185,20 +1396,36 @@
     "groups": [
      {
       "value": "statement",
-      "median": 293,
-      "posts": 4
+      "median": 35,
+      "posts": 1
+     },
+     {
+      "value": "question",
+      "median": 21,
+      "posts": 2
      }
     ]
    },
    "series": {
     "status": "testing",
-    "groups": []
+    "groups": [
+     {
+      "value": "CV fixes",
+      "median": 26,
+      "posts": 2
+     },
+     {
+      "value": "Interview prep",
+      "median": 26,
+      "posts": 1
+     }
+    ]
    }
   }
  ],
  "lines": [
-  "Videos beat carousels on Chef Wei Instagram (60 vs 1 median views a post, 8 vs 12 posts)",
-  "Videos beat carousels on The Only Wei Instagram (130 vs 18 median views a post, 23 vs 8 posts)",
-  "Number hooks beat statement hooks on Hacker Wei TikTok (113 vs 32 median views a post, 5 vs 20 posts)"
+  "Videos beat carousels on Hacker Wei TikTok (636 vs 1 median views a post, 10 vs 30 posts)",
+  "\"Hacker tips\" beats \"Job hacks\" on Hacker Wei TikTok (630 vs 1 median views a post, 7 vs 28 posts)",
+  "Videos beat carousels on Chef Wei Instagram (60 vs 1 median views a post, 8 vs 18 posts)"
  ]
 }

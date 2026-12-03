@@ -4,76 +4,52 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**3 waiting** (0 from the vault). 44 posted by the system so far.
+**2 waiting** (0 from the vault). 47 posted by the system so far.
 
-### 039
+### 042
 
-<a href="posts/039_1.jpg"><img src="posts/039_1.jpg" width="110"></a> <a href="posts/039_2.jpg"><img src="posts/039_2.jpg" width="110"></a> <a href="posts/039_3.jpg"><img src="posts/039_3.jpg" width="110"></a> <a href="posts/039_4.jpg"><img src="posts/039_4.jpg" width="110"></a> <a href="posts/039_5.jpg"><img src="posts/039_5.jpg" width="110"></a> <a href="posts/039_6.jpg"><img src="posts/039_6.jpg" width="110"></a> <a href="posts/039_7.jpg"><img src="posts/039_7.jpg" width="110"></a>
+<a href="posts/042_1.jpg"><img src="posts/042_1.jpg" width="110"></a> <a href="posts/042_2.jpg"><img src="posts/042_2.jpg" width="110"></a> <a href="posts/042_3.jpg"><img src="posts/042_3.jpg" width="110"></a> <a href="posts/042_4.jpg"><img src="posts/042_4.jpg" width="110"></a> <a href="posts/042_5.jpg"><img src="posts/042_5.jpg" width="110"></a> <a href="posts/042_6.jpg"><img src="posts/042_6.jpg" width="110"></a> <a href="posts/042_7.jpg"><img src="posts/042_7.jpg" width="110"></a>
 
 <details><summary>Caption</summary>
 
 ```
-Starting your first job can feel overwhelming. Here is how to set healthy boundaries and protect your energy.
+Applying for jobs without a tracker is chaos waiting to happen. Set this up in ten minutes.
 
-5 ways to manage your workload:
-1. Clarify your top tasks
-2. Block focus time on calendar
-3. Confirm deadline expectations
-4. Log your extra hours
-5. Disconnect after work
+5 columns that keep you sane:
+1. Build a simple tracker today
+2. Log every submission immediately
+3. Save the job advert text
+4. Track your login details
+5. Review your status weekly
 
-Which move will you try?
+Which column do you miss?
 Save this and follow for a new hack every day.
 
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #firstjob #worklifebalance #graduatescheme #worktips #hackerwei
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #jobsearch #graduatescheme #jobsearchuk #organisation #hackerwei
 ```
 
 </details>
 
-### 040
+### 043
 
-<a href="posts/040_1.jpg"><img src="posts/040_1.jpg" width="110"></a> <a href="posts/040_2.jpg"><img src="posts/040_2.jpg" width="110"></a> <a href="posts/040_3.jpg"><img src="posts/040_3.jpg" width="110"></a> <a href="posts/040_4.jpg"><img src="posts/040_4.jpg" width="110"></a> <a href="posts/040_5.jpg"><img src="posts/040_5.jpg" width="110"></a> <a href="posts/040_6.jpg"><img src="posts/040_6.jpg" width="110"></a> <a href="posts/040_7.jpg"><img src="posts/040_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Applying for every graduate scheme you see leads to burnout. Here is how to stop and pivot toward what you actually want.
-
-5 ways to course correct:
-1. Audit your last five applications
-2. Sort your skills, not titles
-3. Block out one day to rethink
-4. Look at the problems they solve
-5. Start a side project today
-
-Which step will you take?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #graduatescheme #graduatelife #jobsearchuk #careerpivot #hackerwei
-```
-
-</details>
-
-### 041
-
-<a href="posts/041_1.jpg"><img src="posts/041_1.jpg" width="110"></a> <a href="posts/041_2.jpg"><img src="posts/041_2.jpg" width="110"></a> <a href="posts/041_3.jpg"><img src="posts/041_3.jpg" width="110"></a> <a href="posts/041_4.jpg"><img src="posts/041_4.jpg" width="110"></a> <a href="posts/041_5.jpg"><img src="posts/041_5.jpg" width="110"></a> <a href="posts/041_6.jpg"><img src="posts/041_6.jpg" width="110"></a> <a href="posts/041_7.jpg"><img src="posts/041_7.jpg" width="110"></a>
+<a href="posts/043_1.jpg"><img src="posts/043_1.jpg" width="110"></a> <a href="posts/043_2.jpg"><img src="posts/043_2.jpg" width="110"></a> <a href="posts/043_3.jpg"><img src="posts/043_3.jpg" width="110"></a> <a href="posts/043_4.jpg"><img src="posts/043_4.jpg" width="110"></a> <a href="posts/043_5.jpg"><img src="posts/043_5.jpg" width="110"></a> <a href="posts/043_6.jpg"><img src="posts/043_6.jpg" width="110"></a> <a href="posts/043_7.jpg"><img src="posts/043_7.jpg" width="110"></a>
 
 <details><summary>Caption</summary>
 
 ```
-Your email is the first formal impression you make. Keep it simple, clear and confident to stand out for the right reasons.
+Stop writing that you want to apply because they are a market leader. Here is how to actually answer why you want to work there.
 
-5 edits for your messages:
-1. Write a clear subject line
-2. Keep the opening friendly
-3. State your purpose early
-4. Cut the polite fluff
-5. Check your contact details
+5 ways to skip the fluff:
+1. Research the latest news
+2. Connect to your personal values
+3. Be specific with your evidence
+4. Focus on their team culture
+5. Avoid empty corporate buzzwords
 
-Which number will you try?
+Which hack helps you most?
 Save this and follow for a new hack every day.
 
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #emailtips #graduatescheme #professionalism #jobhunting #hackerwei
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearch #coverletter #applicationtips #graduatescheme #jobapplication #hackerwei
 ```
 
 </details>
