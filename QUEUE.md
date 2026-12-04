@@ -4,55 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**3 waiting** (0 from the vault). 48 posted by the system so far.
-
-### 043
-
-<a href="posts/043_1.jpg"><img src="posts/043_1.jpg" width="110"></a> <a href="posts/043_2.jpg"><img src="posts/043_2.jpg" width="110"></a> <a href="posts/043_3.jpg"><img src="posts/043_3.jpg" width="110"></a> <a href="posts/043_4.jpg"><img src="posts/043_4.jpg" width="110"></a> <a href="posts/043_5.jpg"><img src="posts/043_5.jpg" width="110"></a> <a href="posts/043_6.jpg"><img src="posts/043_6.jpg" width="110"></a> <a href="posts/043_7.jpg"><img src="posts/043_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Stop writing that you want to apply because they are a market leader. Here is how to actually answer why you want to work there.
-
-5 ways to skip the fluff:
-1. Research the latest news
-2. Connect to your personal values
-3. Be specific with your evidence
-4. Focus on their team culture
-5. Avoid empty corporate buzzwords
-
-Which hack helps you most?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearch #coverletter #applicationtips #graduatescheme #jobapplication #hackerwei
-```
-
-</details>
-
-### 044
-
-<a href="posts/044_1.jpg"><img src="posts/044_1.jpg" width="110"></a> <a href="posts/044_2.jpg"><img src="posts/044_2.jpg" width="110"></a> <a href="posts/044_3.jpg"><img src="posts/044_3.jpg" width="110"></a> <a href="posts/044_4.jpg"><img src="posts/044_4.jpg" width="110"></a> <a href="posts/044_5.jpg"><img src="posts/044_5.jpg" width="110"></a> <a href="posts/044_6.jpg"><img src="posts/044_6.jpg" width="110"></a> <a href="posts/044_7.jpg"><img src="posts/044_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Someone agreed to a 15-minute coffee chat. Here is how to run the call without making it awkward.
-
-5 steps to lead a coffee chat:
-1. Arrive with three questions
-2. Set the timer right away
-3. Keep your intro under a minute
-4. Never ask for a job directly
-5. Ask who else you should meet
-
-Which rule will you use?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #networking #coffeechat #graduatecareers #careerhacks #hackerwei
-```
-
-</details>
+**3 waiting** (0 from the vault). 50 posted by the system so far.
 
 ### 045
 
@@ -74,6 +26,54 @@ Which hack will you use?
 Save this and follow for a new hack every day.
 
 #ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #joboffers #jobnegotiation #competingoffers #gradscheme #hackerwei
+```
+
+</details>
+
+### 046
+
+<a href="posts/046_1.jpg"><img src="posts/046_1.jpg" width="110"></a> <a href="posts/046_2.jpg"><img src="posts/046_2.jpg" width="110"></a> <a href="posts/046_3.jpg"><img src="posts/046_3.jpg" width="110"></a> <a href="posts/046_4.jpg"><img src="posts/046_4.jpg" width="110"></a> <a href="posts/046_5.jpg"><img src="posts/046_5.jpg" width="110"></a> <a href="posts/046_6.jpg"><img src="posts/046_6.jpg" width="110"></a> <a href="posts/046_7.jpg"><img src="posts/046_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+A string of rejections can drain your confidence fast. Here is how to break the rut and reset your search.
+
+5 ways to restart your momentum:
+1. Audit where you drop out
+2. Lower your daily volume
+3. Bank an easy non-job win
+4. Talk to a trusted peer
+5. Take a two-day break
+
+Which step do you need?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #jobsearchtips #rejection #graduatelife #mindset #hackerwei
+```
+
+</details>
+
+### 047
+
+<a href="posts/047_1.jpg"><img src="posts/047_1.jpg" width="110"></a> <a href="posts/047_2.jpg"><img src="posts/047_2.jpg" width="110"></a> <a href="posts/047_3.jpg"><img src="posts/047_3.jpg" width="110"></a> <a href="posts/047_4.jpg"><img src="posts/047_4.jpg" width="110"></a> <a href="posts/047_5.jpg"><img src="posts/047_5.jpg" width="110"></a> <a href="posts/047_6.jpg"><img src="posts/047_6.jpg" width="110"></a> <a href="posts/047_7.jpg"><img src="posts/047_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Freezing during an interview happens to everyone. Here are five easy ways to regain control when your mind goes blank.
+
+5 moves when your mind goes blank:
+1. Take a slow sip of water
+2. Ask them to repeat the question
+3. Buy time with an honest phrase
+4. Anchor your thoughts with STAR
+5. Pivot to a real experience
+
+Which move will you use?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #interviewtips #interviewprep #gradinterview #interviewhelp #hackerwei
 ```
 
 </details>

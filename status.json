@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:12:29Z",
+ "updated": "2026-12-04T19:52:02Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -26,37 +26,11 @@
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
    "waiting": 3,
    "vault_waiting": 0,
-   "posted": 48,
+   "posted": 50,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "043",
-     "title": "Stop writing that you want to apply because they are a market leader. Here is how to actually answer why you want to work there.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/043_1.jpg"
-    },
-    {
-     "id": "044",
-     "title": "Someone agreed to a 15-minute coffee chat. Here is how to run the call without making it awkward.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/044_1.jpg"
-    },
     {
      "id": "045",
      "title": "Juggling two job offers is a great problem to have, but you need to handle it right. Here is how to navigate it.",
@@ -69,10 +43,58 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/045_1.jpg"
+    },
+    {
+     "id": "046",
+     "title": "A string of rejections can drain your confidence fast. Here is how to break the rut and reset your search.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/046_1.jpg"
+    },
+    {
+     "id": "047",
+     "title": "Freezing during an interview happens to everyone. Here are five easy ways to regain control when your mind goes blank.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/047_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "044",
+     "title": "Someone agreed to a 15-minute coffee chat. Here is how to run the call without making it awkward.",
+     "date": "2026-12-05",
+     "at": "2026-12-05T19:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-05T19:00:00.000Z, post 6b1319d9e6d8f4e4b9a3d93b)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/044_1.jpg"
+    },
+    {
+     "id": "043",
+     "title": "Stop writing that you want to apply because they are a market leader. Here is how to actually answer why you want to work there.",
+     "date": "2026-12-05",
+     "at": "2026-12-05T15:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-05T15:00:00.000Z, post 6b1319d8d295acd33834dd6d)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/043_1.jpg"
+    },
     {
      "id": "042",
      "title": "Applying for jobs without a tracker is chaos waiting to happen. Set this up in ten minutes.",
@@ -138,28 +160,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/037_1.jpg"
-    },
-    {
-     "id": "036",
-     "title": "The lunch break at an assessment centre is not off the record. Here is how to handle the informal moments.",
-     "date": "2026-12-03",
-     "at": "2026-12-03T07:30:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-03T07:30:00.000Z, post 6b1092a5db5c55cc6afd6772)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/036_1.jpg"
-    },
-    {
-     "id": "035",
-     "title": "Your uni careers service is free, but most students use it wrong. Here is how to get real value from your next appointment.",
-     "date": "2026-12-02",
-     "at": "2026-12-02T15:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-02T15:00:00.000Z, post 6b0f61d9a547c92df825caea)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/035_1.jpg"
     }
    ],
    "connected": {
