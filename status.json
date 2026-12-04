@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:44:05Z",
+ "updated": "2026-12-04T11:12:29Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,26 +24,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 2,
+   "waiting": 3,
    "vault_waiting": 0,
-   "posted": 47,
+   "posted": 48,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "042",
-     "title": "Applying for jobs without a tracker is chaos waiting to happen. Set this up in ten minutes.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/042_1.jpg"
-    },
     {
      "id": "043",
      "title": "Stop writing that you want to apply because they are a market leader. Here is how to actually answer why you want to work there.",
@@ -56,10 +43,47 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/043_1.jpg"
+    },
+    {
+     "id": "044",
+     "title": "Someone agreed to a 15-minute coffee chat. Here is how to run the call without making it awkward.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/044_1.jpg"
+    },
+    {
+     "id": "045",
+     "title": "Juggling two job offers is a great problem to have, but you need to handle it right. Here is how to navigate it.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/045_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "042",
+     "title": "Applying for jobs without a tracker is chaos waiting to happen. Set this up in ten minutes.",
+     "date": "2026-12-05",
+     "at": "2026-12-05T11:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-05T11:00:00.000Z, post 6b12a013c7c1bb0fce536fc1)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/042_1.jpg"
+    },
     {
      "id": "041",
      "title": "Your email is the first formal impression you make. Keep it simple, clear and confident to stand out for the right reasons.",
@@ -136,17 +160,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/035_1.jpg"
-    },
-    {
-     "id": "034",
-     "title": "Watching classmates land job offers while you wait can feel tough. Here is how to handle peer comparison and keep going.",
-     "date": "2026-12-02",
-     "at": "2026-12-02T11:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-02T11:00:00.000Z, post 6b0f61d9667b9591ecf4186a)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/034_1.jpg"
     }
    ],
    "connected": {

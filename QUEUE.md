@@ -4,31 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**2 waiting** (0 from the vault). 47 posted by the system so far.
-
-### 042
-
-<a href="posts/042_1.jpg"><img src="posts/042_1.jpg" width="110"></a> <a href="posts/042_2.jpg"><img src="posts/042_2.jpg" width="110"></a> <a href="posts/042_3.jpg"><img src="posts/042_3.jpg" width="110"></a> <a href="posts/042_4.jpg"><img src="posts/042_4.jpg" width="110"></a> <a href="posts/042_5.jpg"><img src="posts/042_5.jpg" width="110"></a> <a href="posts/042_6.jpg"><img src="posts/042_6.jpg" width="110"></a> <a href="posts/042_7.jpg"><img src="posts/042_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Applying for jobs without a tracker is chaos waiting to happen. Set this up in ten minutes.
-
-5 columns that keep you sane:
-1. Build a simple tracker today
-2. Log every submission immediately
-3. Save the job advert text
-4. Track your login details
-5. Review your status weekly
-
-Which column do you miss?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #jobsearch #graduatescheme #jobsearchuk #organisation #hackerwei
-```
-
-</details>
+**3 waiting** (0 from the vault). 48 posted by the system so far.
 
 ### 043
 
@@ -50,6 +26,54 @@ Which hack helps you most?
 Save this and follow for a new hack every day.
 
 #ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearch #coverletter #applicationtips #graduatescheme #jobapplication #hackerwei
+```
+
+</details>
+
+### 044
+
+<a href="posts/044_1.jpg"><img src="posts/044_1.jpg" width="110"></a> <a href="posts/044_2.jpg"><img src="posts/044_2.jpg" width="110"></a> <a href="posts/044_3.jpg"><img src="posts/044_3.jpg" width="110"></a> <a href="posts/044_4.jpg"><img src="posts/044_4.jpg" width="110"></a> <a href="posts/044_5.jpg"><img src="posts/044_5.jpg" width="110"></a> <a href="posts/044_6.jpg"><img src="posts/044_6.jpg" width="110"></a> <a href="posts/044_7.jpg"><img src="posts/044_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Someone agreed to a 15-minute coffee chat. Here is how to run the call without making it awkward.
+
+5 steps to lead a coffee chat:
+1. Arrive with three questions
+2. Set the timer right away
+3. Keep your intro under a minute
+4. Never ask for a job directly
+5. Ask who else you should meet
+
+Which rule will you use?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #networking #coffeechat #graduatecareers #careerhacks #hackerwei
+```
+
+</details>
+
+### 045
+
+<a href="posts/045_1.jpg"><img src="posts/045_1.jpg" width="110"></a> <a href="posts/045_2.jpg"><img src="posts/045_2.jpg" width="110"></a> <a href="posts/045_3.jpg"><img src="posts/045_3.jpg" width="110"></a> <a href="posts/045_4.jpg"><img src="posts/045_4.jpg" width="110"></a> <a href="posts/045_5.jpg"><img src="posts/045_5.jpg" width="110"></a> <a href="posts/045_6.jpg"><img src="posts/045_6.jpg" width="110"></a> <a href="posts/045_7.jpg"><img src="posts/045_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Juggling two job offers is a great problem to have, but you need to handle it right. Here is how to navigate it.
+
+5 ways to handle competing offers:
+1. Compare the whole offer
+2. Notify your top employer
+3. Be honest about deadlines
+4. Decline other roles warmly
+5. Confirm choice before declining
+
+Which hack will you use?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #joboffers #jobnegotiation #competingoffers #gradscheme #hackerwei
 ```
 
 </details>
