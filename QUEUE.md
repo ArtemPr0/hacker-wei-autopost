@@ -4,7 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**3 waiting** (0 from the vault). 50 posted by the system so far.
+**5 waiting** (0 from the vault). 50 posted by the system so far.
 
 ### 045
 
@@ -74,6 +74,54 @@ Which move will you use?
 Save this and follow for a new hack every day.
 
 #ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #interviewtips #interviewprep #gradinterview #interviewhelp #hackerwei
+```
+
+</details>
+
+### 048
+
+<a href="posts/048_1.jpg"><img src="posts/048_1.jpg" width="110"></a> <a href="posts/048_2.jpg"><img src="posts/048_2.jpg" width="110"></a> <a href="posts/048_3.jpg"><img src="posts/048_3.jpg" width="110"></a> <a href="posts/048_4.jpg"><img src="posts/048_4.jpg" width="110"></a> <a href="posts/048_5.jpg"><img src="posts/048_5.jpg" width="110"></a> <a href="posts/048_6.jpg"><img src="posts/048_6.jpg" width="110"></a> <a href="posts/048_7.jpg"><img src="posts/048_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Your internship or placement is ending. Here is how to wrap it up smoothly.
+
+5 moves for your final week:
+1. Write a clear handover note
+2. Book a final feedback chat
+3. Ask for a LinkedIn reference
+4. Save non-confidential work
+5. Send a brief thank-you email
+
+Which move will you make?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #internship #placementyear #workexperience #internlife #hackerwei
+```
+
+</details>
+
+### 049
+
+<a href="posts/049_1.jpg"><img src="posts/049_1.jpg" width="110"></a> <a href="posts/049_2.jpg"><img src="posts/049_2.jpg" width="110"></a> <a href="posts/049_3.jpg"><img src="posts/049_3.jpg" width="110"></a> <a href="posts/049_4.jpg"><img src="posts/049_4.jpg" width="110"></a> <a href="posts/049_5.jpg"><img src="posts/049_5.jpg" width="110"></a> <a href="posts/049_6.jpg"><img src="posts/049_6.jpg" width="110"></a> <a href="posts/049_7.jpg"><img src="posts/049_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+The assessment centre e-tray exercise can feel overwhelming. Here is how to prioritise your inbox like a pro.
+
+5 habits to sort the inbox fast:
+1. Skim every task first
+2. Spot the key stakeholder
+3. Group tasks by urgency
+4. Draft concise responses
+5. Justify what you postpone
+
+Which tip will you try?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #assessmentcentre #etray #gradscheme #gradprep #hackerwei
 ```
 
 </details>

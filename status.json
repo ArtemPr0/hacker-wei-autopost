@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:52:02Z",
+ "updated": "2026-12-05T02:40:49Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,7 +24,7 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 3,
+   "waiting": 5,
    "vault_waiting": 0,
    "posted": 50,
    "manual": false,
@@ -69,6 +69,32 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/047_1.jpg"
+    },
+    {
+     "id": "048",
+     "title": "Your internship or placement is ending. Here is how to wrap it up smoothly.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/048_1.jpg"
+    },
+    {
+     "id": "049",
+     "title": "The assessment centre e-tray exercise can feel overwhelming. Here is how to prioritise your inbox like a pro.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/049_1.jpg"
     }
    ],
    "hand": [],
