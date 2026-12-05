@@ -4,31 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**5 waiting** (0 from the vault). 52 posted by the system so far.
-
-### 047
-
-<a href="posts/047_1.jpg"><img src="posts/047_1.jpg" width="110"></a> <a href="posts/047_2.jpg"><img src="posts/047_2.jpg" width="110"></a> <a href="posts/047_3.jpg"><img src="posts/047_3.jpg" width="110"></a> <a href="posts/047_4.jpg"><img src="posts/047_4.jpg" width="110"></a> <a href="posts/047_5.jpg"><img src="posts/047_5.jpg" width="110"></a> <a href="posts/047_6.jpg"><img src="posts/047_6.jpg" width="110"></a> <a href="posts/047_7.jpg"><img src="posts/047_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Freezing during an interview happens to everyone. Here are five easy ways to regain control when your mind goes blank.
-
-5 moves when your mind goes blank:
-1. Take a slow sip of water
-2. Ask them to repeat the question
-3. Buy time with an honest phrase
-4. Anchor your thoughts with STAR
-5. Pivot to a real experience
-
-Which move will you use?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #interviewtips #interviewprep #gradinterview #interviewhelp #hackerwei
-```
-
-</details>
+**6 waiting** (0 from the vault). 53 posted by the system so far.
 
 ### 048
 
@@ -122,6 +98,54 @@ Which rule do you need?
 Save this and follow for a new hack every day.
 
 #ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #graduateschemes #gradscheme #applicationseason #jobapplicationtips #hackerwei
+```
+
+</details>
+
+### 052
+
+<a href="posts/052_1.jpg"><img src="posts/052_1.jpg" width="110"></a> <a href="posts/052_2.jpg"><img src="posts/052_2.jpg" width="110"></a> <a href="posts/052_3.jpg"><img src="posts/052_3.jpg" width="110"></a> <a href="posts/052_4.jpg"><img src="posts/052_4.jpg" width="110"></a> <a href="posts/052_5.jpg"><img src="posts/052_5.jpg" width="110"></a> <a href="posts/052_6.jpg"><img src="posts/052_6.jpg" width="110"></a> <a href="posts/052_7.jpg"><img src="posts/052_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Getting a job offer call is exciting. Here is what to say before you say yes.
+
+5 steps before you say yes:
+1. Thank them warmly first
+2. Request the written offer
+3. Confirm the key terms
+4. Agree a response date
+5. Send a quick recap email
+
+Which one will you try?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearch #joboffer #jobofferletter #graduatelife #careerservice #hackerwei
+```
+
+</details>
+
+### 053
+
+<a href="posts/053_1.jpg"><img src="posts/053_1.jpg" width="110"></a> <a href="posts/053_2.jpg"><img src="posts/053_2.jpg" width="110"></a> <a href="posts/053_3.jpg"><img src="posts/053_3.jpg" width="110"></a> <a href="posts/053_4.jpg"><img src="posts/053_4.jpg" width="110"></a> <a href="posts/053_5.jpg"><img src="posts/053_5.jpg" width="110"></a> <a href="posts/053_6.jpg"><img src="posts/053_6.jpg" width="110"></a> <a href="posts/053_7.jpg"><img src="posts/053_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Sitting stuck on a task at work feels awful. Here is how to ask for help like a pro without looking lost.
+
+5 ways to ask without panic:
+1. Timebox your solo struggle
+2. Show what you tried first
+3. Bring two possible answers
+4. Bundle minor queries together
+5. Note down the solution
+
+Which one do you need?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #firstjob #workplacetips #earlycareer #graduatelife #officeskills #hackerwei
 ```
 
 </details>

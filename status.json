@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:22:25Z",
+ "updated": "2026-12-05T20:48:44Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,26 +24,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 5,
+   "waiting": 6,
    "vault_waiting": 0,
-   "posted": 52,
+   "posted": 53,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "047",
-     "title": "Freezing during an interview happens to everyone. Here are five easy ways to regain control when your mind goes blank.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/047_1.jpg"
-    },
     {
      "id": "048",
      "title": "Your internship or placement is ending. Here is how to wrap it up smoothly.",
@@ -95,10 +82,47 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/051_1.jpg"
+    },
+    {
+     "id": "052",
+     "title": "Getting a job offer call is exciting. Here is what to say before you say yes.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/052_1.jpg"
+    },
+    {
+     "id": "053",
+     "title": "Sitting stuck on a task at work feels awful. Here is how to ask for help like a pro without looking lost.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/053_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "047",
+     "title": "Freezing during an interview happens to everyone. Here are five easy ways to regain control when your mind goes blank.",
+     "date": "2026-12-06",
+     "at": "2026-12-06T15:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-06T15:00:00.000Z, post 6b1478a3917a597feb588747)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/047_1.jpg"
+    },
     {
      "id": "046",
      "title": "A string of rejections can drain your confidence fast. Here is how to break the rut and reset your search.",
@@ -175,17 +199,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/040_1.jpg"
-    },
-    {
-     "id": "039",
-     "title": "Starting your first job can feel overwhelming. Here is how to set healthy boundaries and protect your energy.",
-     "date": "2026-12-04",
-     "at": "2026-12-04T07:30:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-04T07:30:00.000Z, post 6b11e2995deb31a3695c2c05)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/039_1.jpg"
     }
    ],
    "connected": {
