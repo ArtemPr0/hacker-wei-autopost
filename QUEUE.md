@@ -4,55 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**5 waiting** (0 from the vault). 50 posted by the system so far.
-
-### 045
-
-<a href="posts/045_1.jpg"><img src="posts/045_1.jpg" width="110"></a> <a href="posts/045_2.jpg"><img src="posts/045_2.jpg" width="110"></a> <a href="posts/045_3.jpg"><img src="posts/045_3.jpg" width="110"></a> <a href="posts/045_4.jpg"><img src="posts/045_4.jpg" width="110"></a> <a href="posts/045_5.jpg"><img src="posts/045_5.jpg" width="110"></a> <a href="posts/045_6.jpg"><img src="posts/045_6.jpg" width="110"></a> <a href="posts/045_7.jpg"><img src="posts/045_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Juggling two job offers is a great problem to have, but you need to handle it right. Here is how to navigate it.
-
-5 ways to handle competing offers:
-1. Compare the whole offer
-2. Notify your top employer
-3. Be honest about deadlines
-4. Decline other roles warmly
-5. Confirm choice before declining
-
-Which hack will you use?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #joboffers #jobnegotiation #competingoffers #gradscheme #hackerwei
-```
-
-</details>
-
-### 046
-
-<a href="posts/046_1.jpg"><img src="posts/046_1.jpg" width="110"></a> <a href="posts/046_2.jpg"><img src="posts/046_2.jpg" width="110"></a> <a href="posts/046_3.jpg"><img src="posts/046_3.jpg" width="110"></a> <a href="posts/046_4.jpg"><img src="posts/046_4.jpg" width="110"></a> <a href="posts/046_5.jpg"><img src="posts/046_5.jpg" width="110"></a> <a href="posts/046_6.jpg"><img src="posts/046_6.jpg" width="110"></a> <a href="posts/046_7.jpg"><img src="posts/046_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-A string of rejections can drain your confidence fast. Here is how to break the rut and reset your search.
-
-5 ways to restart your momentum:
-1. Audit where you drop out
-2. Lower your daily volume
-3. Bank an easy non-job win
-4. Talk to a trusted peer
-5. Take a two-day break
-
-Which step do you need?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #jobsearchtips #rejection #graduatelife #mindset #hackerwei
-```
-
-</details>
+**5 waiting** (0 from the vault). 52 posted by the system so far.
 
 ### 047
 
@@ -122,6 +74,54 @@ Which tip will you try?
 Save this and follow for a new hack every day.
 
 #ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #assessmentcentre #etray #gradscheme #gradprep #hackerwei
+```
+
+</details>
+
+### 050
+
+<a href="posts/050_1.jpg"><img src="posts/050_1.jpg" width="110"></a> <a href="posts/050_2.jpg"><img src="posts/050_2.jpg" width="110"></a> <a href="posts/050_3.jpg"><img src="posts/050_3.jpg" width="110"></a> <a href="posts/050_4.jpg"><img src="posts/050_4.jpg" width="110"></a> <a href="posts/050_5.jpg"><img src="posts/050_5.jpg" width="110"></a> <a href="posts/050_6.jpg"><img src="posts/050_6.jpg" width="110"></a> <a href="posts/050_7.jpg"><img src="posts/050_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Passing background checks is the final step before day one. Here is how to avoid delays.
+
+5 ways to clear checks fast:
+1. Map your address history
+2. Collect proof of employment
+3. Alert your referees early
+4. Explain any gap months
+5. Match your legal name
+
+Which step will you prep?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #onboarding #joboffer #graduatelife #backgroundchecks #hackerwei
+```
+
+</details>
+
+### 051
+
+<a href="posts/051_1.jpg"><img src="posts/051_1.jpg" width="110"></a> <a href="posts/051_2.jpg"><img src="posts/051_2.jpg" width="110"></a> <a href="posts/051_3.jpg"><img src="posts/051_3.jpg" width="110"></a> <a href="posts/051_4.jpg"><img src="posts/051_4.jpg" width="110"></a> <a href="posts/051_5.jpg"><img src="posts/051_5.jpg" width="110"></a> <a href="posts/051_6.jpg"><img src="posts/051_6.jpg" width="110"></a> <a href="posts/051_7.jpg"><img src="posts/051_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Found a graduate scheme closing soon? Do not rush and send a messy application. Use these 5 rules instead.
+
+5 moves to submit on time:
+1. Check the exact closing time
+2. Draft in a blank document
+3. Mirror the key competencies
+4. Read your answers out loud
+5. Submit well before the cut-off
+
+Which rule do you need?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #graduateschemes #gradscheme #applicationseason #jobapplicationtips #hackerwei
 ```
 
 </details>

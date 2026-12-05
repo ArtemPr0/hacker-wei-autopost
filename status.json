@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:40:49Z",
+ "updated": "2026-12-05T12:22:25Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -26,37 +26,11 @@
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
    "waiting": 5,
    "vault_waiting": 0,
-   "posted": 50,
+   "posted": 52,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "045",
-     "title": "Juggling two job offers is a great problem to have, but you need to handle it right. Here is how to navigate it.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/045_1.jpg"
-    },
-    {
-     "id": "046",
-     "title": "A string of rejections can drain your confidence fast. Here is how to break the rut and reset your search.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/046_1.jpg"
-    },
     {
      "id": "047",
      "title": "Freezing during an interview happens to everyone. Here are five easy ways to regain control when your mind goes blank.",
@@ -95,10 +69,58 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/049_1.jpg"
+    },
+    {
+     "id": "050",
+     "title": "Passing background checks is the final step before day one. Here is how to avoid delays.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/050_1.jpg"
+    },
+    {
+     "id": "051",
+     "title": "Found a graduate scheme closing soon? Do not rush and send a messy application. Use these 5 rules instead.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "question"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/051_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "046",
+     "title": "A string of rejections can drain your confidence fast. Here is how to break the rut and reset your search.",
+     "date": "2026-12-06",
+     "at": "2026-12-06T11:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-06T11:00:00.000Z, post 6b1401f24720f928013ada71)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/046_1.jpg"
+    },
+    {
+     "id": "045",
+     "title": "Juggling two job offers is a great problem to have, but you need to handle it right. Here is how to navigate it.",
+     "date": "2026-12-06",
+     "at": "2026-12-06T07:30:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-06T07:30:00.000Z, post 6b1401f21761efaf002df0b8)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/045_1.jpg"
+    },
     {
      "id": "044",
      "title": "Someone agreed to a 15-minute coffee chat. Here is how to run the call without making it awkward.",
@@ -164,28 +186,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/039_1.jpg"
-    },
-    {
-     "id": "038",
-     "title": "Getting a job offer is great until onboarding delays your start date. Here is how to prepare your papers early.",
-     "date": "2026-12-03",
-     "at": "2026-12-03T19:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-03T19:00:00.000Z, post 6b1092a7db5c55cc6afd6845)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/038_1.jpg"
-    },
-    {
-     "id": "037",
-     "title": "Turning an internship into a graduate job takes more than just doing the work. Here is how to secure your return offer.",
-     "date": "2026-12-03",
-     "at": "2026-12-03T11:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-03T11:00:00.000Z, post 6b1092a636b5ba7dbfecf7c6)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/037_1.jpg"
     }
    ],
    "connected": {
