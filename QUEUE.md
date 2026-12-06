@@ -4,31 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**6 waiting** (0 from the vault). 53 posted by the system so far.
-
-### 048
-
-<a href="posts/048_1.jpg"><img src="posts/048_1.jpg" width="110"></a> <a href="posts/048_2.jpg"><img src="posts/048_2.jpg" width="110"></a> <a href="posts/048_3.jpg"><img src="posts/048_3.jpg" width="110"></a> <a href="posts/048_4.jpg"><img src="posts/048_4.jpg" width="110"></a> <a href="posts/048_5.jpg"><img src="posts/048_5.jpg" width="110"></a> <a href="posts/048_6.jpg"><img src="posts/048_6.jpg" width="110"></a> <a href="posts/048_7.jpg"><img src="posts/048_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Your internship or placement is ending. Here is how to wrap it up smoothly.
-
-5 moves for your final week:
-1. Write a clear handover note
-2. Book a final feedback chat
-3. Ask for a LinkedIn reference
-4. Save non-confidential work
-5. Send a brief thank-you email
-
-Which move will you make?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #internship #placementyear #workexperience #internlife #hackerwei
-```
-
-</details>
+**5 waiting** (0 from the vault). 54 posted by the system so far.
 
 ### 049
 

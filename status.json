@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:29:35Z",
+ "updated": "2026-12-06T10:42:02Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,26 +24,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 6,
+   "waiting": 5,
    "vault_waiting": 0,
-   "posted": 53,
+   "posted": 54,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "048",
-     "title": "Your internship or placement is ending. Here is how to wrap it up smoothly.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/048_1.jpg"
-    },
     {
      "id": "049",
      "title": "The assessment centre e-tray exercise can feel overwhelming. Here is how to prioritise your inbox like a pro.",
@@ -112,6 +99,17 @@
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "048",
+     "title": "Your internship or placement is ending. Here is how to wrap it up smoothly.",
+     "date": "2026-12-07",
+     "at": "2026-12-07T07:30:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-07T07:30:00.000Z, post 6b153bea1c202fc1dc794f3d)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/048_1.jpg"
+    },
     {
      "id": "047",
      "title": "Freezing during an interview happens to everyone. Here are five easy ways to regain control when your mind goes blank.",
@@ -188,17 +186,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/041_1.jpg"
-    },
-    {
-     "id": "040",
-     "title": "Applying for every graduate scheme you see leads to burnout. Here is how to stop and pivot toward what you actually want.",
-     "date": "2026-12-04",
-     "at": "2026-12-04T15:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-04T15:00:00.000Z, post 6b11e299830883ba95e15cda)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/040_1.jpg"
     }
    ],
    "connected": {
