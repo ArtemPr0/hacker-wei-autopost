@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:42:02Z",
+ "updated": "2026-12-06T19:33:28Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -26,37 +26,11 @@
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
    "waiting": 5,
    "vault_waiting": 0,
-   "posted": 54,
+   "posted": 56,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "049",
-     "title": "The assessment centre e-tray exercise can feel overwhelming. Here is how to prioritise your inbox like a pro.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/049_1.jpg"
-    },
-    {
-     "id": "050",
-     "title": "Passing background checks is the final step before day one. Here is how to avoid delays.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/050_1.jpg"
-    },
     {
      "id": "051",
      "title": "Found a graduate scheme closing soon? Do not rush and send a messy application. Use these 5 rules instead.",
@@ -95,10 +69,58 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/053_1.jpg"
+    },
+    {
+     "id": "054",
+     "title": "Competency questions test how you handle real situations. Here is how to structure your answer.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/054_1.jpg"
+    },
+    {
+     "id": "055",
+     "title": "Drawing a blank in an interview happens to everyone. Here is how to save the moment without panicking.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/055_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "050",
+     "title": "Passing background checks is the final step before day one. Here is how to avoid delays.",
+     "date": "2026-12-07",
+     "at": "2026-12-07T19:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-07T19:00:00.000Z, post 6b15b87ad2f760b7339be69f)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/050_1.jpg"
+    },
+    {
+     "id": "049",
+     "title": "The assessment centre e-tray exercise can feel overwhelming. Here is how to prioritise your inbox like a pro.",
+     "date": "2026-12-07",
+     "at": "2026-12-07T11:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-07T11:00:00.000Z, post 6b15b879d2f760b7339be63d)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/049_1.jpg"
+    },
     {
      "id": "048",
      "title": "Your internship or placement is ending. Here is how to wrap it up smoothly.",
@@ -164,28 +186,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/043_1.jpg"
-    },
-    {
-     "id": "042",
-     "title": "Applying for jobs without a tracker is chaos waiting to happen. Set this up in ten minutes.",
-     "date": "2026-12-05",
-     "at": "2026-12-05T11:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-05T11:00:00.000Z, post 6b12a013c7c1bb0fce536fc1)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/042_1.jpg"
-    },
-    {
-     "id": "041",
-     "title": "Your email is the first formal impression you make. Keep it simple, clear and confident to stand out for the right reasons.",
-     "date": "2026-12-04",
-     "at": "2026-12-04T19:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-04T19:00:00.000Z, post 6b11e29a5deb31a3695c2c5a)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/041_1.jpg"
     }
    ],
    "connected": {

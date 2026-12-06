@@ -4,55 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**5 waiting** (0 from the vault). 54 posted by the system so far.
-
-### 049
-
-<a href="posts/049_1.jpg"><img src="posts/049_1.jpg" width="110"></a> <a href="posts/049_2.jpg"><img src="posts/049_2.jpg" width="110"></a> <a href="posts/049_3.jpg"><img src="posts/049_3.jpg" width="110"></a> <a href="posts/049_4.jpg"><img src="posts/049_4.jpg" width="110"></a> <a href="posts/049_5.jpg"><img src="posts/049_5.jpg" width="110"></a> <a href="posts/049_6.jpg"><img src="posts/049_6.jpg" width="110"></a> <a href="posts/049_7.jpg"><img src="posts/049_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-The assessment centre e-tray exercise can feel overwhelming. Here is how to prioritise your inbox like a pro.
-
-5 habits to sort the inbox fast:
-1. Skim every task first
-2. Spot the key stakeholder
-3. Group tasks by urgency
-4. Draft concise responses
-5. Justify what you postpone
-
-Which tip will you try?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #assessmentcentre #etray #gradscheme #gradprep #hackerwei
-```
-
-</details>
-
-### 050
-
-<a href="posts/050_1.jpg"><img src="posts/050_1.jpg" width="110"></a> <a href="posts/050_2.jpg"><img src="posts/050_2.jpg" width="110"></a> <a href="posts/050_3.jpg"><img src="posts/050_3.jpg" width="110"></a> <a href="posts/050_4.jpg"><img src="posts/050_4.jpg" width="110"></a> <a href="posts/050_5.jpg"><img src="posts/050_5.jpg" width="110"></a> <a href="posts/050_6.jpg"><img src="posts/050_6.jpg" width="110"></a> <a href="posts/050_7.jpg"><img src="posts/050_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Passing background checks is the final step before day one. Here is how to avoid delays.
-
-5 ways to clear checks fast:
-1. Map your address history
-2. Collect proof of employment
-3. Alert your referees early
-4. Explain any gap months
-5. Match your legal name
-
-Which step will you prep?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #onboarding #joboffer #graduatelife #backgroundchecks #hackerwei
-```
-
-</details>
+**5 waiting** (0 from the vault). 56 posted by the system so far.
 
 ### 051
 
@@ -122,6 +74,54 @@ Which one do you need?
 Save this and follow for a new hack every day.
 
 #ukgraduate #graduatejobs #ukstudents #careeradvice #firstjob #workplacetips #earlycareer #graduatelife #officeskills #hackerwei
+```
+
+</details>
+
+### 054
+
+<a href="posts/054_1.jpg"><img src="posts/054_1.jpg" width="110"></a> <a href="posts/054_2.jpg"><img src="posts/054_2.jpg" width="110"></a> <a href="posts/054_3.jpg"><img src="posts/054_3.jpg" width="110"></a> <a href="posts/054_4.jpg"><img src="posts/054_4.jpg" width="110"></a> <a href="posts/054_5.jpg"><img src="posts/054_5.jpg" width="110"></a> <a href="posts/054_6.jpg"><img src="posts/054_6.jpg" width="110"></a> <a href="posts/054_7.jpg"><img src="posts/054_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Competency questions test how you handle real situations. Here is how to structure your answer.
+
+5 steps to nail your answers:
+1. Pick the right story first
+2. State the context briefly
+3. Name your specific role
+4. Focus on the action steps
+5. End with a clear result
+
+Which step do you miss?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #interviewtips #competency #graduatescheme #jobsearchuk #hackerwei
+```
+
+</details>
+
+### 055
+
+<a href="posts/055_1.jpg"><img src="posts/055_1.jpg" width="110"></a> <a href="posts/055_2.jpg"><img src="posts/055_2.jpg" width="110"></a> <a href="posts/055_3.jpg"><img src="posts/055_3.jpg" width="110"></a> <a href="posts/055_4.jpg"><img src="posts/055_4.jpg" width="110"></a> <a href="posts/055_5.jpg"><img src="posts/055_5.jpg" width="110"></a> <a href="posts/055_6.jpg"><img src="posts/055_6.jpg" width="110"></a> <a href="posts/055_7.jpg"><img src="posts/055_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Drawing a blank in an interview happens to everyone. Here is how to save the moment without panicking.
+
+5 moves to save it:
+1. Breathe before you speak
+2. Buy time with a phrase
+3. Break the question down
+4. Admit it honestly
+5. Pivot to a strong example
+
+Which fix will you use?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #interviewtips #interviewprep #graduatescheme #jobsearchuk #hackerwei
 ```
 
 </details>
