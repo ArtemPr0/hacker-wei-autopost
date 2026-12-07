@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:00:53Z",
+ "updated": "2026-12-07T23:54:31Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,52 +24,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 7,
+   "waiting": 4,
    "vault_waiting": 0,
-   "posted": 56,
+   "posted": 59,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "051",
-     "title": "Found a graduate scheme closing soon? Do not rush and send a messy application. Use these 5 rules instead.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "question"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/051_1.jpg"
-    },
-    {
-     "id": "052",
-     "title": "Getting a job offer call is exciting. Here is what to say before you say yes.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/052_1.jpg"
-    },
-    {
-     "id": "053",
-     "title": "Sitting stuck on a task at work feels awful. Here is how to ask for help like a pro without looking lost.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/053_1.jpg"
-    },
     {
      "id": "054",
      "title": "Competency questions test how you handle real situations. Here is how to structure your answer.",
@@ -108,10 +69,56 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/056_1.jpg"
+    },
+    {
+     "id": "057",
+     "title": "Got a job offer? Get your onboarding paperwork sorted now so your first payday goes smoothly.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "question"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/057_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "053",
+     "title": "Sitting stuck on a task at work feels awful. Here is how to ask for help like a pro without looking lost.",
+     "date": "2026-12-08",
+     "at": "2026-12-08T19:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-08T19:00:00.000Z, post 6b17472b471145638bda4a78)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/053_1.jpg"
+    },
+    {
+     "id": "052",
+     "title": "Getting a job offer call is exciting. Here is what to say before you say yes.",
+     "date": "2026-12-08",
+     "at": "2026-12-08T17:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-08T17:00:00.000Z, post 6b17472a61413e7533a19d0f)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/052_1.jpg"
+    },
+    {
+     "id": "051",
+     "title": "Found a graduate scheme closing soon? Do not rush and send a messy application. Use these 5 rules instead.",
+     "date": "2026-12-08",
+     "at": "2026-12-08T11:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-08T11:00:00.000Z, post 6b174729471145638bda49dd)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/051_1.jpg"
+    },
     {
      "id": "050",
      "title": "Passing background checks is the final step before day one. Here is how to avoid delays.",
@@ -166,39 +173,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/046_1.jpg"
-    },
-    {
-     "id": "045",
-     "title": "Juggling two job offers is a great problem to have, but you need to handle it right. Here is how to navigate it.",
-     "date": "2026-12-06",
-     "at": "2026-12-06T07:30:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-06T07:30:00.000Z, post 6b1401f21761efaf002df0b8)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/045_1.jpg"
-    },
-    {
-     "id": "044",
-     "title": "Someone agreed to a 15-minute coffee chat. Here is how to run the call without making it awkward.",
-     "date": "2026-12-05",
-     "at": "2026-12-05T19:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-05T19:00:00.000Z, post 6b1319d9e6d8f4e4b9a3d93b)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/044_1.jpg"
-    },
-    {
-     "id": "043",
-     "title": "Stop writing that you want to apply because they are a market leader. Here is how to actually answer why you want to work there.",
-     "date": "2026-12-05",
-     "at": "2026-12-05T15:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-05T15:00:00.000Z, post 6b1319d8d295acd33834dd6d)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/043_1.jpg"
     }
    ],
    "connected": {
