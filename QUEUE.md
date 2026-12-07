@@ -4,7 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**5 waiting** (0 from the vault). 56 posted by the system so far.
+**7 waiting** (0 from the vault). 56 posted by the system so far.
 
 ### 051
 
@@ -122,6 +122,54 @@ Which fix will you use?
 Save this and follow for a new hack every day.
 
 #ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #interviewtips #interviewprep #graduatescheme #jobsearchuk #hackerwei
+```
+
+</details>
+
+### 056
+
+<a href="posts/056_1.jpg"><img src="posts/056_1.jpg" width="110"></a> <a href="posts/056_2.jpg"><img src="posts/056_2.jpg" width="110"></a> <a href="posts/056_3.jpg"><img src="posts/056_3.jpg" width="110"></a> <a href="posts/056_4.jpg"><img src="posts/056_4.jpg" width="110"></a> <a href="posts/056_5.jpg"><img src="posts/056_5.jpg" width="110"></a> <a href="posts/056_6.jpg"><img src="posts/056_6.jpg" width="110"></a> <a href="posts/056_7.jpg"><img src="posts/056_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Just got an interview invite? Here is how to reply professionally, confirm key details, and set yourself up for success.
+
+5 steps for your reply:
+1. Acknowledge the email quickly
+2. Offer two or three clear slots
+3. Confirm the format and tech
+4. Ask who will be interviewing
+5. Flag adjustments early
+
+Which step will you use?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #interviewtips #interviewinvite #emailtips #graduatescheme #hackerwei
+```
+
+</details>
+
+### 057
+
+<a href="posts/057_1.jpg"><img src="posts/057_1.jpg" width="110"></a> <a href="posts/057_2.jpg"><img src="posts/057_2.jpg" width="110"></a> <a href="posts/057_3.jpg"><img src="posts/057_3.jpg" width="110"></a> <a href="posts/057_4.jpg"><img src="posts/057_4.jpg" width="110"></a> <a href="posts/057_5.jpg"><img src="posts/057_5.jpg" width="110"></a> <a href="posts/057_6.jpg"><img src="posts/057_6.jpg" width="110"></a> <a href="posts/057_7.jpg"><img src="posts/057_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Got a job offer? Get your onboarding paperwork sorted now so your first payday goes smoothly.
+
+5 steps to speed up onboarding:
+1. Locate your NI number
+2. Request a P45 or starter form
+3. Get a fresh proof of address
+4. Generate your share code online
+5. Double-check your bank details
+
+Which one will you try?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #onboarding #righttowork #newjobprep #firstjobuk #hackerwei
 ```
 
 </details>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:33:28Z",
+ "updated": "2026-12-07T01:26:53Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,7 +24,7 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
-   "waiting": 5,
+   "waiting": 7,
    "vault_waiting": 0,
    "posted": 56,
    "manual": false,
@@ -95,6 +95,19 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/055_1.jpg"
+    },
+    {
+     "id": "056",
+     "title": "Just got an interview invite? Here is how to reply professionally, confirm key details, and set yourself up for success.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "question"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/056_1.jpg"
     }
    ],
    "hand": [],
