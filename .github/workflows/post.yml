@@ -36,6 +36,34 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Fetch linked images into the vault
+        # A file vault/<account>/NAME_1.jpg.url holding an image address is replaced by the image itself (as a 1080px wide JPEG),
+        # so images made elsewhere (Higgsfield) can be added without uploading them by hand.
+        continue-on-error: true
+        run: |
+          ls vault/*/*.url >/dev/null 2>&1 || exit 0
+          pip install -q pillow
+          python - <<'EOF'
+          import glob, os, urllib.request, io
+          from PIL import Image
+          for f in glob.glob("vault/*/*.url"):
+              u = open(f).read().strip()
+              try:
+                  im = Image.open(io.BytesIO(urllib.request.urlopen(u, timeout=60).read())).convert("RGB")
+                  if im.width > 1080: im = im.resize((1080, round(im.height * 1080 / im.width)), Image.LANCZOS)
+                  im.save(f[:-4], quality=90); os.remove(f); print("fetched", f[:-4])
+              except Exception as e: print("::warning::could not fetch", f, e)
+          EOF
+          git config user.name "hacker-wei-bot"
+          git config user.email "hacker-wei-bot@users.noreply.github.com"
+          git add -A vault
+          git diff --cached --quiet && exit 0
+          git commit -m "Fetch linked images into the vault"
+          for i in 1 2 3 4; do
+            if git pull --rebase -X theirs origin main && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
       - name: Pause or resume
         if: env.ACTION == 'pause' || env.ACTION == 'resume'
         run: python post.py --$ACTION "$ACCOUNT"
