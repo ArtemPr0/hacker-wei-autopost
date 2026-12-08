@@ -344,7 +344,21 @@ def post_account(a, force, dry, img_base):
     timed = [t for t in todo if t["at"]]
     todo = [t for t in todo if not t["at"]]
     handed = 0
-    if a.get("time_test") is not False and not a.get("slots_uk"):
+    if a.get("days") is not None and not a.get("slots_uk"):
+        # Cadence: an account with posting days ("days", 0 = Monday) gets its timed vault posts queued in order onto its
+        # posting days, one free slot each, never earlier than the post's own date. A batch made for every day therefore
+        # simply lasts longer instead of posting on rest days. Posts already too late keep their time and are flagged below.
+        used = {p.get("at") for p in st["posted"] if not p.get("cancelled")}
+        cur = None
+        for it in sorted(timed, key=lambda i: i["at"]):
+            if it["at"] < iso(now - datetime.timedelta(hours=LATE_H)): continue
+            d = max(datetime.date.fromisoformat(it["at"][:10]), cur or now.date(), now.date())
+            for _ in range(90):
+                free = [s for s in slots_for(a, d.isoformat()) if f"{d}T{s}:00Z" not in used and f"{d}T{s}:00Z" > iso(now + datetime.timedelta(minutes=5))]
+                if free:
+                    it["planned_at"] = it["at"]; it["at"] = f"{d}T{free[0]}:00Z"; used.add(it["at"]); cur = d; break
+                d += datetime.timedelta(days=1)
+    elif a.get("time_test") is not False and not a.get("slots_uk"):
         by_day = {}
         for it in sorted(timed, key=lambda i: i["at"]): by_day.setdefault(it["at"][:10], []).append(it)
         for day, its in by_day.items():

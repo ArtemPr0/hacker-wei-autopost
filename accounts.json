@@ -15,19 +15,27 @@
       "writer": "Free AI writes 5 hacks per carousel",
       "instagram_via": "buffer",
       "mirror": true,
-      "instagram_first": 1
+      "instagram_first": 1,
+      "cadence": "Paused on 8 Dec: TikTok looks restricted (most posts 0 views)"
     },
     {
       "id": "pirate",
       "name": "Pirate Wei",
       "handle": "pirate.wei",
-      "per_day": 2,
+      "per_day": 1,
       "tiktok": "pirate.wei",
       "format": "Vault only: videos and carousels made in the MARKETING chat",
       "writer": "None (AI writer switched off)",
       "queue": false,
       "instagram": "pirate.wei",
-      "mirror": true
+      "mirror": true,
+      "days": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "cadence": "Every other day: Monday, Wednesday, Friday and Sunday, 1 post"
     },
     {
       "id": "only",
@@ -39,7 +47,14 @@
       "writer": "None (AI writer switched off)",
       "queue": false,
       "instagram": "weigradjobs",
-      "mirror": true
+      "mirror": true,
+      "days": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "cadence": "Every other day: Monday, Wednesday, Friday and Sunday, 1 post"
     },
     {
       "id": "unemployed",
@@ -48,7 +63,8 @@
       "per_day": 2,
       "tiktok": "yourareunemployed",
       "format": "Vault only: videos made in the MARKETING chat",
-      "writer": "None"
+      "writer": "None",
+      "cadence": "Paused on 8 Dec: TikTok looks restricted (all posts 0 views for 2 weeks)"
     },
     {
       "id": "stories",
@@ -59,7 +75,14 @@
       "instagram": "weistories",
       "format": "Vault only: videos made in the MARKETING chat",
       "writer": "None",
-      "mirror": true
+      "mirror": true,
+      "days": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "cadence": "Every other day: Monday, Wednesday, Friday and Sunday, 1 post"
     },
     {
       "id": "pathwei",
@@ -70,7 +93,8 @@
       "format": "Main account. Posted by hand from the dashboard, never automatically",
       "writer": "None",
       "manual": true,
-      "instagram": "pathwei.ai"
+      "instagram": "pathwei.ai",
+      "cadence": "Daily, posted by hand"
     },
     {
       "id": "chef",
@@ -88,7 +112,13 @@
       "per_day": 1,
       "instagram": "pathwei.app",
       "format": "Value carousels (app features, app shown at the end), Mon, Wed and Fri, made in batches (vault)",
-      "writer": "Made in batches (vault)"
+      "writer": "Made in batches (vault)",
+      "days": [
+        0,
+        2,
+        4
+      ],
+      "cadence": "3 a week: Monday, Wednesday and Friday"
     },
     {
       "id": "mrpathwei",
@@ -96,24 +126,28 @@
       "handle": "mr.pathwei",
       "per_day": 1,
       "instagram": "mr.pathwei",
-      "format": "Relatable job seeker: photos, carousels and reels on Instagram (max 1 a day), text and photo posts on LinkedIn on weekdays, link in the first comment",
+      "format": "Relatable job seeker: photos, carousels and reels on Instagram (3 a week), text and photo posts on LinkedIn on Tuesday to Thursday at 08:45, link in the first comment",
       "writer": "Made in batches (vault)",
       "linkedin": "mr-wei",
       "when_approved": {
         "instagram_per_day": 1,
-        "linkedin_days": [
+        "instagram_days": [
           0,
+          2,
+          4
+        ],
+        "linkedin_days": [
           1,
           2,
-          3,
-          4
+          3
         ],
         "linkedin_slots_uk": [
           "08:45"
         ]
       },
       "auto_linkedin": true,
-      "link": "https://pathwei.ai/?src=li-mrwei"
+      "link": "https://pathwei.ai/?src=li-mrwei",
+      "cadence": "LinkedIn 3 a week (Tuesday, Wednesday and Thursday, 08:45 UK). Instagram 3 a week (Monday, Wednesday and Friday)"
     },
     {
       "id": "pathweili",
