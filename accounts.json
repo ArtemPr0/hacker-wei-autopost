@@ -147,7 +147,8 @@
       },
       "auto_linkedin": true,
       "link": "https://pathwei.ai/?src=li-mrwei",
-      "cadence": "LinkedIn 3 a week (Tuesday, Wednesday and Thursday, 08:45 UK). Instagram 3 a week (Monday, Wednesday and Friday)"
+      "cadence": "LinkedIn 3 a week (Tuesday, Wednesday and Thursday, 08:45 UK). Instagram 3 a week (Monday, Wednesday and Friday)",
+      "time_test": false
     },
     {
       "id": "pathweili",
