@@ -4,7 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**4 waiting** (0 from the vault). 60 posted by the system so far.
+**6 waiting** (0 from the vault). 60 posted by the system so far.
 
 ### 055
 
@@ -98,6 +98,54 @@ Which hack will you try?
 Save this and follow for a new hack every day.
 
 #ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #jobapplication #graduatescheme #productivity #cvtips #hackerwei
+```
+
+</details>
+
+### 059
+
+<a href="posts/059_1.jpg"><img src="posts/059_1.jpg" width="110"></a> <a href="posts/059_2.jpg"><img src="posts/059_2.jpg" width="110"></a> <a href="posts/059_3.jpg"><img src="posts/059_3.jpg" width="110"></a> <a href="posts/059_4.jpg"><img src="posts/059_4.jpg" width="110"></a> <a href="posts/059_5.jpg"><img src="posts/059_5.jpg" width="110"></a> <a href="posts/059_6.jpg"><img src="posts/059_6.jpg" width="110"></a> <a href="posts/059_7.jpg"><img src="posts/059_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Most CV bullets read like a dull list of duties. Here is how to make yours stand out to recruiters.
+
+5 ways to make them stand out:
+1. Start with an active verb
+2. Cut out passive filler
+3. Add the reason why
+4. Include concrete scale
+5. Keep them under two lines
+
+Which hack will you use?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #cvtips #cvadvice #cvwriting #studentcv #hackerwei
+```
+
+</details>
+
+### 060
+
+<a href="posts/060_1.jpg"><img src="posts/060_1.jpg" width="110"></a> <a href="posts/060_2.jpg"><img src="posts/060_2.jpg" width="110"></a> <a href="posts/060_3.jpg"><img src="posts/060_3.jpg" width="110"></a> <a href="posts/060_4.jpg"><img src="posts/060_4.jpg" width="110"></a> <a href="posts/060_5.jpg"><img src="posts/060_5.jpg" width="110"></a> <a href="posts/060_6.jpg"><img src="posts/060_6.jpg" width="110"></a> <a href="posts/060_7.jpg"><img src="posts/060_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Graduate scheme deadlines look fixed, but many close weeks early. Here is how to stay ahead of rolling recruitment.
+
+5 rules for rolling cut-offs:
+1. Spot the rolling warning sign
+2. Bank your form answers early
+3. Do not sit on online tests
+4. Submit before campus rush
+5. Check live scheme pages weekly
+
+Which hack do you need?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #graduatescheme #jobdeadlines #earlycareers #graduaterecruitment #jobhuntinguk #hackerwei
 ```
 
 </details>

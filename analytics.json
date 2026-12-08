@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T17:47:25Z",
+"updated": "2026-12-08T22:34:56Z",
 "days": 90,
 "channels": [
 {
@@ -1058,6 +1058,28 @@
 "disconnected": false,
 "problems": [],
 "posts": [
+{
+"id": "6b17472b471145638bda4a78",
+"at": "2026-12-08T19:04:04.914Z",
+"text": "Sitting stuck on a task at work feels awful. Here is how to ask for help like a pro without looking lost.",
+"link": "https://tiktok.com/@hacker.wei/video/7717010762266447137",
+"thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afdeb6b324e95dac954adc2/6afdfbf0ece6dfde5f10bf73/6b17472b471145638bda4a78_thumbnail.jpg",
+"metrics": {
+"reactions": 0,
+"comments": 0,
+"engagementRate": 0,
+"views": 0,
+"shares": 0,
+"reach": 0,
+"totalTimeWatched": 0,
+"averageTimeWatched": 0
+},
+"metrics_at": "2026-12-07T23:54:19.014Z",
+"fmt": "carousel",
+"series": "Job hacks",
+"hook": "statement",
+"tagged": true
+},
 {
 "id": "6b17472a61413e7533a19d0f",
 "at": "2026-12-08T17:05:08.248Z",
@@ -2582,7 +2604,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2604,7 +2626,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "number",
@@ -2626,7 +2648,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "statement",
@@ -2648,7 +2670,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2670,7 +2692,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2692,7 +2714,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "statement",
@@ -2714,7 +2736,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "number",
@@ -2736,7 +2758,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2758,7 +2780,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2780,7 +2802,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "statement",
@@ -2802,7 +2824,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "statement",
@@ -2824,7 +2846,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2846,7 +2868,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2868,7 +2890,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "question",
@@ -2890,7 +2912,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2912,7 +2934,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -2928,13 +2950,13 @@
 "reactions": 6,
 "comments": 0,
 "engagementRate": 1.48,
-"views": 405,
+"views": 406,
 "shares": 0,
 "reach": 327,
-"totalTimeWatched": 28.58,
-"averageTimeWatched": 4.17
+"totalTimeWatched": 28.67,
+"averageTimeWatched": 4.12
 },
-"metrics_at": "2026-12-07T23:25:49.760Z",
+"metrics_at": "2026-12-08T22:26:48.656Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -7423,7 +7445,7 @@
 "averageTimeWatched": 8.63,
 "reach": 202
 },
-"metrics_at": "2026-12-08T15:44:15.787Z",
+"metrics_at": "2026-12-08T21:35:27.195Z",
 "fmt": "video",
 "series": "",
 "hook": "pov",
@@ -7446,7 +7468,7 @@
 "averageTimeWatched": 10.43,
 "reach": 236
 },
-"metrics_at": "2026-12-08T15:44:15.873Z",
+"metrics_at": "2026-12-08T21:35:27.195Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -7468,7 +7490,7 @@
 "follows": 0,
 "reach": 125
 },
-"metrics_at": "2026-12-08T15:44:15.791Z",
+"metrics_at": "2026-12-08T21:35:27.196Z",
 "fmt": "carousel",
 "series": "",
 "hook": "question",
@@ -7491,7 +7513,7 @@
 "averageTimeWatched": 6.85,
 "reach": 352
 },
-"metrics_at": "2026-12-08T15:44:15.794Z",
+"metrics_at": "2026-12-08T21:35:27.196Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -7514,7 +7536,7 @@
 "averageTimeWatched": 9.67,
 "reach": 335
 },
-"metrics_at": "2026-12-08T15:44:15.800Z",
+"metrics_at": "2026-12-08T21:35:27.196Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -7537,7 +7559,7 @@
 "averageTimeWatched": 11.31,
 "reach": 573
 },
-"metrics_at": "2026-12-08T15:44:15.789Z",
+"metrics_at": "2026-12-08T21:35:27.196Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -7560,7 +7582,7 @@
 "averageTimeWatched": 6.75,
 "reach": 1028
 },
-"metrics_at": "2026-12-08T15:44:15.809Z",
+"metrics_at": "2026-12-08T21:35:27.196Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -7583,7 +7605,7 @@
 "averageTimeWatched": 6.82,
 "reach": 423
 },
-"metrics_at": "2026-12-08T15:44:15.831Z",
+"metrics_at": "2026-12-08T21:35:27.196Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -7606,7 +7628,7 @@
 "averageTimeWatched": 7.21,
 "reach": 403
 },
-"metrics_at": "2026-12-08T15:44:15.784Z",
+"metrics_at": "2026-12-08T21:35:27.196Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -7628,7 +7650,7 @@
 "follows": 1,
 "reach": 918
 },
-"metrics_at": "2026-12-08T15:44:15.869Z",
+"metrics_at": "2026-12-08T21:35:27.196Z",
 "fmt": "photo",
 "series": "",
 "hook": "statement",
@@ -7651,7 +7673,7 @@
 "averageTimeWatched": 5.64,
 "reach": 406
 },
-"metrics_at": "2026-12-08T15:44:15.845Z",
+"metrics_at": "2026-12-08T21:35:27.196Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -7674,7 +7696,7 @@
 "averageTimeWatched": 9.59,
 "reach": 661
 },
-"metrics_at": "2026-12-08T15:44:15.851Z",
+"metrics_at": "2026-12-08T21:35:27.196Z",
 "fmt": "video",
 "series": "",
 "hook": "confession",
@@ -9351,7 +9373,7 @@
 "impressions": 130,
 "reach": 89
 },
-"metrics_at": "2026-12-08T00:28:42.206Z",
+"metrics_at": "2026-12-08T18:02:36.594Z",
 "fmt": "photo",
 "series": "Mr Wei job hunt",
 "hook": "statement",
@@ -9370,7 +9392,7 @@
 "impressions": 211,
 "reach": 133
 },
-"metrics_at": "2026-12-08T00:28:42.206Z",
+"metrics_at": "2026-12-08T18:02:36.603Z",
 "fmt": "photo",
 "series": "Mr Wei job hunt",
 "hook": "statement",
@@ -9389,7 +9411,7 @@
 "impressions": 636,
 "reach": 411
 },
-"metrics_at": "2026-12-08T00:28:42.206Z",
+"metrics_at": "2026-12-08T18:02:36.589Z",
 "fmt": "photo",
 "series": "Mr Wei job hunt",
 "hook": "statement",
@@ -9408,7 +9430,7 @@
 "impressions": 136,
 "reach": 69
 },
-"metrics_at": "2026-12-08T00:28:42.206Z",
+"metrics_at": "2026-12-08T18:02:36.600Z",
 "fmt": "photo",
 "series": "Mr Wei job hunt",
 "hook": "number",
@@ -9427,7 +9449,7 @@
 "impressions": 200,
 "reach": 121
 },
-"metrics_at": "2026-12-08T00:28:42.206Z",
+"metrics_at": "2026-12-08T18:02:36.593Z",
 "fmt": "photo",
 "series": "Mr Wei job hunt",
 "hook": "statement",
@@ -9446,7 +9468,7 @@
 "impressions": 214,
 "reach": 114
 },
-"metrics_at": "2026-12-08T00:28:42.206Z",
+"metrics_at": "2026-12-08T18:02:36.592Z",
 "fmt": "",
 "series": "",
 "hook": "statement",
@@ -9465,7 +9487,7 @@
 "impressions": 4997,
 "reach": 3075
 },
-"metrics_at": "2026-12-08T00:28:42.206Z",
+"metrics_at": "2026-12-08T18:02:36.590Z",
 "fmt": "",
 "series": "",
 "hook": "statement",
@@ -9493,13 +9515,13 @@
 "reactions": 2,
 "comments": 0,
 "engagementRate": 28.57,
-"views": 19,
+"views": 21,
 "shares": 0,
 "saves": 0,
 "follows": 0,
 "reach": 7
 },
-"metrics_at": "2026-12-07T23:49:41.524Z",
+"metrics_at": "2026-12-08T18:02:21.691Z",
 "fmt": "photo",
 "series": "Mr Wei in London",
 "hook": "statement",
@@ -9515,13 +9537,13 @@
 "reactions": 3,
 "comments": 0,
 "engagementRate": 30,
-"views": 23,
+"views": 25,
 "shares": 0,
 "saves": 0,
 "follows": 0,
 "reach": 10
 },
-"metrics_at": "2026-12-07T23:49:41.524Z",
+"metrics_at": "2026-12-08T18:02:21.712Z",
 "fmt": "photo",
 "series": "Mr Wei in London",
 "hook": "confession",
@@ -9537,13 +9559,13 @@
 "reactions": 1,
 "comments": 0,
 "engagementRate": 11.11,
-"views": 17,
+"views": 18,
 "shares": 0,
 "saves": 0,
 "follows": 0,
 "reach": 9
 },
-"metrics_at": "2026-12-07T23:49:41.524Z",
+"metrics_at": "2026-12-08T18:02:21.710Z",
 "fmt": "photo",
 "series": "Mr Wei in London",
 "hook": "statement",
@@ -9559,13 +9581,13 @@
 "reactions": 3,
 "comments": 2,
 "engagementRate": 45.45,
-"views": 22,
+"views": 23,
 "shares": 0,
 "saves": 0,
 "follows": 0,
 "reach": 11
 },
-"metrics_at": "2026-12-07T23:49:41.524Z",
+"metrics_at": "2026-12-08T18:02:21.683Z",
 "fmt": "photo",
 "series": "Mr Wei in London",
 "hook": "statement",
@@ -9581,14 +9603,14 @@
 "reactions": 3,
 "comments": 0,
 "engagementRate": 2.5,
-"views": 136,
+"views": 137,
 "shares": 0,
 "saves": 0,
-"totalTimeWatched": 9.43,
+"totalTimeWatched": 9.52,
 "averageTimeWatched": 4.64,
 "reach": 120
 },
-"metrics_at": "2026-12-07T23:49:41.524Z",
+"metrics_at": "2026-12-08T18:02:21.689Z",
 "fmt": "video",
 "series": "Spotted in London",
 "hook": "pov",
@@ -9610,7 +9632,7 @@
 "follows": 0,
 "reach": 13
 },
-"metrics_at": "2026-12-07T23:49:41.524Z",
+"metrics_at": "2026-12-08T18:02:21.696Z",
 "fmt": "carousel",
 "series": "Mr Wei in London",
 "hook": "statement",
@@ -9632,7 +9654,7 @@
 "follows": 0,
 "reach": 14
 },
-"metrics_at": "2026-12-07T23:49:41.524Z",
+"metrics_at": "2026-12-08T18:02:21.679Z",
 "fmt": "photo",
 "series": "Mr Wei in London",
 "hook": "confession",
@@ -9655,7 +9677,7 @@
 "averageTimeWatched": 9.28,
 "reach": 287
 },
-"metrics_at": "2026-12-07T23:49:41.524Z",
+"metrics_at": "2026-12-08T18:02:21.686Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -9689,7 +9711,7 @@
 "follows": 0,
 "reach": 6
 },
-"metrics_at": "2026-12-07T23:48:51.946Z",
+"metrics_at": "2026-12-08T18:01:32.523Z",
 "fmt": "carousel",
 "series": "CV fixes",
 "hook": "question",
@@ -9711,7 +9733,7 @@
 "follows": 0,
 "reach": 10
 },
-"metrics_at": "2026-12-07T23:48:51.946Z",
+"metrics_at": "2026-12-08T18:01:32.475Z",
 "fmt": "carousel",
 "series": "Interview prep",
 "hook": "question",
@@ -9733,7 +9755,7 @@
 "follows": 0,
 "reach": 13
 },
-"metrics_at": "2026-12-07T23:48:51.946Z",
+"metrics_at": "2026-12-08T18:01:32.520Z",
 "fmt": "carousel",
 "series": "CV fixes",
 "hook": "statement",
@@ -9756,7 +9778,7 @@
 "averageTimeWatched": 4.16,
 "reach": 313
 },
-"metrics_at": "2026-12-07T18:00:32.054Z",
+"metrics_at": "2026-12-08T18:01:32.454Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -9779,7 +9801,7 @@
 "averageTimeWatched": 5.23,
 "reach": 178
 },
-"metrics_at": "2026-12-07T18:00:32.063Z",
+"metrics_at": "2026-12-08T18:01:32.463Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -9802,7 +9824,7 @@
 "averageTimeWatched": 8.56,
 "reach": 1145
 },
-"metrics_at": "2026-12-07T18:00:32.059Z",
+"metrics_at": "2026-12-08T18:01:32.529Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -9824,7 +9846,7 @@
 "follows": 0,
 "reach": 41
 },
-"metrics_at": "2026-12-07T18:00:32.072Z",
+"metrics_at": "2026-12-08T18:01:32.492Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -9847,7 +9869,7 @@
 "averageTimeWatched": 5.33,
 "reach": 163
 },
-"metrics_at": "2026-12-07T18:00:32.069Z",
+"metrics_at": "2026-12-08T18:01:32.470Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -9870,7 +9892,7 @@
 "averageTimeWatched": 4.23,
 "reach": 193
 },
-"metrics_at": "2026-12-07T18:00:32.085Z",
+"metrics_at": "2026-12-08T18:01:32.484Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -9893,7 +9915,7 @@
 "averageTimeWatched": 6.31,
 "reach": 1269
 },
-"metrics_at": "2026-12-07T18:00:32.083Z",
+"metrics_at": "2026-12-08T18:01:32.456Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",

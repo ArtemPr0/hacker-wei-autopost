@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:47:35Z",
+ "updated": "2026-12-08T22:35:12Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,7 +24,7 @@
    "active": true,
    "paused": true,
    "schedule": "Up to 3 a day at 07:30, 17:00, 19:00 UTC today (best two windows plus one new time)",
-   "waiting": 4,
+   "waiting": 6,
    "vault_waiting": 0,
    "posted": 60,
    "manual": false,
@@ -82,6 +82,32 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/058_1.jpg"
+    },
+    {
+     "id": "059",
+     "title": "Most CV bullets read like a dull list of duties. Here is how to make yours stand out to recruiters.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/059_1.jpg"
+    },
+    {
+     "id": "060",
+     "title": "Graduate scheme deadlines look fixed, but many close weeks early. Here is how to stay ahead of rolling recruitment.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/060_1.jpg"
     }
    ],
    "hand": [],
@@ -91,7 +117,7 @@
      "title": "Competency questions test how you handle real situations. Here is how to structure your answer.",
      "date": "2026-12-09",
      "at": "2026-12-09T11:00:00Z",
-     "instagram": true,
+     "instagram": false,
      "tiktok": "sent (scheduled in Buffer for 2026-12-09T11:00:00.000Z, post 6b17e6811c781cfeae725a68)",
      "timed": true,
      "by_hand": false,
