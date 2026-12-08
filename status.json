@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:24:36Z",
+ "updated": "2026-12-08T17:32:38Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -985,16 +985,107 @@
    "linkedin": "mr-wei",
    "per_day": 1,
    "has_writer": false,
-   "active": false,
+   "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
-   "waiting": 0,
-   "vault_waiting": 0,
+   "schedule": "Up to 1 a day at 18:30 UTC today (best two windows plus one new time)",
+   "waiting": 6,
+   "vault_waiting": 6,
    "posted": 12,
    "manual": false,
    "off": false,
    "mirror": false,
-   "next": [],
+   "next": [
+    {
+     "id": "vault/20261209-0845-li-entrylevel",
+     "title": "Today I applied for an entry-level role.",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei job hunt",
+      "hook": "number"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261209-0845-li-entrylevel_1.jpg",
+     "at": "2026-12-09T08:45:00Z",
+     "platform": "linkedin"
+    },
+    {
+     "id": "vault/20261210-0845-li-competitivesalary",
+     "title": "I have now seen the phrase \"competitive salary\" 63 times.",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei job hunt",
+      "hook": "number"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261210-0845-li-competitivesalary_1.jpg",
+     "at": "2026-12-10T08:45:00Z",
+     "platform": "linkedin"
+    },
+    {
+     "id": "vault/20261215-0845-li-groupexercise",
+     "title": "Today I attended an assessment centre.",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei job hunt",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261215-0845-li-groupexercise_1.jpg",
+     "at": "2026-12-15T08:45:00Z",
+     "platform": "linkedin"
+    },
+    {
+     "id": "vault/20261216-0845-li-quickchat",
+     "title": "A recruiter asked me for a \"quick chat\".",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei job hunt",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261216-0845-li-quickchat_1.jpg",
+     "at": "2026-12-16T08:45:00Z",
+     "platform": "linkedin"
+    },
+    {
+     "id": "vault/20261217-0845-li-nobodyhiresindecember",
+     "title": "Everyone tells me nobody hires in December.",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei job hunt",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261217-0845-li-nobodyhiresindecember_1.jpg",
+     "at": "2026-12-17T08:45:00Z",
+     "platform": "linkedin"
+    },
+    {
+     "id": "vault/20261222-0845-li-yearinnumbers",
+     "title": "My year of job searching, in numbers.",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei job hunt",
+      "hook": "number"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261222-0845-li-yearinnumbers_1.jpg",
+     "at": "2026-12-22T08:45:00Z",
+     "platform": "linkedin"
+    }
+   ],
    "hand": [],
    "recent": [
     {

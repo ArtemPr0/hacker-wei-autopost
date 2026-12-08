@@ -200,9 +200,192 @@ Nothing waiting.
 
 ## Mr Wei
 
-**0 waiting** (0 from the vault). 12 posted by the system so far.
+**6 waiting** (6 from the vault). 12 posted by the system so far.
 
-Nothing waiting.
+### vault/20261209-0845-li-entrylevel
+
+<a href="vault/mrpathwei/20261209-0845-li-entrylevel_1.jpg"><img src="vault/mrpathwei/20261209-0845-li-entrylevel_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Today I applied for an entry-level role.
+
+Requirements:
+3 years' experience.
+A degree.
+A proven track record.
+Ability to hit the ground running.
+
+I asked a recruiter how to get 3 years of experience for an entry-level role.
+She said, "Through other entry-level roles."
+
+I asked what those required.
+3 years' experience.
+
+In my galaxy, we call this a loop. We teach it to children as a warning.
+
+What is the most experience you have seen asked for in an entry-level job?
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20261210-0845-li-competitivesalary
+
+<a href="vault/mrpathwei/20261210-0845-li-competitivesalary_1.jpg"><img src="vault/mrpathwei/20261210-0845-li-competitivesalary_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+I have now seen the phrase "competitive salary" 63 times.
+
+I asked one company what it meant.
+"Competitive."
+
+I asked what it was competitive with.
+"The market."
+
+I asked what the market paid.
+"It depends on experience."
+
+I asked how much experience.
+"We'll discuss that at the final stage."
+
+There are 5 stages.
+
+On Earth, the salary is the only number nobody is allowed to say out loud.
+
+Would you apply for a job that does not show the salary?
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20261215-0845-li-groupexercise
+
+<a href="vault/mrpathwei/20261215-0845-li-groupexercise_1.jpg"><img src="vault/mrpathwei/20261215-0845-li-groupexercise_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Today I attended an assessment centre.
+
+The group exercise: rank 10 items for surviving on the moon.
+Six candidates. 30 minutes. One assessor writing in silence.
+
+One candidate said "Let's be mindful of time" every 4 minutes.
+One candidate summarised what everyone had just said.
+One candidate built on ideas. Mostly mine.
+
+I have been to the moon.
+I said oxygen should be first.
+
+Feedback: I "did not bring others along".
+
+Which candidate are you in a group exercise?
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20261216-0845-li-quickchat
+
+<a href="vault/mrpathwei/20261216-0845-li-quickchat_1.jpg"><img src="vault/mrpathwei/20261216-0845-li-quickchat_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+A recruiter asked me for a "quick chat".
+
+It lasted 47 minutes.
+
+She asked me to walk her through my CV.
+She had my CV.
+She read it while I walked her through it.
+
+At the end she said I was a great fit.
+Then she said the client had paused hiring until the new year.
+
+I asked when in the new year.
+"Early Q1, hopefully."
+
+In my galaxy, "hopefully" is not a date.
+
+What does "quick chat" mean where you work?
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20261217-0845-li-nobodyhiresindecember
+
+<a href="vault/mrpathwei/20261217-0845-li-nobodyhiresindecember_1.jpg"><img src="vault/mrpathwei/20261217-0845-li-nobodyhiresindecember_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Everyone tells me nobody hires in December.
+
+So this month I have:
+Sent 22 applications.
+Received 3 out-of-office replies.
+Received 1 "we'll pick this up in January".
+Been invited to a Christmas party by a company that rejected me in October.
+
+I went.
+They were very nice.
+The mince pies were excellent.
+
+I did not get the job.
+I did get the recipe.
+
+Is it worth applying in December, or should I rest until January?
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20261222-0845-li-yearinnumbers
+
+<a href="vault/mrpathwei/20261222-0845-li-yearinnumbers_1.jpg"><img src="vault/mrpathwei/20261222-0845-li-yearinnumbers_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+My year of job searching, in numbers.
+
+Applications sent: 118
+Interviews: 6
+Rejections: 41
+Ghosted: 71
+Personality tests failed: 3
+Connection requests accepted: 41
+Coffees had: 0
+Times I was called "a strong candidate": 9
+
+Best feedback: "Very close."
+Worst feedback: most did not send any.
+
+Next year I will apply less and prepare more. I am told this is how Earth works.
+
+What number would you add to yours?
+
+Regards,
+Mr Wei
+```
+
+</details>
 
 ## Pathwei LinkedIn
 
