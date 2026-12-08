@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:54:31Z",
+ "updated": "2026-12-08T11:14:27Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -23,27 +23,14 @@
    "has_writer": true,
    "active": true,
    "paused": false,
-   "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
+   "schedule": "Up to 3 a day at 07:30, 17:00, 19:00 UTC today (best two windows plus one new time)",
    "waiting": 4,
    "vault_waiting": 0,
-   "posted": 59,
+   "posted": 60,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "054",
-     "title": "Competency questions test how you handle real situations. Here is how to structure your answer.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/054_1.jpg"
-    },
     {
      "id": "055",
      "title": "Drawing a blank in an interview happens to everyone. Here is how to save the moment without panicking.",
@@ -82,10 +69,34 @@
      "video": false,
      "vault": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/057_1.jpg"
+    },
+    {
+     "id": "058",
+     "title": "Stop re-typing your uni details and STAR answers on every application form. Build a master doc to speed up your job hunt.",
+     "slides": 7,
+     "tags": {
+      "format": "carousel",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/058_1.jpg"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "054",
+     "title": "Competency questions test how you handle real situations. Here is how to structure your answer.",
+     "date": "2026-12-09",
+     "at": "2026-12-09T11:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-09T11:00:00.000Z, post 6b17e6811c781cfeae725a68)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/054_1.jpg"
+    },
     {
      "id": "053",
      "title": "Sitting stuck on a task at work feels awful. Here is how to ask for help like a pro without looking lost.",
@@ -162,17 +173,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/047_1.jpg"
-    },
-    {
-     "id": "046",
-     "title": "A string of rejections can drain your confidence fast. Here is how to break the rut and reset your search.",
-     "date": "2026-12-06",
-     "at": "2026-12-06T11:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-06T11:00:00.000Z, post 6b1401f24720f928013ada71)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/046_1.jpg"
     }
    ],
    "connected": {
@@ -197,7 +197,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 2 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
+   "schedule": "Up to 2 a day at 07:30, 09:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 17,
@@ -318,7 +318,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 1 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
+   "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 9,
@@ -438,7 +438,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 2 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
+   "schedule": "Up to 2 a day at 07:30, 09:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 16,
@@ -558,7 +558,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 1 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
+   "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 9,
@@ -679,7 +679,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
+   "schedule": "Up to 3 a day at 15:00, 17:00, 19:00 UTC today (best two windows plus one new time)",
    "waiting": 4,
    "vault_waiting": 4,
    "posted": 0,
@@ -803,7 +803,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 3 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
+   "schedule": "Up to 3 a day at 11:00, 17:00, 19:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 31,
@@ -922,7 +922,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 1 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
+   "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 3,
@@ -987,7 +987,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 1 a day. Time test 24 Nov to 7 Dec: posts rotate through 07:30, 11:00, 15:00, 19:00 UK",
+   "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 12,

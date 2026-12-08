@@ -4,31 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**4 waiting** (0 from the vault). 59 posted by the system so far.
-
-### 054
-
-<a href="posts/054_1.jpg"><img src="posts/054_1.jpg" width="110"></a> <a href="posts/054_2.jpg"><img src="posts/054_2.jpg" width="110"></a> <a href="posts/054_3.jpg"><img src="posts/054_3.jpg" width="110"></a> <a href="posts/054_4.jpg"><img src="posts/054_4.jpg" width="110"></a> <a href="posts/054_5.jpg"><img src="posts/054_5.jpg" width="110"></a> <a href="posts/054_6.jpg"><img src="posts/054_6.jpg" width="110"></a> <a href="posts/054_7.jpg"><img src="posts/054_7.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Competency questions test how you handle real situations. Here is how to structure your answer.
-
-5 steps to nail your answers:
-1. Pick the right story first
-2. State the context briefly
-3. Name your specific role
-4. Focus on the action steps
-5. End with a clear result
-
-Which step do you miss?
-Save this and follow for a new hack every day.
-
-#ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #interviewtips #competency #graduatescheme #jobsearchuk #hackerwei
-```
-
-</details>
+**4 waiting** (0 from the vault). 60 posted by the system so far.
 
 ### 055
 
@@ -98,6 +74,30 @@ Which one will you try?
 Save this and follow for a new hack every day.
 
 #ukgraduate #graduatejobs #ukstudents #careeradvice #jobhunting #onboarding #righttowork #newjobprep #firstjobuk #hackerwei
+```
+
+</details>
+
+### 058
+
+<a href="posts/058_1.jpg"><img src="posts/058_1.jpg" width="110"></a> <a href="posts/058_2.jpg"><img src="posts/058_2.jpg" width="110"></a> <a href="posts/058_3.jpg"><img src="posts/058_3.jpg" width="110"></a> <a href="posts/058_4.jpg"><img src="posts/058_4.jpg" width="110"></a> <a href="posts/058_5.jpg"><img src="posts/058_5.jpg" width="110"></a> <a href="posts/058_6.jpg"><img src="posts/058_6.jpg" width="110"></a> <a href="posts/058_7.jpg"><img src="posts/058_7.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Stop re-typing your uni details and STAR answers on every application form. Build a master doc to speed up your job hunt.
+
+5 steps to fast application forms:
+1. Save your basic personal details
+2. Store ten master STAR bullets
+3. Keep exact module titles handy
+4. Save standard short answers
+5. Log your past answers by topic
+
+Which hack will you try?
+Save this and follow for a new hack every day.
+
+#ukgraduate #graduatejobs #ukstudents #careeradvice #jobsearchuk #jobapplication #graduatescheme #productivity #cvtips #hackerwei
 ```
 
 </details>
