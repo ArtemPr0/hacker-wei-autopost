@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:32:38Z",
+ "updated": "2026-12-08T17:33:29Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -988,28 +988,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 18:30 UTC today (best two windows plus one new time)",
-   "waiting": 6,
-   "vault_waiting": 6,
-   "posted": 12,
+   "waiting": 5,
+   "vault_waiting": 5,
+   "posted": 13,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261209-0845-li-entrylevel",
-     "title": "Today I applied for an entry-level role.",
-     "slides": 1,
-     "tags": {
-      "format": "photo",
-      "series": "Mr Wei job hunt",
-      "hook": "number"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261209-0845-li-entrylevel_1.jpg",
-     "at": "2026-12-09T08:45:00Z",
-     "platform": "linkedin"
-    },
     {
      "id": "vault/20261210-0845-li-competitivesalary",
      "title": "I have now seen the phrase \"competitive salary\" 63 times.",
@@ -1089,6 +1074,17 @@
    "hand": [],
    "recent": [
     {
+     "id": "vault/20261209-0845-li-entrylevel",
+     "title": "Today I applied for an entry-level role.",
+     "date": "2026-12-09",
+     "at": "2026-12-09T08:45:00Z",
+     "instagram": false,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261209-0845-li-entrylevel_1.jpg"
+    },
+    {
      "id": "vault/20261130-1100-li-adviceihavereceived",
      "title": "Advice I have received from humans this month:",
      "date": "2026-11-30",
@@ -1164,17 +1160,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261126-1500-li-onewayvideointerview_1.jpg"
-    },
-    {
-     "id": "vault/20261126-1100-ig-reelspottedinlondon",
-     "title": "apparently i'm a sighting now",
-     "date": "2026-11-26",
-     "at": "2026-11-26T15:00:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {

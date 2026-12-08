@@ -200,38 +200,7 @@ Nothing waiting.
 
 ## Mr Wei
 
-**6 waiting** (6 from the vault). 12 posted by the system so far.
-
-### vault/20261209-0845-li-entrylevel
-
-<a href="vault/mrpathwei/20261209-0845-li-entrylevel_1.jpg"><img src="vault/mrpathwei/20261209-0845-li-entrylevel_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Today I applied for an entry-level role.
-
-Requirements:
-3 years' experience.
-A degree.
-A proven track record.
-Ability to hit the ground running.
-
-I asked a recruiter how to get 3 years of experience for an entry-level role.
-She said, "Through other entry-level roles."
-
-I asked what those required.
-3 years' experience.
-
-In my galaxy, we call this a loop. We teach it to children as a warning.
-
-What is the most experience you have seen asked for in an entry-level job?
-
-Regards,
-Mr Wei
-```
-
-</details>
+**5 waiting** (5 from the vault). 13 posted by the system so far.
 
 ### vault/20261210-0845-li-competitivesalary
 

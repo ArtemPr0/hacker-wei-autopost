@@ -112,6 +112,15 @@
    "timed": true,
    "linkedin": "sent (scheduled in Buffer for 2026-11-30T15:00:00.000Z, post 6b0c8eb97409e3e862adf37f)",
    "planned_at": "2026-11-30T11:00:00Z"
+  },
+  {
+   "post": "vault/20261209-0845-li-entrylevel",
+   "date": "2026-12-09",
+   "at": "2026-12-09T08:45:00Z",
+   "media_id": null,
+   "title": "Today I applied for an entry-level role.",
+   "timed": true,
+   "linkedin": "sent (scheduled in Buffer for 2026-12-09T08:45:00.000Z, post 6b183f665fd939255f03f3cb)"
   }
  ]
 }
