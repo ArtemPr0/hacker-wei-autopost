@@ -248,40 +248,7 @@ Nothing waiting.
 
 ## Mr Wei
 
-**5 waiting** (5 from the vault). 13 posted by the system so far.
-
-### vault/20261210-0845-li-competitivesalary
-
-<a href="vault/mrpathwei/20261210-0845-li-competitivesalary_1.jpg"><img src="vault/mrpathwei/20261210-0845-li-competitivesalary_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-I have now seen the phrase "competitive salary" 63 times.
-
-I asked one company what it meant.
-"Competitive."
-
-I asked what it was competitive with.
-"The market."
-
-I asked what the market paid.
-"It depends on experience."
-
-I asked how much experience.
-"We'll discuss that at the final stage."
-
-There are 5 stages.
-
-On Earth, the salary is the only number nobody is allowed to say out loud.
-
-Would you apply for a job that does not show the salary?
-
-Regards,
-Mr Wei
-```
-
-</details>
+**4 waiting** (4 from the vault). 14 posted by the system so far.
 
 ### vault/20261215-0845-li-groupexercise
 

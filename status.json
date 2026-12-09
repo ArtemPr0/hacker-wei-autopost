@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:58:38Z",
+ "updated": "2026-12-09T22:37:22Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -117,7 +117,7 @@
      "title": "Competency questions test how you handle real situations. Here is how to structure your answer.",
      "date": "2026-12-09",
      "at": "2026-12-09T11:00:00Z",
-     "instagram": false,
+     "instagram": true,
      "tiktok": "sent (scheduled in Buffer for 2026-12-09T11:00:00.000Z, post 6b17e6811c781cfeae725a68)",
      "timed": true,
      "by_hand": false,
@@ -1014,28 +1014,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 18:30 UTC today (best two windows plus one new time)",
-   "waiting": 5,
-   "vault_waiting": 5,
-   "posted": 13,
+   "waiting": 4,
+   "vault_waiting": 4,
+   "posted": 14,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261210-0845-li-competitivesalary",
-     "title": "I have now seen the phrase \"competitive salary\" 63 times.",
-     "slides": 1,
-     "tags": {
-      "format": "photo",
-      "series": "Mr Wei job hunt",
-      "hook": "number"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261210-0845-li-competitivesalary_1.jpg",
-     "at": "2026-12-10T08:45:00Z",
-     "platform": "linkedin"
-    },
     {
      "id": "vault/20261215-0845-li-groupexercise",
      "title": "Today I attended an assessment centre.",
@@ -1099,6 +1084,17 @@
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261210-0845-li-competitivesalary",
+     "title": "I have now seen the phrase \"competitive salary\" 63 times.",
+     "date": "2026-12-10",
+     "at": "2026-12-10T08:45:00Z",
+     "instagram": false,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261210-0845-li-competitivesalary_1.jpg"
+    },
     {
      "id": "vault/20261209-0845-li-entrylevel",
      "title": "Today I applied for an entry-level role.",
@@ -1175,17 +1171,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261127-0730-ig-phototowerbridge_1.jpg"
-    },
-    {
-     "id": "vault/20261126-1500-li-onewayvideointerview",
-     "title": "Today I had my first one-way video interview.",
-     "date": "2026-11-26",
-     "at": "2026-11-26T15:00:00Z",
-     "instagram": false,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261126-1500-li-onewayvideointerview_1.jpg"
     }
    ],
    "connected": {
