@@ -91,7 +91,7 @@ def buffer_channels():
             if not name.startswith("BUFFER_API_KEY"): continue
             try:
                 for org in gql("query { account { organizations { id name } } }", key)["account"]["organizations"]:
-                    for ch in gql('query { channels(input: {organizationId: "%s"}) { id name displayName service } }' % org["id"], key)["channels"]:
+                    for ch in gql('query { channels(input: {organizationId: "%s"}) { id name displayName service isDisconnected } }' % org["id"], key)["channels"]:
                         _channels.append(dict(ch, key=key))
             except Exception as e:
                 print(f"::warning::Buffer account behind {name} could not be read: {str(e)[:200]}", flush=True)

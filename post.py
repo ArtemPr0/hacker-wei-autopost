@@ -111,6 +111,8 @@ def via_buffer(service, handle, urls, caption, video=False, when=None, link=None
     ch = common.buffer_channel(service, handle)
     if not ch:
         return "not connected in Buffer: %s (connected: %s)" % (handle, ", ".join(f"{c.get('service')} {c.get('name')}" for c in common.buffer_channels()) or "none")
+    if ch.get("isDisconnected"):   # hold the post instead of handing Buffer a post that is certain to fail and be lost
+        return "held: %s %s is disconnected in Buffer (refresh the channel to resume)" % (service, handle)
     kind = "video" if video else "image"
     assets = ", ".join('{%s: {url: %s}}' % (kind, json.dumps(u)) for u in urls)
     meta = ""
