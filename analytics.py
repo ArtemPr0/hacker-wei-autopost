@@ -77,6 +77,12 @@ def main():
             except Exception: em = "?"
             print("DEBUG account", kname, em)
         for org in orgs:
+            if os.environ.get("DEBUG"):   # every scalar field of each channel, to diagnose disconnects
+                allf = [f for f in CF if scalar(CF[f])]
+                try:
+                    for c in common.gql('query { channels(input: {organizationId: "%s"}) { %s } }' % (org["id"], " ".join(allf)), key)["channels"]:
+                        print("DEBUG channel", kname, json.dumps(c)[:1500])
+                except Exception as e: print("DEBUG channel fields failed", str(e)[:300])
             try: chans = common.gql('query { channels(input: {organizationId: "%s"}) { %s } }' % (org["id"], " ".join(want_chan)), key)["channels"]
             except Exception as e: out["errors"].append(f"{kname} channels: {str(e)[:200]}"); continue
             for ch in chans:
