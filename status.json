@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:27:40Z",
+ "updated": "2026-12-10T19:06:35Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -10,8 +10,8 @@
    "id": "hacker",
    "name": "Hacker Wei",
    "handle": "hacker.wei",
-   "format": "AI job hack carousels, plus vault posts from the MARKETING chat",
-   "writer": "Free AI writes 5 hacks per carousel",
+   "format": "Videos (the format that works on this account), every other day",
+   "writer": "None (AI carousel writer switched off 10 Dec: its carousels got 0 to 2 views while Hacker Wei's videos got about 600)",
    "platforms": [
     "instagram",
     "tiktok"
@@ -19,97 +19,18 @@
    "instagram": "hacker.weii",
    "tiktok": "hacker.wei",
    "linkedin": "",
-   "per_day": 3,
-   "has_writer": true,
-   "active": true,
+   "per_day": 1,
+   "has_writer": false,
+   "active": false,
    "paused": true,
-   "schedule": "Up to 3 a day at 07:30, 11:00, 19:00 UTC today (best two windows plus one new time)",
-   "waiting": 6,
+   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
+   "waiting": 0,
    "vault_waiting": 0,
    "posted": 60,
    "manual": false,
    "off": false,
    "mirror": true,
-   "next": [
-    {
-     "id": "055",
-     "title": "Drawing a blank in an interview happens to everyone. Here is how to save the moment without panicking.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/055_1.jpg"
-    },
-    {
-     "id": "056",
-     "title": "Just got an interview invite? Here is how to reply professionally, confirm key details, and set yourself up for success.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "question"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/056_1.jpg"
-    },
-    {
-     "id": "057",
-     "title": "Got a job offer? Get your onboarding paperwork sorted now so your first payday goes smoothly.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "question"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/057_1.jpg"
-    },
-    {
-     "id": "058",
-     "title": "Stop re-typing your uni details and STAR answers on every application form. Build a master doc to speed up your job hunt.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/058_1.jpg"
-    },
-    {
-     "id": "059",
-     "title": "Most CV bullets read like a dull list of duties. Here is how to make yours stand out to recruiters.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/059_1.jpg"
-    },
-    {
-     "id": "060",
-     "title": "Graduate scheme deadlines look fixed, but many close weeks early. Here is how to stay ahead of rolling recruitment.",
-     "slides": 7,
-     "tags": {
-      "format": "carousel",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/060_1.jpg"
-    }
-   ],
+   "next": [],
    "hand": [],
    "recent": [
     {
@@ -121,7 +42,7 @@
      "tiktok": "sent (scheduled in Buffer for 2026-12-09T11:00:00.000Z, post 6b17e6811c781cfeae725a68)",
      "timed": true,
      "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/054_1.jpg"
+     "cover": null
     },
     {
      "id": "053",
@@ -132,7 +53,7 @@
      "tiktok": "sent (scheduled in Buffer for 2026-12-08T19:00:00.000Z, post 6b17472b471145638bda4a78)",
      "timed": true,
      "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/053_1.jpg"
+     "cover": null
     },
     {
      "id": "052",
@@ -143,7 +64,7 @@
      "tiktok": "sent (scheduled in Buffer for 2026-12-08T17:00:00.000Z, post 6b17472a61413e7533a19d0f)",
      "timed": true,
      "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/052_1.jpg"
+     "cover": null
     },
     {
      "id": "051",
@@ -154,7 +75,7 @@
      "tiktok": "sent (scheduled in Buffer for 2026-12-08T11:00:00.000Z, post 6b174729471145638bda49dd)",
      "timed": true,
      "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/051_1.jpg"
+     "cover": null
     },
     {
      "id": "050",
@@ -165,7 +86,7 @@
      "tiktok": "sent (scheduled in Buffer for 2026-12-07T19:00:00.000Z, post 6b15b87ad2f760b7339be69f)",
      "timed": true,
      "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/050_1.jpg"
+     "cover": null
     },
     {
      "id": "049",
@@ -176,7 +97,7 @@
      "tiktok": "sent (scheduled in Buffer for 2026-12-07T11:00:00.000Z, post 6b15b879d2f760b7339be63d)",
      "timed": true,
      "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/049_1.jpg"
+     "cover": null
     },
     {
      "id": "048",
@@ -187,7 +108,7 @@
      "tiktok": "sent (scheduled in Buffer for 2026-12-07T07:30:00.000Z, post 6b153bea1c202fc1dc794f3d)",
      "timed": true,
      "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/048_1.jpg"
+     "cover": null
     },
     {
      "id": "047",
@@ -198,7 +119,7 @@
      "tiktok": "sent (scheduled in Buffer for 2026-12-06T15:00:00.000Z, post 6b1478a3917a597feb588747)",
      "timed": true,
      "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/posts/047_1.jpg"
+     "cover": null
     }
    ],
    "connected": {
