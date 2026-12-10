@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:23:20Z",
+ "updated": "2026-12-10T15:24:56Z",
  "days": 28,
  "min_posts": 5,
  "windows": [
@@ -320,14 +320,14 @@
    "brand_id": "pathwei",
    "service": "tiktok",
    "handle": "pathwei_ai",
-   "posts": 15,
+   "posts": 14,
    "format": {
     "status": "testing",
     "groups": [
      {
       "value": "video",
-      "median": 7348,
-      "posts": 15
+      "median": 8091,
+      "posts": 14
      }
     ]
    },
@@ -336,8 +336,8 @@
     "groups": [
      {
       "value": "15:00",
-      "median": 17964,
-      "posts": 4
+      "median": 29836,
+      "posts": 3
      },
      {
       "value": "11:00",
@@ -352,17 +352,7 @@
     ]
    },
    "hook": {
-    "status": "known",
-    "best": {
-     "value": "statement",
-     "median": 6518,
-     "posts": 6
-    },
-    "runner_up": {
-     "value": "question",
-     "median": 2265,
-     "posts": 5
-    },
+    "status": "testing",
     "groups": [
      {
       "value": "confession",
@@ -381,8 +371,8 @@
      },
      {
       "value": "question",
-      "median": 2265,
-      "posts": 5
+      "median": 4962,
+      "posts": 4
      }
     ]
    },
