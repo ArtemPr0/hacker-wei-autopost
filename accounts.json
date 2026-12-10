@@ -6,17 +6,23 @@
       "name": "Hacker Wei",
       "handle": "hacker.wei",
       "dir": "posts",
-      "profile": "hacker",
       "series": "Job hacks",
-      "per_day": 3,
+      "per_day": 1,
       "instagram": "hacker.weii",
       "tiktok": "hacker.wei",
-      "format": "AI job hack carousels, plus vault posts from the MARKETING chat",
-      "writer": "Free AI writes 5 hacks per carousel",
+      "format": "Videos (the format that works on this account), every other day",
+      "writer": "None (AI carousel writer switched off 10 Dec: its carousels got 0 to 2 views while Hacker Wei's videos got about 600)",
       "instagram_via": "buffer",
       "mirror": true,
       "instagram_first": 1,
-      "cadence": "Paused on 8 Dec: TikTok looks restricted (most posts 0 views)"
+      "cadence": "Paused until new videos arrive; then every other day",
+      "profile_off": "hacker",
+      "days": [
+        0,
+        2,
+        4,
+        6
+      ]
     },
     {
       "id": "pirate",
