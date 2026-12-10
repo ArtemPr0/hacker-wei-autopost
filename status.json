@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:26:02Z",
+ "updated": "2026-12-10T18:27:40Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -1100,16 +1100,92 @@
    "linkedin": "",
    "per_day": 1,
    "has_writer": false,
-   "active": false,
+   "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 0,
-   "vault_waiting": 0,
+   "waiting": 5,
+   "vault_waiting": 5,
    "posted": 31,
    "manual": false,
    "off": false,
    "mirror": false,
-   "next": [],
+   "next": [
+    {
+     "id": "vault/20261211-1700-ig-jacketbeans",
+     "title": "Crispy skin, fluffy middle, under \u00a31. The jacket potato never lets you down.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Under \u00a31",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261211-1700-ig-jacketbeans_1.jpg",
+     "at": "2026-12-11T17:00:00Z",
+     "platform": "instagram"
+    },
+    {
+     "id": "vault/20261213-1700-ig-shakshuka",
+     "title": "Eggs, a tin of tomatoes and 20 minutes. This is the one-pan dinner that looks far fancier than it is.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Under \u00a31",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261213-1700-ig-shakshuka_1.jpg",
+     "at": "2026-12-13T17:00:00Z",
+     "platform": "instagram"
+    },
+    {
+     "id": "vault/20261216-1700-ig-pestopeas",
+     "title": "Ten minutes, one pan, under \u00a31. Pesto pasta with peas for the nights you have zero energy.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Under \u00a31",
+      "hook": "number"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261216-1700-ig-pestopeas_1.jpg",
+     "at": "2026-12-16T17:00:00Z",
+     "platform": "instagram"
+    },
+    {
+     "id": "vault/20261218-1700-ig-tunapasta",
+     "title": "A tin of tuna and a tin of tomatoes. That's dinner. Spicy tuna pasta in 15 minutes.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Under \u00a31",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261218-1700-ig-tunapasta_1.jpg",
+     "at": "2026-12-18T17:00:00Z",
+     "platform": "instagram"
+    },
+    {
+     "id": "vault/20261220-1700-ig-leekpotatosoup",
+     "title": "Three bowls of soup for under \u00a31 each. Leek and potato, the cosiest thing you can make in December.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Under \u00a31",
+      "hook": "number"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261220-1700-ig-leekpotatosoup_1.jpg",
+     "at": "2026-12-20T17:00:00Z",
+     "platform": "instagram"
+    }
+   ],
    "hand": [],
    "recent": [
     {

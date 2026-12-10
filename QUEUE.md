@@ -902,9 +902,77 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**0 waiting** (0 from the vault). 31 posted by the system so far.
+**5 waiting** (5 from the vault). 31 posted by the system so far.
 
-Nothing waiting.
+### vault/20261211-1700-ig-jacketbeans
+
+<a href="vault/chef/20261211-1700-ig-jacketbeans_1.jpg"><img src="vault/chef/20261211-1700-ig-jacketbeans_1.jpg" width="110"></a> <a href="vault/chef/20261211-1700-ig-jacketbeans_2.jpg"><img src="vault/chef/20261211-1700-ig-jacketbeans_2.jpg" width="110"></a> <a href="vault/chef/20261211-1700-ig-jacketbeans_3.jpg"><img src="vault/chef/20261211-1700-ig-jacketbeans_3.jpg" width="110"></a> <a href="vault/chef/20261211-1700-ig-jacketbeans_4.jpg"><img src="vault/chef/20261211-1700-ig-jacketbeans_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Crispy skin, fluffy middle, under £1. The jacket potato never lets you down.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20261213-1700-ig-shakshuka
+
+<a href="vault/chef/20261213-1700-ig-shakshuka_1.jpg"><img src="vault/chef/20261213-1700-ig-shakshuka_1.jpg" width="110"></a> <a href="vault/chef/20261213-1700-ig-shakshuka_2.jpg"><img src="vault/chef/20261213-1700-ig-shakshuka_2.jpg" width="110"></a> <a href="vault/chef/20261213-1700-ig-shakshuka_3.jpg"><img src="vault/chef/20261213-1700-ig-shakshuka_3.jpg" width="110"></a> <a href="vault/chef/20261213-1700-ig-shakshuka_4.jpg"><img src="vault/chef/20261213-1700-ig-shakshuka_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Eggs, a tin of tomatoes and 20 minutes. This is the one-pan dinner that looks far fancier than it is.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20261216-1700-ig-pestopeas
+
+<a href="vault/chef/20261216-1700-ig-pestopeas_1.jpg"><img src="vault/chef/20261216-1700-ig-pestopeas_1.jpg" width="110"></a> <a href="vault/chef/20261216-1700-ig-pestopeas_2.jpg"><img src="vault/chef/20261216-1700-ig-pestopeas_2.jpg" width="110"></a> <a href="vault/chef/20261216-1700-ig-pestopeas_3.jpg"><img src="vault/chef/20261216-1700-ig-pestopeas_3.jpg" width="110"></a> <a href="vault/chef/20261216-1700-ig-pestopeas_4.jpg"><img src="vault/chef/20261216-1700-ig-pestopeas_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Ten minutes, one pan, under £1. Pesto pasta with peas for the nights you have zero energy.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20261218-1700-ig-tunapasta
+
+<a href="vault/chef/20261218-1700-ig-tunapasta_1.jpg"><img src="vault/chef/20261218-1700-ig-tunapasta_1.jpg" width="110"></a> <a href="vault/chef/20261218-1700-ig-tunapasta_2.jpg"><img src="vault/chef/20261218-1700-ig-tunapasta_2.jpg" width="110"></a> <a href="vault/chef/20261218-1700-ig-tunapasta_3.jpg"><img src="vault/chef/20261218-1700-ig-tunapasta_3.jpg" width="110"></a> <a href="vault/chef/20261218-1700-ig-tunapasta_4.jpg"><img src="vault/chef/20261218-1700-ig-tunapasta_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+A tin of tuna and a tin of tomatoes. That's dinner. Spicy tuna pasta in 15 minutes.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20261220-1700-ig-leekpotatosoup
+
+<a href="vault/chef/20261220-1700-ig-leekpotatosoup_1.jpg"><img src="vault/chef/20261220-1700-ig-leekpotatosoup_1.jpg" width="110"></a> <a href="vault/chef/20261220-1700-ig-leekpotatosoup_2.jpg"><img src="vault/chef/20261220-1700-ig-leekpotatosoup_2.jpg" width="110"></a> <a href="vault/chef/20261220-1700-ig-leekpotatosoup_3.jpg"><img src="vault/chef/20261220-1700-ig-leekpotatosoup_3.jpg" width="110"></a> <a href="vault/chef/20261220-1700-ig-leekpotatosoup_4.jpg"><img src="vault/chef/20261220-1700-ig-leekpotatosoup_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Three bowls of soup for under £1 each. Leek and potato, the cosiest thing you can make in December.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
 
 ## Pathwei App
 
