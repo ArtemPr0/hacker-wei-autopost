@@ -10,21 +10,7 @@ Nothing waiting.
 
 ## Pirate Wei
 
-**16 waiting** (16 from the vault). 17 posted by the system so far.
-
-### vault/20261211-1100-tt-samapplied
-
-<a href="vault/pirate/20261211-1100-tt-samapplied_1.jpg"><img src="vault/pirate/20261211-1100-tt-samapplied_1.jpg" width="110"></a> <a href="vault/pirate/20261211-1100-tt-samapplied_2.jpg"><img src="vault/pirate/20261211-1100-tt-samapplied_2.jpg" width="110"></a> <a href="vault/pirate/20261211-1100-tt-samapplied_3.jpg"><img src="vault/pirate/20261211-1100-tt-samapplied_3.jpg" width="110"></a> <a href="vault/pirate/20261211-1100-tt-samapplied_4.jpg"><img src="vault/pirate/20261211-1100-tt-samapplied_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-sam applied for a grad scheme at 11:58pm. the deadline was midnight.
-
-#graduatejobs #jobsearch #storytime #emails #ukstudents
-```
-
-</details>
+**15 waiting** (15 from the vault). 18 posted by the system so far.
 
 ### vault/20261213-1100-tt-samonlinetest
 
@@ -238,21 +224,7 @@ jordan's old boss was asked for a reference.
 
 ## The Only Wei
 
-**16 waiting** (16 from the vault). 9 posted by the system so far.
-
-### vault/20261211-1100-tt-bezoskindness
-
-<a href="vault/only/20261211-1100-tt-bezoskindness_1.jpg"><img src="vault/only/20261211-1100-tt-bezoskindness_1.jpg" width="110"></a> <a href="vault/only/20261211-1100-tt-bezoskindness_2.jpg"><img src="vault/only/20261211-1100-tt-bezoskindness_2.jpg" width="110"></a> <a href="vault/only/20261211-1100-tt-bezoskindness_3.jpg"><img src="vault/only/20261211-1100-tt-bezoskindness_3.jpg" width="110"></a> <a href="vault/only/20261211-1100-tt-bezoskindness_4.jpg"><img src="vault/only/20261211-1100-tt-bezoskindness_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-jeff bezos made his grandmother cry when he was 10. his grandfather's reply stuck with him for life.
-
-#jeffbezos #quotes #mindset #careeradvice #graduates
-```
-
-</details>
+**15 waiting** (15 from the vault). 10 posted by the system so far.
 
 ### vault/20261213-1100-tt-rowlingfailure
 
@@ -472,21 +444,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**16 waiting** (16 from the vault). 9 posted by the system so far.
-
-### vault/20261211-1900-tt-probationep1
-
-<a href="vault/stories/20261211-1900-tt-probationep1_1.jpg"><img src="vault/stories/20261211-1900-tt-probationep1_1.jpg" width="110"></a> <a href="vault/stories/20261211-1900-tt-probationep1_2.jpg"><img src="vault/stories/20261211-1900-tt-probationep1_2.jpg" width="110"></a> <a href="vault/stories/20261211-1900-tt-probationep1_3.jpg"><img src="vault/stories/20261211-1900-tt-probationep1_3.jpg" width="110"></a> <a href="vault/stories/20261211-1900-tt-probationep1_4.jpg"><img src="vault/stories/20261211-1900-tt-probationep1_4.jpg" width="110"></a> <a href="vault/stories/20261211-1900-tt-probationep1_5.jpg"><img src="vault/stories/20261211-1900-tt-probationep1_5.jpg" width="110"></a> <a href="vault/stories/20261211-1900-tt-probationep1_6.jpg"><img src="vault/stories/20261211-1900-tt-probationep1_6.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-maya started a new job. the office was on a floor the lift didn't go to. (ep 1)
-
-#storytime #fiction #corporatelife #weistories #series
-```
-
-</details>
+**15 waiting** (15 from the vault). 10 posted by the system so far.
 
 ### vault/20261213-1900-tt-probationep2
 
@@ -760,21 +718,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**5 waiting** (5 from the vault). 31 posted by the system so far.
-
-### vault/20261211-1700-ig-jacketbeans
-
-<a href="vault/chef/20261211-1700-ig-jacketbeans_1.jpg"><img src="vault/chef/20261211-1700-ig-jacketbeans_1.jpg" width="110"></a> <a href="vault/chef/20261211-1700-ig-jacketbeans_2.jpg"><img src="vault/chef/20261211-1700-ig-jacketbeans_2.jpg" width="110"></a> <a href="vault/chef/20261211-1700-ig-jacketbeans_3.jpg"><img src="vault/chef/20261211-1700-ig-jacketbeans_3.jpg" width="110"></a> <a href="vault/chef/20261211-1700-ig-jacketbeans_4.jpg"><img src="vault/chef/20261211-1700-ig-jacketbeans_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Crispy skin, fluffy middle, under £1. The jacket potato never lets you down.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
+**4 waiting** (4 from the vault). 32 posted by the system so far.
 
 ### vault/20261213-1700-ig-shakshuka
 
@@ -834,21 +778,7 @@ Three bowls of soup for under £1 each. Leek and potato, the cosiest thing you c
 
 ## Pathwei App
 
-**12 waiting** (12 from the vault). 3 posted by the system so far.
-
-### vault/20261211-1500-ig-rejectedattheonlinetest
-
-<a href="vault/pathweiapp/20261211-1500-ig-rejectedattheonlinetest_1.jpg"><img src="vault/pathweiapp/20261211-1500-ig-rejectedattheonlinetest_1.jpg" width="110"></a> <a href="vault/pathweiapp/20261211-1500-ig-rejectedattheonlinetest_2.jpg"><img src="vault/pathweiapp/20261211-1500-ig-rejectedattheonlinetest_2.jpg" width="110"></a> <a href="vault/pathweiapp/20261211-1500-ig-rejectedattheonlinetest_3.jpg"><img src="vault/pathweiapp/20261211-1500-ig-rejectedattheonlinetest_3.jpg" width="110"></a> <a href="vault/pathweiapp/20261211-1500-ig-rejectedattheonlinetest_4.jpg"><img src="vault/pathweiapp/20261211-1500-ig-rejectedattheonlinetest_4.jpg" width="110"></a> <a href="vault/pathweiapp/20261211-1500-ig-rejectedattheonlinetest_5.jpg"><img src="vault/pathweiapp/20261211-1500-ig-rejectedattheonlinetest_5.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Rejected straight after the online test? It's rarely about being 'bad at maths'. Three fixes, and the shortcut on the last slide.
-
-#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
-```
-
-</details>
+**11 waiting** (11 from the vault). 4 posted by the system so far.
 
 ### vault/20261214-1500-ig-tellmeaboutyourself
 

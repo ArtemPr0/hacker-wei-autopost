@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:06:35Z",
+ "updated": "2026-12-11T04:32:47Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -23,7 +23,7 @@
    "has_writer": false,
    "active": false,
    "paused": true,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 11:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 60,
@@ -144,29 +144,14 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 16,
-   "vault_waiting": 16,
-   "posted": 17,
+   "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
+   "waiting": 15,
+   "vault_waiting": 15,
+   "posted": 18,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261211-1100-tt-samapplied",
-     "title": "sam applied for a grad scheme at 11:58pm. the deadline was midnight.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Sam's inbox",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261211-1100-tt-samapplied_1.jpg",
-     "at": "2026-12-11T11:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261213-1100-tt-samonlinetest",
      "title": "sam's online test had 3 sections. sam finished 2.",
@@ -241,10 +226,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261220-1100-tt-samoffer_1.jpg",
      "at": "2026-12-20T11:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261221-1100-tt-samnegotiation",
+     "title": "sam's dad said 'always negotiate'. sam tried.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Sam's inbox",
+      "hook": "question"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261221-1100-tt-samnegotiation_1.jpg",
+     "at": "2026-12-21T11:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261211-1100-tt-samapplied",
+     "title": "sam applied for a grad scheme at 11:58pm. the deadline was midnight.",
+     "date": "2026-12-11",
+     "at": "2026-12-11T07:30:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-11T07:30:00.000Z, post 6b1b7ce4d26164b7b9e71050)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261211-1100-tt-samapplied_1.jpg"
+    },
     {
      "id": "vault/20261130-1900-tt-memereplyall",
      "title": "reply all. goodbye.",
@@ -321,17 +332,6 @@
      "timed": true,
      "by_hand": false,
      "cover": null
-    },
-    {
-     "id": "vault/20261127-0730-tt-inboxstorypt4thequestion",
-     "title": "one question at the end of the interview did this",
-     "date": "2026-11-27",
-     "at": "2026-11-27T15:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-27T15:00:00.000Z, post 6b08b280a579402cbee060eb)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261127-0730-tt-inboxstorypt4thequestion_1.jpg"
     }
    ],
    "connected": {
@@ -356,29 +356,14 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 16,
-   "vault_waiting": 16,
-   "posted": 9,
+   "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
+   "waiting": 15,
+   "vault_waiting": 15,
+   "posted": 10,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261211-1100-tt-bezoskindness",
-     "title": "jeff bezos made his grandmother cry when he was 10. his grandfather's reply stuck with him for life.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Real quotes",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261211-1100-tt-bezoskindness_1.jpg",
-     "at": "2026-12-11T11:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261213-1100-tt-rowlingfailure",
      "title": "before harry potter, j.k. rowling called herself the biggest failure she knew. here's what she told harvard.",
@@ -453,10 +438,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261220-1100-tt-buffettreputation_1.jpg",
      "at": "2026-12-20T11:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261221-1100-tt-obamaaskforhelp",
+     "title": "michelle obama's best career advice is something most of us are too proud to do.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Real quotes",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261221-1100-tt-obamaaskforhelp_1.jpg",
+     "at": "2026-12-21T11:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261211-1100-tt-bezoskindness",
+     "title": "jeff bezos made his grandmother cry when he was 10. his grandfather's reply stuck with him for life.",
+     "date": "2026-12-11",
+     "at": "2026-12-11T15:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-11T15:00:00.000Z, post 6b1b7ce58bef3245b3570427)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261211-1100-tt-bezoskindness_1.jpg"
+    },
     {
      "id": "vault/20261130-1500-tt-unwrittenrulepromotion",
      "title": "the unwritten rule of corporate life",
@@ -533,17 +544,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261124-0730-tt-quotestoryjensenhuang_1.jpg"
-    },
-    {
-     "id": "vault/20261120-0730-tt-carousel-stevemartin-tenyears",
-     "title": "it took him 10 years to get good. then everything changed.",
-     "date": "2026-11-23",
-     "at": "2026-11-23T18:30:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-23T18:30:00.000Z, post 6b037da8d864a0110504a05f)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261120-0730-tt-carousel-stevemartin-tenyears_1.jpg"
     }
    ],
    "connected": {
@@ -567,7 +567,7 @@
    "has_writer": false,
    "active": false,
    "paused": true,
-   "schedule": "Up to 2 a day at 07:30, 17:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 2 a day at 07:30, 21:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 16,
@@ -687,29 +687,14 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 16,
-   "vault_waiting": 16,
-   "posted": 9,
+   "schedule": "Up to 1 a day at 19:00 UTC today (best two windows plus one new time)",
+   "waiting": 15,
+   "vault_waiting": 15,
+   "posted": 10,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261211-1900-tt-probationep1",
-     "title": "maya started a new job. the office was on a floor the lift didn't go to. (ep 1)",
-     "slides": 6,
-     "tags": {
-      "format": "carousel",
-      "series": "Probation",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261211-1900-tt-probationep1_1.jpg",
-     "at": "2026-12-11T19:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261213-1900-tt-probationep2",
      "title": "the handbook had 40 rules. rule 40 was blacked out. (ep 2)",
@@ -784,10 +769,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261220-1900-tt-probationep6_1.jpg",
      "at": "2026-12-20T19:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261221-1900-tt-probationep7",
+     "title": "maya finally found rule 40. it was in her contract all along. (ep 7)",
+     "slides": 6,
+     "tags": {
+      "format": "carousel",
+      "series": "Probation",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261221-1900-tt-probationep7_1.jpg",
+     "at": "2026-12-21T19:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261211-1900-tt-probationep1",
+     "title": "maya started a new job. the office was on a floor the lift didn't go to. (ep 1)",
+     "date": "2026-12-11",
+     "at": "2026-12-11T19:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-11T19:00:00.000Z, post 6b1b7ce604d05f6a736d6ff5)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261211-1900-tt-probationep1_1.jpg"
+    },
     {
      "id": "vault/20261130-1100-tt-theothercandidateep4thedeal",
      "title": "part 4. they offered you a deal. read clause nine.",
@@ -864,17 +875,6 @@
      "timed": true,
      "by_hand": false,
      "cover": null
-    },
-    {
-     "id": "vault/20261120-2130-tt-afterhours-ep2-thecleanersrules",
-     "title": "part 2. the cleaner left a list of rules",
-     "date": "2026-11-20",
-     "at": "2026-11-20T21:30:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-20T21:30:00.000Z, post 6aff7a5e5a09fa1760f3c1a1)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {
@@ -899,7 +899,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 3 a day at 07:30, 15:00, 19:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 3 a day at 11:00, 15:00, 19:00 UTC today (best two windows plus one new time)",
    "waiting": 4,
    "vault_waiting": 4,
    "posted": 0,
@@ -1023,29 +1023,14 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 5,
-   "vault_waiting": 5,
-   "posted": 31,
+   "schedule": "Up to 1 a day at 19:00 UTC today (best two windows plus one new time)",
+   "waiting": 4,
+   "vault_waiting": 4,
+   "posted": 32,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261211-1700-ig-jacketbeans",
-     "title": "Crispy skin, fluffy middle, under \u00a31. The jacket potato never lets you down.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Under \u00a31",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261211-1700-ig-jacketbeans_1.jpg",
-     "at": "2026-12-11T17:00:00Z",
-     "platform": "instagram"
-    },
     {
      "id": "vault/20261213-1700-ig-shakshuka",
      "title": "Eggs, a tin of tomatoes and 20 minutes. This is the one-pan dinner that looks far fancier than it is.",
@@ -1109,6 +1094,17 @@
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261211-1700-ig-jacketbeans",
+     "title": "Crispy skin, fluffy middle, under \u00a31. The jacket potato never lets you down.",
+     "date": "2026-12-11",
+     "at": "2026-12-11T19:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261211-1700-ig-jacketbeans_1.jpg"
+    },
     {
      "id": "vault/20261130-1900-ig-chickpeacoconutcurry",
      "title": "A creamy curry from the cupboard, under \u00a31 a portion.",
@@ -1185,17 +1181,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261128-1900-ig-chickenfajitatraybake_1.jpg"
-    },
-    {
-     "id": "vault/20261128-1500-ig-loadedovennachos",
-     "title": "Saturday film night nachos for under \u00a31.50 each.",
-     "date": "2026-11-28",
-     "at": "2026-11-28T11:00:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261128-1500-ig-loadedovennachos_1.jpg"
     }
    ],
    "connected": {
@@ -1218,29 +1203,14 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 12,
-   "vault_waiting": 12,
-   "posted": 3,
+   "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
+   "waiting": 11,
+   "vault_waiting": 11,
+   "posted": 4,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261211-1500-ig-rejectedattheonlinetest",
-     "title": "Rejected straight after the online test? It's rarely about being 'bad at maths'. Three fixes, and the shortcut on the last slide.",
-     "slides": 5,
-     "tags": {
-      "format": "carousel",
-      "series": "Applications",
-      "hook": "question"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20261211-1500-ig-rejectedattheonlinetest_1.jpg",
-     "at": "2026-12-11T15:00:00Z",
-     "platform": "instagram"
-    },
     {
      "id": "vault/20261214-1500-ig-tellmeaboutyourself",
      "title": "Every interview starts with it, and most people wing it. Here's a simple structure for 'tell me about yourself'.",
@@ -1315,10 +1285,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20261223-1500-ig-questionstoask_1.jpg",
      "at": "2026-12-23T15:00:00Z",
      "platform": "instagram"
+    },
+    {
+     "id": "vault/20261225-1500-ig-newyearcvreset",
+     "title": "Before the January rush, give your CV a proper reset. Three changes that make the biggest difference.",
+     "slides": 5,
+     "tags": {
+      "format": "carousel",
+      "series": "CV",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20261225-1500-ig-newyearcvreset_1.jpg",
+     "at": "2026-12-25T15:00:00Z",
+     "platform": "instagram"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261211-1500-ig-rejectedattheonlinetest",
+     "title": "Rejected straight after the online test? It's rarely about being 'bad at maths'. Three fixes, and the shortcut on the last slide.",
+     "date": "2026-12-11",
+     "at": "2026-12-11T15:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20261211-1500-ig-rejectedattheonlinetest_1.jpg"
+    },
     {
      "id": "vault/20261130-1900-ig-cvcomparewithyouryear",
      "title": "Three checks to run on your CV tonight, and a quicker way to see where you stand on the last slide.",
