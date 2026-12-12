@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:12:07Z",
+ "updated": "2026-12-12T11:54:18Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -23,7 +23,7 @@
    "has_writer": false,
    "active": false,
    "paused": true,
-   "schedule": "Up to 1 a day at 11:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 60,
@@ -144,29 +144,14 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at 11:00 UTC today (best two windows plus one new time)",
-   "waiting": 15,
-   "vault_waiting": 15,
-   "posted": 18,
+   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
+   "waiting": 14,
+   "vault_waiting": 14,
+   "posted": 19,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261213-1100-tt-samonlinetest",
-     "title": "sam's online test had 3 sections. sam finished 2.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Sam's inbox",
-      "hook": "number"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261213-1100-tt-samonlinetest_1.jpg",
-     "at": "2026-12-13T11:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261214-1100-tt-samvideointerview",
      "title": "they said 'record a video interview'. nobody said the cat would join.",
@@ -241,10 +226,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261221-1100-tt-samnegotiation_1.jpg",
      "at": "2026-12-21T11:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261223-1100-tt-samdayone",
+     "title": "sam's first day. the welcome email had 14 attachments.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Sam's inbox",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261223-1100-tt-samdayone_1.jpg",
+     "at": "2026-12-23T11:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261213-1100-tt-samonlinetest",
+     "title": "sam's online test had 3 sections. sam finished 2.",
+     "date": "2026-12-13",
+     "at": "2026-12-13T11:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-13T11:00:00.000Z, post 6b1d35e06424bceeb213bc37)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261213-1100-tt-samonlinetest_1.jpg"
+    },
     {
      "id": "vault/20261211-1100-tt-samapplied",
      "title": "sam applied for a grad scheme at 11:58pm. the deadline was midnight.",
@@ -321,17 +332,6 @@
      "timed": true,
      "by_hand": false,
      "cover": null
-    },
-    {
-     "id": "vault/20261127-1500-tt-memelikeafamily",
-     "title": "we're like a family here",
-     "date": "2026-11-27",
-     "at": "2026-11-27T19:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-27T19:00:00.000Z, post 6b08b281c281f698381b7420)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {
@@ -356,7 +356,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
    "waiting": 15,
    "vault_waiting": 15,
    "posted": 10,
@@ -567,7 +567,7 @@
    "has_writer": false,
    "active": false,
    "paused": true,
-   "schedule": "Up to 2 a day at 07:30, 21:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 2 a day at 07:30, 11:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 16,
@@ -687,7 +687,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at 19:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
    "waiting": 15,
    "vault_waiting": 15,
    "posted": 10,
@@ -899,7 +899,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 3 a day at 11:00, 15:00, 19:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 3 a day at 09:00, 15:00, 19:00 UTC today (best two windows plus one new time)",
    "waiting": 4,
    "vault_waiting": 4,
    "posted": 0,
@@ -1023,7 +1023,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at 19:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
    "waiting": 4,
    "vault_waiting": 4,
    "posted": 32,
@@ -1203,7 +1203,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
    "waiting": 11,
    "vault_waiting": 11,
    "posted": 4,

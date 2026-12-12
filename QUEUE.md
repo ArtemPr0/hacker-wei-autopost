@@ -10,21 +10,7 @@ Nothing waiting.
 
 ## Pirate Wei
 
-**15 waiting** (15 from the vault). 18 posted by the system so far.
-
-### vault/20261213-1100-tt-samonlinetest
-
-<a href="vault/pirate/20261213-1100-tt-samonlinetest_1.jpg"><img src="vault/pirate/20261213-1100-tt-samonlinetest_1.jpg" width="110"></a> <a href="vault/pirate/20261213-1100-tt-samonlinetest_2.jpg"><img src="vault/pirate/20261213-1100-tt-samonlinetest_2.jpg" width="110"></a> <a href="vault/pirate/20261213-1100-tt-samonlinetest_3.jpg"><img src="vault/pirate/20261213-1100-tt-samonlinetest_3.jpg" width="110"></a> <a href="vault/pirate/20261213-1100-tt-samonlinetest_4.jpg"><img src="vault/pirate/20261213-1100-tt-samonlinetest_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-sam's online test had 3 sections. sam finished 2.
-
-#onlinetest #graduatejobs #jobsearch #storytime #ukstudents
-```
-
-</details>
+**14 waiting** (14 from the vault). 19 posted by the system so far.
 
 ### vault/20261214-1100-tt-samvideointerview
 
