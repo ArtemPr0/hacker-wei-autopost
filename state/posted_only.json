@@ -98,6 +98,18 @@
    "instagram_error": "held: instagram weigradjobs is disconnected in Buffer (refresh the channel to resume)",
    "planned_at": "2026-12-11T11:00:00Z",
    "instagram_tries": 3
+  },
+  {
+   "post": "vault/20261213-1100-tt-rowlingfailure",
+   "date": "2026-12-13",
+   "at": "2026-12-13T15:00:00Z",
+   "media_id": null,
+   "title": "before harry potter, j.k. rowling called herself the biggest failure she knew. here's what she told harvard.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-13T15:00:00.000Z, post 6b1e22c774fb133409303ac7)",
+   "instagram_error": "held: instagram weigradjobs is disconnected in Buffer (refresh the channel to resume)",
+   "planned_at": "2026-12-13T11:00:00Z",
+   "instagram_tries": 1
   }
  ]
 }

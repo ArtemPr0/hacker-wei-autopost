@@ -210,21 +210,7 @@ jordan's old boss was asked for a reference.
 
 ## The Only Wei
 
-**15 waiting** (15 from the vault). 10 posted by the system so far.
-
-### vault/20261213-1100-tt-rowlingfailure
-
-<a href="vault/only/20261213-1100-tt-rowlingfailure_1.jpg"><img src="vault/only/20261213-1100-tt-rowlingfailure_1.jpg" width="110"></a> <a href="vault/only/20261213-1100-tt-rowlingfailure_2.jpg"><img src="vault/only/20261213-1100-tt-rowlingfailure_2.jpg" width="110"></a> <a href="vault/only/20261213-1100-tt-rowlingfailure_3.jpg"><img src="vault/only/20261213-1100-tt-rowlingfailure_3.jpg" width="110"></a> <a href="vault/only/20261213-1100-tt-rowlingfailure_4.jpg"><img src="vault/only/20261213-1100-tt-rowlingfailure_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-before harry potter, j.k. rowling called herself the biggest failure she knew. here's what she told harvard.
-
-#jkrowling #quotes #mindset #careeradvice #graduates
-```
-
-</details>
+**14 waiting** (14 from the vault). 11 posted by the system so far.
 
 ### vault/20261214-1100-tt-mcravenbed
 
@@ -430,21 +416,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**15 waiting** (15 from the vault). 10 posted by the system so far.
-
-### vault/20261213-1900-tt-probationep2
-
-<a href="vault/stories/20261213-1900-tt-probationep2_1.jpg"><img src="vault/stories/20261213-1900-tt-probationep2_1.jpg" width="110"></a> <a href="vault/stories/20261213-1900-tt-probationep2_2.jpg"><img src="vault/stories/20261213-1900-tt-probationep2_2.jpg" width="110"></a> <a href="vault/stories/20261213-1900-tt-probationep2_3.jpg"><img src="vault/stories/20261213-1900-tt-probationep2_3.jpg" width="110"></a> <a href="vault/stories/20261213-1900-tt-probationep2_4.jpg"><img src="vault/stories/20261213-1900-tt-probationep2_4.jpg" width="110"></a> <a href="vault/stories/20261213-1900-tt-probationep2_5.jpg"><img src="vault/stories/20261213-1900-tt-probationep2_5.jpg" width="110"></a> <a href="vault/stories/20261213-1900-tt-probationep2_6.jpg"><img src="vault/stories/20261213-1900-tt-probationep2_6.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-the handbook had 40 rules. rule 40 was blacked out. (ep 2)
-
-#storytime #fiction #corporatelife #weistories #series
-```
-
-</details>
+**14 waiting** (14 from the vault). 11 posted by the system so far.
 
 ### vault/20261214-1900-tt-probationep3
 
@@ -704,21 +676,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**4 waiting** (4 from the vault). 32 posted by the system so far.
-
-### vault/20261213-1700-ig-shakshuka
-
-<a href="vault/chef/20261213-1700-ig-shakshuka_1.jpg"><img src="vault/chef/20261213-1700-ig-shakshuka_1.jpg" width="110"></a> <a href="vault/chef/20261213-1700-ig-shakshuka_2.jpg"><img src="vault/chef/20261213-1700-ig-shakshuka_2.jpg" width="110"></a> <a href="vault/chef/20261213-1700-ig-shakshuka_3.jpg"><img src="vault/chef/20261213-1700-ig-shakshuka_3.jpg" width="110"></a> <a href="vault/chef/20261213-1700-ig-shakshuka_4.jpg"><img src="vault/chef/20261213-1700-ig-shakshuka_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Eggs, a tin of tomatoes and 20 minutes. This is the one-pan dinner that looks far fancier than it is.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
+**3 waiting** (3 from the vault). 33 posted by the system so far.
 
 ### vault/20261216-1700-ig-pestopeas
 

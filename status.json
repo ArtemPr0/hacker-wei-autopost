@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:54:18Z",
+ "updated": "2026-12-13T04:45:11Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -23,7 +23,7 @@
    "has_writer": false,
    "active": false,
    "paused": true,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 11:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 60,
@@ -144,7 +144,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
    "waiting": 14,
    "vault_waiting": 14,
    "posted": 19,
@@ -356,29 +356,14 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 15,
-   "vault_waiting": 15,
-   "posted": 10,
+   "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
+   "waiting": 14,
+   "vault_waiting": 14,
+   "posted": 11,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261213-1100-tt-rowlingfailure",
-     "title": "before harry potter, j.k. rowling called herself the biggest failure she knew. here's what she told harvard.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Real quotes",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261213-1100-tt-rowlingfailure_1.jpg",
-     "at": "2026-12-13T11:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261214-1100-tt-mcravenbed",
      "title": "a navy seal admiral told graduates how to change the world. step one is in your bedroom.",
@@ -453,10 +438,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261221-1100-tt-obamaaskforhelp_1.jpg",
      "at": "2026-12-21T11:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261223-1100-tt-muskodds",
+     "title": "spacex failed three times before it reached orbit. this is how musk explained carrying on.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Real quotes",
+      "hook": "number"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261223-1100-tt-muskodds_1.jpg",
+     "at": "2026-12-23T11:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261213-1100-tt-rowlingfailure",
+     "title": "before harry potter, j.k. rowling called herself the biggest failure she knew. here's what she told harvard.",
+     "date": "2026-12-13",
+     "at": "2026-12-13T15:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-13T15:00:00.000Z, post 6b1e22c774fb133409303ac7)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261213-1100-tt-rowlingfailure_1.jpg"
+    },
     {
      "id": "vault/20261211-1100-tt-bezoskindness",
      "title": "jeff bezos made his grandmother cry when he was 10. his grandfather's reply stuck with him for life.",
@@ -533,17 +544,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261125-1100-tt-quotestorymichaeljordan_1.jpg"
-    },
-    {
-     "id": "vault/20261124-0730-tt-quotestoryjensenhuang",
-     "title": "the ceo of nvidia wished stanford students pain and suffering. he meant it kindly.",
-     "date": "2026-11-24",
-     "at": "2026-11-24T07:30:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-24T07:30:00.000Z, post 6b047940ff0a846b7fac6e56)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261124-0730-tt-quotestoryjensenhuang_1.jpg"
     }
    ],
    "connected": {
@@ -567,7 +567,7 @@
    "has_writer": false,
    "active": false,
    "paused": true,
-   "schedule": "Up to 2 a day at 07:30, 11:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 2 a day at 07:30, 15:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 16,
@@ -687,29 +687,14 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 15,
-   "vault_waiting": 15,
-   "posted": 10,
+   "schedule": "Up to 1 a day at 19:00 UTC today (best two windows plus one new time)",
+   "waiting": 14,
+   "vault_waiting": 14,
+   "posted": 11,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261213-1900-tt-probationep2",
-     "title": "the handbook had 40 rules. rule 40 was blacked out. (ep 2)",
-     "slides": 6,
-     "tags": {
-      "format": "carousel",
-      "series": "Probation",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261213-1900-tt-probationep2_1.jpg",
-     "at": "2026-12-13T19:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261214-1900-tt-probationep3",
      "title": "maya used the kettle after 4pm. everyone stopped typing. (ep 3)",
@@ -784,10 +769,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261221-1900-tt-probationep7_1.jpg",
      "at": "2026-12-21T19:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261223-1900-tt-probationep8",
+     "title": "day 90. maya made her decision. (final episode)",
+     "slides": 6,
+     "tags": {
+      "format": "carousel",
+      "series": "Probation",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261223-1900-tt-probationep8_1.jpg",
+     "at": "2026-12-23T19:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261213-1900-tt-probationep2",
+     "title": "the handbook had 40 rules. rule 40 was blacked out. (ep 2)",
+     "date": "2026-12-13",
+     "at": "2026-12-13T19:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-13T19:00:00.000Z, post 6b1e22c874fb133409303ac9)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261213-1900-tt-probationep2_1.jpg"
+    },
     {
      "id": "vault/20261211-1900-tt-probationep1",
      "title": "maya started a new job. the office was on a floor the lift didn't go to. (ep 1)",
@@ -864,17 +875,6 @@
      "timed": true,
      "by_hand": false,
      "cover": null
-    },
-    {
-     "id": "vault/20261124-1900-tt-afterhoursep3themeetingroom",
-     "title": "part 3. the meeting room was booked. by who?",
-     "date": "2026-11-24",
-     "at": "2026-11-24T07:30:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-24T07:30:00.000Z, post 6b0479433a14e6e105dbabe4)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {
@@ -899,7 +899,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 3 a day at 09:00, 15:00, 19:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 3 a day at 13:00, 15:00, 19:00 UTC today (best two windows plus one new time)",
    "waiting": 4,
    "vault_waiting": 4,
    "posted": 0,
@@ -1023,29 +1023,14 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 4,
-   "vault_waiting": 4,
-   "posted": 32,
+   "schedule": "Up to 1 a day at 19:00 UTC today (best two windows plus one new time)",
+   "waiting": 3,
+   "vault_waiting": 3,
+   "posted": 33,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261213-1700-ig-shakshuka",
-     "title": "Eggs, a tin of tomatoes and 20 minutes. This is the one-pan dinner that looks far fancier than it is.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Under \u00a31",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261213-1700-ig-shakshuka_1.jpg",
-     "at": "2026-12-13T17:00:00Z",
-     "platform": "instagram"
-    },
     {
      "id": "vault/20261216-1700-ig-pestopeas",
      "title": "Ten minutes, one pan, under \u00a31. Pesto pasta with peas for the nights you have zero energy.",
@@ -1094,6 +1079,17 @@
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261213-1700-ig-shakshuka",
+     "title": "Eggs, a tin of tomatoes and 20 minutes. This is the one-pan dinner that looks far fancier than it is.",
+     "date": "2026-12-13",
+     "at": "2026-12-13T19:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261213-1700-ig-shakshuka_1.jpg"
+    },
     {
      "id": "vault/20261211-1700-ig-jacketbeans",
      "title": "Crispy skin, fluffy middle, under \u00a31. The jacket potato never lets you down.",
@@ -1170,17 +1166,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261129-0730-ig-bananaoatpancakes_1.jpg"
-    },
-    {
-     "id": "vault/20261128-1900-ig-chickenfajitatraybake",
-     "title": "One tray, four dinners. Chicken fajita traybake for under \u00a32 a portion.",
-     "date": "2026-11-28",
-     "at": "2026-11-28T15:00:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261128-1900-ig-chickenfajitatraybake_1.jpg"
     }
    ],
    "connected": {
