@@ -103,13 +103,22 @@
    "post": "vault/20261213-1100-tt-rowlingfailure",
    "date": "2026-12-13",
    "at": "2026-12-13T15:00:00Z",
-   "media_id": null,
+   "media_id": "sent (shareNow, Buffer post 6b1efb3a5f81751efe290afc)",
    "title": "before harry potter, j.k. rowling called herself the biggest failure she knew. here's what she told harvard.",
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-13T15:00:00.000Z, post 6b1e22c774fb133409303ac7)",
-   "instagram_error": "held: instagram weigradjobs is disconnected in Buffer (refresh the channel to resume)",
    "planned_at": "2026-12-13T11:00:00Z",
    "instagram_tries": 1
+  },
+  {
+   "post": "vault/20261214-1100-tt-mcravenbed",
+   "date": "2026-12-14",
+   "at": "2026-12-14T07:30:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-12-14T07:30:00.000Z, post 6b1efb39409ff957988ead1a)",
+   "title": "a navy seal admiral told graduates how to change the world. step one is in your bedroom.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-14T07:30:00.000Z, post 6b1efb395f81751efe290af9)",
+   "planned_at": "2026-12-14T11:00:00Z"
   }
  ]
 }

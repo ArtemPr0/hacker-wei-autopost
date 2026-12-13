@@ -107,6 +107,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-13T19:00:00.000Z, post 6b1e22c874fb133409303ac9)",
    "planned_at": "2026-12-13T19:00:00Z"
+  },
+  {
+   "post": "vault/20261214-1900-tt-probationep3",
+   "date": "2026-12-14",
+   "at": "2026-12-14T07:30:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-12-14T07:30:00.000Z, post 6b1efb45409ff957988ead51)",
+   "title": "maya used the kettle after 4pm. everyone stopped typing. (ep 3)",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-14T07:30:00.000Z, post 6b1efb4557640054289af296)",
+   "planned_at": "2026-12-14T19:00:00Z"
   }
  ]
 }

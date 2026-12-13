@@ -10,21 +10,7 @@ Nothing waiting.
 
 ## Pirate Wei
 
-**14 waiting** (14 from the vault). 19 posted by the system so far.
-
-### vault/20261214-1100-tt-samvideointerview
-
-<a href="vault/pirate/20261214-1100-tt-samvideointerview_1.jpg"><img src="vault/pirate/20261214-1100-tt-samvideointerview_1.jpg" width="110"></a> <a href="vault/pirate/20261214-1100-tt-samvideointerview_2.jpg"><img src="vault/pirate/20261214-1100-tt-samvideointerview_2.jpg" width="110"></a> <a href="vault/pirate/20261214-1100-tt-samvideointerview_3.jpg"><img src="vault/pirate/20261214-1100-tt-samvideointerview_3.jpg" width="110"></a> <a href="vault/pirate/20261214-1100-tt-samvideointerview_4.jpg"><img src="vault/pirate/20261214-1100-tt-samvideointerview_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-they said 'record a video interview'. nobody said the cat would join.
-
-#videointerview #graduatejobs #jobsearch #storytime #interviewtips
-```
-
-</details>
+**13 waiting** (13 from the vault). 20 posted by the system so far.
 
 ### vault/20261216-1100-tt-samassessmentcentre
 
@@ -210,21 +196,7 @@ jordan's old boss was asked for a reference.
 
 ## The Only Wei
 
-**14 waiting** (14 from the vault). 11 posted by the system so far.
-
-### vault/20261214-1100-tt-mcravenbed
-
-<a href="vault/only/20261214-1100-tt-mcravenbed_1.jpg"><img src="vault/only/20261214-1100-tt-mcravenbed_1.jpg" width="110"></a> <a href="vault/only/20261214-1100-tt-mcravenbed_2.jpg"><img src="vault/only/20261214-1100-tt-mcravenbed_2.jpg" width="110"></a> <a href="vault/only/20261214-1100-tt-mcravenbed_3.jpg"><img src="vault/only/20261214-1100-tt-mcravenbed_3.jpg" width="110"></a> <a href="vault/only/20261214-1100-tt-mcravenbed_4.jpg"><img src="vault/only/20261214-1100-tt-mcravenbed_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-a navy seal admiral told graduates how to change the world. step one is in your bedroom.
-
-#navyseal #quotes #mindset #careeradvice #graduates
-```
-
-</details>
+**13 waiting** (13 from the vault). 12 posted by the system so far.
 
 ### vault/20261216-1100-tt-denzelfallforward
 
@@ -416,21 +388,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**14 waiting** (14 from the vault). 11 posted by the system so far.
-
-### vault/20261214-1900-tt-probationep3
-
-<a href="vault/stories/20261214-1900-tt-probationep3_1.jpg"><img src="vault/stories/20261214-1900-tt-probationep3_1.jpg" width="110"></a> <a href="vault/stories/20261214-1900-tt-probationep3_2.jpg"><img src="vault/stories/20261214-1900-tt-probationep3_2.jpg" width="110"></a> <a href="vault/stories/20261214-1900-tt-probationep3_3.jpg"><img src="vault/stories/20261214-1900-tt-probationep3_3.jpg" width="110"></a> <a href="vault/stories/20261214-1900-tt-probationep3_4.jpg"><img src="vault/stories/20261214-1900-tt-probationep3_4.jpg" width="110"></a> <a href="vault/stories/20261214-1900-tt-probationep3_5.jpg"><img src="vault/stories/20261214-1900-tt-probationep3_5.jpg" width="110"></a> <a href="vault/stories/20261214-1900-tt-probationep3_6.jpg"><img src="vault/stories/20261214-1900-tt-probationep3_6.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-maya used the kettle after 4pm. everyone stopped typing. (ep 3)
-
-#storytime #fiction #corporatelife #weistories #series
-```
-
-</details>
+**13 waiting** (13 from the vault). 12 posted by the system so far.
 
 ### vault/20261216-1900-tt-probationep4
 
@@ -722,21 +680,7 @@ Three bowls of soup for under £1 each. Leek and potato, the cosiest thing you c
 
 ## Pathwei App
 
-**11 waiting** (11 from the vault). 4 posted by the system so far.
-
-### vault/20261214-1500-ig-tellmeaboutyourself
-
-<a href="vault/pathweiapp/20261214-1500-ig-tellmeaboutyourself_1.jpg"><img src="vault/pathweiapp/20261214-1500-ig-tellmeaboutyourself_1.jpg" width="110"></a> <a href="vault/pathweiapp/20261214-1500-ig-tellmeaboutyourself_2.jpg"><img src="vault/pathweiapp/20261214-1500-ig-tellmeaboutyourself_2.jpg" width="110"></a> <a href="vault/pathweiapp/20261214-1500-ig-tellmeaboutyourself_3.jpg"><img src="vault/pathweiapp/20261214-1500-ig-tellmeaboutyourself_3.jpg" width="110"></a> <a href="vault/pathweiapp/20261214-1500-ig-tellmeaboutyourself_4.jpg"><img src="vault/pathweiapp/20261214-1500-ig-tellmeaboutyourself_4.jpg" width="110"></a> <a href="vault/pathweiapp/20261214-1500-ig-tellmeaboutyourself_5.jpg"><img src="vault/pathweiapp/20261214-1500-ig-tellmeaboutyourself_5.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Every interview starts with it, and most people wing it. Here's a simple structure for 'tell me about yourself'.
-
-#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
-```
-
-</details>
+**10 waiting** (10 from the vault). 5 posted by the system so far.
 
 ### vault/20261216-1500-ig-coverlettermistakes
 
