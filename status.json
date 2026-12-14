@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:01:27Z",
+ "updated": "2026-12-14T12:57:14Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -21,16 +21,107 @@
    "linkedin": "",
    "per_day": 1,
    "has_writer": false,
-   "active": false,
-   "paused": true,
+   "active": true,
+   "paused": false,
    "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
-   "waiting": 0,
-   "vault_waiting": 0,
+   "waiting": 16,
+   "vault_waiting": 16,
    "posted": 60,
    "manual": false,
    "off": false,
    "mirror": true,
-   "next": [],
+   "next": [
+    {
+     "id": "vault/20261216-1500-tt-hackworkday",
+     "title": "most big companies post here first",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2026-12-16T15:00:00Z",
+     "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261218-1500-tt-hackashby",
+     "title": "startups hire through this. hardly anyone searches it.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2026-12-18T15:00:00Z",
+     "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261220-1500-tt-hackgooglealerts",
+     "title": "stop checking. let google check for you.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2026-12-20T15:00:00Z",
+     "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261221-1500-tt-hackpastweek",
+     "title": "old adverts waste your evenings. filter them out.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2026-12-21T15:00:00Z",
+     "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261223-1500-tt-hackalumni",
+     "title": "the warmest connection you have. most grads never use it.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2026-12-23T15:00:00Z",
+     "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261225-1500-tt-hackcompanieshouse",
+     "title": "if they want money from you, it's not a job.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2026-12-25T15:00:00Z",
+     "platform": "tiktok"
+    }
+   ],
    "hand": [],
    "recent": [
     {

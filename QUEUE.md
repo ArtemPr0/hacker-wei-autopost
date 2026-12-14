@@ -4,9 +4,231 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**0 waiting** (0 from the vault). 60 posted by the system so far.
+**16 waiting** (16 from the vault). 60 posted by the system so far.
 
-Nothing waiting.
+### vault/20261216-1500-tt-hackworkday
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+most big companies post here first
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20261218-1500-tt-hackashby
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+startups hire through this. hardly anyone searches it.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20261220-1500-tt-hackgooglealerts
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+stop checking. let google check for you.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20261221-1500-tt-hackpastweek
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+old adverts waste your evenings. filter them out.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20261223-1500-tt-hackalumni
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+the warmest connection you have. most grads never use it.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20261225-1500-tt-hackcompanieshouse
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+if they want money from you, it's not a job.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20261227-1500-tt-hackglassdoorinterview
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+other candidates already wrote down the questions.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20261228-1500-tt-hackbooleanlinkedin
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+no more 'graduate role, 5 years experience'.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20261230-1500-tt-hackteamtailor
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+smaller companies hire through these pages.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20270101-1500-tt-hackcareerspage
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+their careers page shows jobs before any job board does.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20270103-1500-tt-hackrecruiterfind
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+a 2 line message can move you up the pile.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20270104-1500-tt-hackcivilservice
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+decent pay, real training, and most grads ignore them.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20270106-1500-tt-hackcvkeywords
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+the advert tells you what to write. most people skim it.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20270108-1500-tt-hackgreenhouse
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+no reposters. no middlemen.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20270110-1500-tt-hackthankyou
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+almost nobody sends this. that's why it works.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20270111-1500-tt-hacksalarycheck
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+know the number before they ask you for one.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
 
 ## Pirate Wei
 
