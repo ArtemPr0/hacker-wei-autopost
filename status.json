@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:57:14Z",
+ "updated": "2026-12-14T13:10:25Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -244,7 +244,22 @@
    "mirror": true,
    "next": [
     {
-     "id": "vault/20261216-1100-tt-samassessmentcentre",
+     "id": "vault/20261216-1100-tt-memewrongattachment",
+     "title": "please find attached. not that one.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Work memes",
+      "hook": "pov"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2026-12-16T11:00:00Z",
+     "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261218-1100-tt-samassessmentcentre",
      "title": "the group exercise was going fine until someone said 'let's be mindful of time'.",
      "slides": 4,
      "tags": {
@@ -254,12 +269,27 @@
      },
      "video": false,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261216-1100-tt-samassessmentcentre_1.jpg",
-     "at": "2026-12-16T11:00:00Z",
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261218-1100-tt-samassessmentcentre_1.jpg",
+     "at": "2026-12-18T11:00:00Z",
      "platform": "tiktok"
     },
     {
-     "id": "vault/20261218-1100-tt-samfinalinterview",
+     "id": "vault/20261220-1100-tt-memequickchat",
+     "title": "no agenda. friday. 4:45pm.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Work memes",
+      "hook": "pov"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2026-12-20T11:00:00Z",
+     "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261221-1100-tt-samfinalinterview",
      "title": "'do you have any questions for us?' sam had prepared one.",
      "slides": 4,
      "tags": {
@@ -269,12 +299,27 @@
      },
      "video": false,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261218-1100-tt-samfinalinterview_1.jpg",
-     "at": "2026-12-18T11:00:00Z",
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261221-1100-tt-samfinalinterview_1.jpg",
+     "at": "2026-12-21T11:00:00Z",
      "platform": "tiktok"
     },
     {
-     "id": "vault/20261220-1100-tt-samoffer",
+     "id": "vault/20261223-1100-tt-memepermylastemail",
+     "title": "per my last email. the four scariest words in an office.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Work memes",
+      "hook": "pov"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2026-12-23T11:00:00Z",
+     "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261225-1100-tt-samoffer",
      "title": "sam missed the call. then saw the email.",
      "slides": 4,
      "tags": {
@@ -284,52 +329,7 @@
      },
      "video": false,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261220-1100-tt-samoffer_1.jpg",
-     "at": "2026-12-20T11:00:00Z",
-     "platform": "tiktok"
-    },
-    {
-     "id": "vault/20261221-1100-tt-samnegotiation",
-     "title": "sam's dad said 'always negotiate'. sam tried.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Sam's inbox",
-      "hook": "question"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261221-1100-tt-samnegotiation_1.jpg",
-     "at": "2026-12-21T11:00:00Z",
-     "platform": "tiktok"
-    },
-    {
-     "id": "vault/20261223-1100-tt-samdayone",
-     "title": "sam's first day. the welcome email had 14 attachments.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Sam's inbox",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261223-1100-tt-samdayone_1.jpg",
-     "at": "2026-12-23T11:00:00Z",
-     "platform": "tiktok"
-    },
-    {
-     "id": "vault/20261225-1100-tt-replyall",
-     "title": "nobody warned jordan about the reply all button.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Reply all",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261225-1100-tt-replyall_1.jpg",
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261225-1100-tt-samoffer_1.jpg",
      "at": "2026-12-25T11:00:00Z",
      "platform": "tiktok"
     }
@@ -471,17 +471,17 @@
      "platform": "tiktok"
     },
     {
-     "id": "vault/20261218-1100-tt-carreyfather",
+     "id": "vault/20261218-1100-tt-carreyfathervideo",
      "title": "jim carrey's dad took the safe job. what happened next shaped everything jim did.",
-     "slides": 4,
+     "slides": 1,
      "tags": {
-      "format": "carousel",
+      "format": "video",
       "series": "Real quotes",
       "hook": "statement"
      },
-     "video": false,
+     "video": true,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261218-1100-tt-carreyfather_1.jpg",
+     "cover": null,
      "at": "2026-12-18T11:00:00Z",
      "platform": "tiktok"
     },
@@ -501,17 +501,17 @@
      "platform": "tiktok"
     },
     {
-     "id": "vault/20261221-1100-tt-obamaaskforhelp",
+     "id": "vault/20261221-1100-tt-obamaaskforhelpvideo",
      "title": "michelle obama's best career advice is something most of us are too proud to do.",
-     "slides": 4,
+     "slides": 1,
      "tags": {
-      "format": "carousel",
+      "format": "video",
       "series": "Real quotes",
       "hook": "statement"
      },
-     "video": false,
+     "video": true,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261221-1100-tt-obamaaskforhelp_1.jpg",
+     "cover": null,
      "at": "2026-12-21T11:00:00Z",
      "platform": "tiktok"
     },
@@ -531,17 +531,17 @@
      "platform": "tiktok"
     },
     {
-     "id": "vault/20261225-1100-tt-gateslousyteacher",
+     "id": "vault/20261225-1100-tt-gateslousyteachervideo",
      "title": "bill gates thinks success is a bad teacher. here's why that's good news after a rejection.",
-     "slides": 4,
+     "slides": 1,
      "tags": {
-      "format": "carousel",
+      "format": "video",
       "series": "Real quotes",
       "hook": "statement"
      },
-     "video": false,
+     "video": true,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261225-1100-tt-gateslousyteacher_1.jpg",
+     "cover": null,
      "at": "2026-12-25T11:00:00Z",
      "platform": "tiktok"
     }
@@ -779,100 +779,100 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
-   "waiting": 13,
-   "vault_waiting": 13,
+   "waiting": 16,
+   "vault_waiting": 16,
    "posted": 12,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
     {
-     "id": "vault/20261216-1900-tt-probationep4",
-     "title": "the desk next to maya's was always empty. the chair was always warm. (ep 4)",
-     "slides": 6,
+     "id": "vault/20261216-1900-tt-probationvidep1",
+     "title": "maya started a new job. the office was on a floor the lift didn't go to. (ep 1)",
+     "slides": 1,
      "tags": {
-      "format": "carousel",
+      "format": "video",
       "series": "Probation",
       "hook": "statement"
      },
-     "video": false,
+     "video": true,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261216-1900-tt-probationep4_1.jpg",
+     "cover": null,
      "at": "2026-12-16T19:00:00Z",
      "platform": "tiktok"
     },
     {
-     "id": "vault/20261218-1900-tt-probationep5",
-     "title": "maya followed the footsteps up to floor 9. she wasn't supposed to. (ep 5)",
-     "slides": 6,
+     "id": "vault/20261218-1900-tt-probationvidep2",
+     "title": "the handbook had 40 rules. rule 40 was blacked out. (ep 2)",
+     "slides": 1,
      "tags": {
-      "format": "carousel",
+      "format": "video",
       "series": "Probation",
       "hook": "statement"
      },
-     "video": false,
+     "video": true,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261218-1900-tt-probationep5_1.jpg",
+     "cover": null,
      "at": "2026-12-18T19:00:00Z",
      "platform": "tiktok"
     },
     {
-     "id": "vault/20261220-1900-tt-probationep6",
-     "title": "her probation review had one question. nobody had ever answered it like this. (ep 6)",
-     "slides": 6,
+     "id": "vault/20261220-1900-tt-probationvidep3",
+     "title": "maya used the kettle after 4pm. everyone stopped typing. (ep 3)",
+     "slides": 1,
      "tags": {
-      "format": "carousel",
+      "format": "video",
       "series": "Probation",
       "hook": "statement"
      },
-     "video": false,
+     "video": true,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261220-1900-tt-probationep6_1.jpg",
+     "cover": null,
      "at": "2026-12-20T19:00:00Z",
      "platform": "tiktok"
     },
     {
-     "id": "vault/20261221-1900-tt-probationep7",
-     "title": "maya finally found rule 40. it was in her contract all along. (ep 7)",
-     "slides": 6,
+     "id": "vault/20261221-1900-tt-probationvidep4",
+     "title": "the desk next to maya's was always empty. the chair was always warm. (ep 4)",
+     "slides": 1,
      "tags": {
-      "format": "carousel",
+      "format": "video",
       "series": "Probation",
       "hook": "statement"
      },
-     "video": false,
+     "video": true,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261221-1900-tt-probationep7_1.jpg",
+     "cover": null,
      "at": "2026-12-21T19:00:00Z",
      "platform": "tiktok"
     },
     {
-     "id": "vault/20261223-1900-tt-probationep8",
-     "title": "day 90. maya made her decision. (final episode)",
-     "slides": 6,
+     "id": "vault/20261223-1900-tt-probationvidep5",
+     "title": "maya followed the footsteps up to floor 9. she wasn't supposed to. (ep 5)",
+     "slides": 1,
      "tags": {
-      "format": "carousel",
+      "format": "video",
       "series": "Probation",
       "hook": "statement"
      },
-     "video": false,
+     "video": true,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261223-1900-tt-probationep8_1.jpg",
+     "cover": null,
      "at": "2026-12-23T19:00:00Z",
      "platform": "tiktok"
     },
     {
-     "id": "vault/20261225-1900-tt-lastinterviewep1",
-     "title": "dev applied for 212 jobs. one replied with an interview at midnight. (ep 1)",
-     "slides": 6,
+     "id": "vault/20261225-1900-tt-probationvidep6",
+     "title": "her probation review had one question. nobody had ever answered it like this. (ep 6)",
+     "slides": 1,
      "tags": {
-      "format": "carousel",
-      "series": "The Last Interview",
+      "format": "video",
+      "series": "Probation",
       "hook": "statement"
      },
-     "video": false,
+     "video": true,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261225-1900-tt-lastinterviewep1_1.jpg",
+     "cover": null,
      "at": "2026-12-25T19:00:00Z",
      "platform": "tiktok"
     }

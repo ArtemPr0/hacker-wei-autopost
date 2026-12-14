@@ -234,9 +234,23 @@ know the number before they ask you for one.
 
 **13 waiting** (13 from the vault). 20 posted by the system so far.
 
-### vault/20261216-1100-tt-samassessmentcentre
+### vault/20261216-1100-tt-memewrongattachment
 
-<a href="vault/pirate/20261216-1100-tt-samassessmentcentre_1.jpg"><img src="vault/pirate/20261216-1100-tt-samassessmentcentre_1.jpg" width="110"></a> <a href="vault/pirate/20261216-1100-tt-samassessmentcentre_2.jpg"><img src="vault/pirate/20261216-1100-tt-samassessmentcentre_2.jpg" width="110"></a> <a href="vault/pirate/20261216-1100-tt-samassessmentcentre_3.jpg"><img src="vault/pirate/20261216-1100-tt-samassessmentcentre_3.jpg" width="110"></a> <a href="vault/pirate/20261216-1100-tt-samassessmentcentre_4.jpg"><img src="vault/pirate/20261216-1100-tt-samassessmentcentre_4.jpg" width="110"></a>
+(video)
+
+<details><summary>Caption</summary>
+
+```
+please find attached. not that one.
+
+#firstjob #corporatelife #officememes #workhumor #emails
+```
+
+</details>
+
+### vault/20261218-1100-tt-samassessmentcentre
+
+<a href="vault/pirate/20261218-1100-tt-samassessmentcentre_1.jpg"><img src="vault/pirate/20261218-1100-tt-samassessmentcentre_1.jpg" width="110"></a> <a href="vault/pirate/20261218-1100-tt-samassessmentcentre_2.jpg"><img src="vault/pirate/20261218-1100-tt-samassessmentcentre_2.jpg" width="110"></a> <a href="vault/pirate/20261218-1100-tt-samassessmentcentre_3.jpg"><img src="vault/pirate/20261218-1100-tt-samassessmentcentre_3.jpg" width="110"></a> <a href="vault/pirate/20261218-1100-tt-samassessmentcentre_4.jpg"><img src="vault/pirate/20261218-1100-tt-samassessmentcentre_4.jpg" width="110"></a>
 
 <details><summary>Caption</summary>
 
@@ -248,9 +262,23 @@ the group exercise was going fine until someone said 'let's be mindful of time'.
 
 </details>
 
-### vault/20261218-1100-tt-samfinalinterview
+### vault/20261220-1100-tt-memequickchat
 
-<a href="vault/pirate/20261218-1100-tt-samfinalinterview_1.jpg"><img src="vault/pirate/20261218-1100-tt-samfinalinterview_1.jpg" width="110"></a> <a href="vault/pirate/20261218-1100-tt-samfinalinterview_2.jpg"><img src="vault/pirate/20261218-1100-tt-samfinalinterview_2.jpg" width="110"></a> <a href="vault/pirate/20261218-1100-tt-samfinalinterview_3.jpg"><img src="vault/pirate/20261218-1100-tt-samfinalinterview_3.jpg" width="110"></a> <a href="vault/pirate/20261218-1100-tt-samfinalinterview_4.jpg"><img src="vault/pirate/20261218-1100-tt-samfinalinterview_4.jpg" width="110"></a>
+(video)
+
+<details><summary>Caption</summary>
+
+```
+no agenda. friday. 4:45pm.
+
+#corporatelife #officememes #workhumor #manager #firstjob
+```
+
+</details>
+
+### vault/20261221-1100-tt-samfinalinterview
+
+<a href="vault/pirate/20261221-1100-tt-samfinalinterview_1.jpg"><img src="vault/pirate/20261221-1100-tt-samfinalinterview_1.jpg" width="110"></a> <a href="vault/pirate/20261221-1100-tt-samfinalinterview_2.jpg"><img src="vault/pirate/20261221-1100-tt-samfinalinterview_2.jpg" width="110"></a> <a href="vault/pirate/20261221-1100-tt-samfinalinterview_3.jpg"><img src="vault/pirate/20261221-1100-tt-samfinalinterview_3.jpg" width="110"></a> <a href="vault/pirate/20261221-1100-tt-samfinalinterview_4.jpg"><img src="vault/pirate/20261221-1100-tt-samfinalinterview_4.jpg" width="110"></a>
 
 <details><summary>Caption</summary>
 
@@ -262,9 +290,23 @@ the group exercise was going fine until someone said 'let's be mindful of time'.
 
 </details>
 
-### vault/20261220-1100-tt-samoffer
+### vault/20261223-1100-tt-memepermylastemail
 
-<a href="vault/pirate/20261220-1100-tt-samoffer_1.jpg"><img src="vault/pirate/20261220-1100-tt-samoffer_1.jpg" width="110"></a> <a href="vault/pirate/20261220-1100-tt-samoffer_2.jpg"><img src="vault/pirate/20261220-1100-tt-samoffer_2.jpg" width="110"></a> <a href="vault/pirate/20261220-1100-tt-samoffer_3.jpg"><img src="vault/pirate/20261220-1100-tt-samoffer_3.jpg" width="110"></a> <a href="vault/pirate/20261220-1100-tt-samoffer_4.jpg"><img src="vault/pirate/20261220-1100-tt-samoffer_4.jpg" width="110"></a>
+(video)
+
+<details><summary>Caption</summary>
+
+```
+per my last email. the four scariest words in an office.
+
+#corporatelife #officememes #workhumor #emails #firstjob
+```
+
+</details>
+
+### vault/20261225-1100-tt-samoffer
+
+<a href="vault/pirate/20261225-1100-tt-samoffer_1.jpg"><img src="vault/pirate/20261225-1100-tt-samoffer_1.jpg" width="110"></a> <a href="vault/pirate/20261225-1100-tt-samoffer_2.jpg"><img src="vault/pirate/20261225-1100-tt-samoffer_2.jpg" width="110"></a> <a href="vault/pirate/20261225-1100-tt-samoffer_3.jpg"><img src="vault/pirate/20261225-1100-tt-samoffer_3.jpg" width="110"></a> <a href="vault/pirate/20261225-1100-tt-samoffer_4.jpg"><img src="vault/pirate/20261225-1100-tt-samoffer_4.jpg" width="110"></a>
 
 <details><summary>Caption</summary>
 
@@ -276,9 +318,23 @@ sam missed the call. then saw the email.
 
 </details>
 
-### vault/20261221-1100-tt-samnegotiation
+### vault/20261227-1100-tt-memeoutofoffice
 
-<a href="vault/pirate/20261221-1100-tt-samnegotiation_1.jpg"><img src="vault/pirate/20261221-1100-tt-samnegotiation_1.jpg" width="110"></a> <a href="vault/pirate/20261221-1100-tt-samnegotiation_2.jpg"><img src="vault/pirate/20261221-1100-tt-samnegotiation_2.jpg" width="110"></a> <a href="vault/pirate/20261221-1100-tt-samnegotiation_3.jpg"><img src="vault/pirate/20261221-1100-tt-samnegotiation_3.jpg" width="110"></a> <a href="vault/pirate/20261221-1100-tt-samnegotiation_4.jpg"><img src="vault/pirate/20261221-1100-tt-samnegotiation_4.jpg" width="110"></a>
+(video)
+
+<details><summary>Caption</summary>
+
+```
+set up an out of office for my lunch break. felt powerful.
+
+#firstjob #corporatelife #officememes #workhumor #graduates
+```
+
+</details>
+
+### vault/20261228-1100-tt-samnegotiation
+
+<a href="vault/pirate/20261228-1100-tt-samnegotiation_1.jpg"><img src="vault/pirate/20261228-1100-tt-samnegotiation_1.jpg" width="110"></a> <a href="vault/pirate/20261228-1100-tt-samnegotiation_2.jpg"><img src="vault/pirate/20261228-1100-tt-samnegotiation_2.jpg" width="110"></a> <a href="vault/pirate/20261228-1100-tt-samnegotiation_3.jpg"><img src="vault/pirate/20261228-1100-tt-samnegotiation_3.jpg" width="110"></a> <a href="vault/pirate/20261228-1100-tt-samnegotiation_4.jpg"><img src="vault/pirate/20261228-1100-tt-samnegotiation_4.jpg" width="110"></a>
 
 <details><summary>Caption</summary>
 
@@ -290,9 +346,23 @@ sam's dad said 'always negotiate'. sam tried.
 
 </details>
 
-### vault/20261223-1100-tt-samdayone
+### vault/20261230-1100-tt-memefridayping
 
-<a href="vault/pirate/20261223-1100-tt-samdayone_1.jpg"><img src="vault/pirate/20261223-1100-tt-samdayone_1.jpg" width="110"></a> <a href="vault/pirate/20261223-1100-tt-samdayone_2.jpg"><img src="vault/pirate/20261223-1100-tt-samdayone_2.jpg" width="110"></a> <a href="vault/pirate/20261223-1100-tt-samdayone_3.jpg"><img src="vault/pirate/20261223-1100-tt-samdayone_3.jpg" width="110"></a> <a href="vault/pirate/20261223-1100-tt-samdayone_4.jpg"><img src="vault/pirate/20261223-1100-tt-samdayone_4.jpg" width="110"></a>
+(video)
+
+<details><summary>Caption</summary>
+
+```
+4:58pm. 'before you go, could you just'
+
+#fridayfeeling #corporatelife #officememes #workhumor #firstjob
+```
+
+</details>
+
+### vault/20270101-1100-tt-samdayone
+
+<a href="vault/pirate/20270101-1100-tt-samdayone_1.jpg"><img src="vault/pirate/20270101-1100-tt-samdayone_1.jpg" width="110"></a> <a href="vault/pirate/20270101-1100-tt-samdayone_2.jpg"><img src="vault/pirate/20270101-1100-tt-samdayone_2.jpg" width="110"></a> <a href="vault/pirate/20270101-1100-tt-samdayone_3.jpg"><img src="vault/pirate/20270101-1100-tt-samdayone_3.jpg" width="110"></a> <a href="vault/pirate/20270101-1100-tt-samdayone_4.jpg"><img src="vault/pirate/20270101-1100-tt-samdayone_4.jpg" width="110"></a>
 
 <details><summary>Caption</summary>
 
@@ -304,114 +374,44 @@ sam's first day. the welcome email had 14 attachments.
 
 </details>
 
-### vault/20261225-1100-tt-replyall
+### vault/20270103-1100-tt-memerecruiterdm
 
-<a href="vault/pirate/20261225-1100-tt-replyall_1.jpg"><img src="vault/pirate/20261225-1100-tt-replyall_1.jpg" width="110"></a> <a href="vault/pirate/20261225-1100-tt-replyall_2.jpg"><img src="vault/pirate/20261225-1100-tt-replyall_2.jpg" width="110"></a> <a href="vault/pirate/20261225-1100-tt-replyall_3.jpg"><img src="vault/pirate/20261225-1100-tt-replyall_3.jpg" width="110"></a> <a href="vault/pirate/20261225-1100-tt-replyall_4.jpg"><img src="vault/pirate/20261225-1100-tt-replyall_4.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
-nobody warned jordan about the reply all button.
+'great exposure' is not a salary.
 
-#replyall #firstjob #corporatelife #storytime #emails
+#linkedin #jobsearch #recruiters #graduatejobs #workhumor
 ```
 
 </details>
 
-### vault/20261227-1100-tt-wrongattachment
+### vault/20270104-1100-tt-memereference
 
-<a href="vault/pirate/20261227-1100-tt-wrongattachment_1.jpg"><img src="vault/pirate/20261227-1100-tt-wrongattachment_1.jpg" width="110"></a> <a href="vault/pirate/20261227-1100-tt-wrongattachment_2.jpg"><img src="vault/pirate/20261227-1100-tt-wrongattachment_2.jpg" width="110"></a> <a href="vault/pirate/20261227-1100-tt-wrongattachment_3.jpg"><img src="vault/pirate/20261227-1100-tt-wrongattachment_3.jpg" width="110"></a> <a href="vault/pirate/20261227-1100-tt-wrongattachment_4.jpg"><img src="vault/pirate/20261227-1100-tt-wrongattachment_4.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
-jordan attached the report. just not that report.
+'they were there.' thanks for the reference.
 
-#firstjob #corporatelife #storytime #emails #work
+#jobsearch #references #corporatelife #workhumor #graduatejobs
 ```
 
 </details>
 
-### vault/20261228-1100-tt-calendarinvite
+### vault/20270106-1100-tt-memefastpaced
 
-<a href="vault/pirate/20261228-1100-tt-calendarinvite_1.jpg"><img src="vault/pirate/20261228-1100-tt-calendarinvite_1.jpg" width="110"></a> <a href="vault/pirate/20261228-1100-tt-calendarinvite_2.jpg"><img src="vault/pirate/20261228-1100-tt-calendarinvite_2.jpg" width="110"></a> <a href="vault/pirate/20261228-1100-tt-calendarinvite_3.jpg"><img src="vault/pirate/20261228-1100-tt-calendarinvite_3.jpg" width="110"></a> <a href="vault/pirate/20261228-1100-tt-calendarinvite_4.jpg"><img src="vault/pirate/20261228-1100-tt-calendarinvite_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-jordan's manager sent a 15 minute meeting called 'quick chat'.
-
-#corporatelife #firstjob #storytime #meetings #work
-```
-
-</details>
-
-### vault/20261230-1100-tt-permylastemail
-
-<a href="vault/pirate/20261230-1100-tt-permylastemail_1.jpg"><img src="vault/pirate/20261230-1100-tt-permylastemail_1.jpg" width="110"></a> <a href="vault/pirate/20261230-1100-tt-permylastemail_2.jpg"><img src="vault/pirate/20261230-1100-tt-permylastemail_2.jpg" width="110"></a> <a href="vault/pirate/20261230-1100-tt-permylastemail_3.jpg"><img src="vault/pirate/20261230-1100-tt-permylastemail_3.jpg" width="110"></a> <a href="vault/pirate/20261230-1100-tt-permylastemail_4.jpg"><img src="vault/pirate/20261230-1100-tt-permylastemail_4.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
-jordan learned what 'per my last email' really means.
+fast-paced environment. translated.
 
-#corporatelife #emails #firstjob #storytime #work
-```
-
-</details>
-
-### vault/20270101-1100-tt-outofoffice
-
-<a href="vault/pirate/20270101-1100-tt-outofoffice_1.jpg"><img src="vault/pirate/20270101-1100-tt-outofoffice_1.jpg" width="110"></a> <a href="vault/pirate/20270101-1100-tt-outofoffice_2.jpg"><img src="vault/pirate/20270101-1100-tt-outofoffice_2.jpg" width="110"></a> <a href="vault/pirate/20270101-1100-tt-outofoffice_3.jpg"><img src="vault/pirate/20270101-1100-tt-outofoffice_3.jpg" width="110"></a> <a href="vault/pirate/20270101-1100-tt-outofoffice_4.jpg"><img src="vault/pirate/20270101-1100-tt-outofoffice_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-jordan set up an out of office for the first time.
-
-#outofoffice #corporatelife #firstjob #storytime #emails
-```
-
-</details>
-
-### vault/20270103-1100-tt-fridayrequest
-
-<a href="vault/pirate/20270103-1100-tt-fridayrequest_1.jpg"><img src="vault/pirate/20270103-1100-tt-fridayrequest_1.jpg" width="110"></a> <a href="vault/pirate/20270103-1100-tt-fridayrequest_2.jpg"><img src="vault/pirate/20270103-1100-tt-fridayrequest_2.jpg" width="110"></a> <a href="vault/pirate/20270103-1100-tt-fridayrequest_3.jpg"><img src="vault/pirate/20270103-1100-tt-fridayrequest_3.jpg" width="110"></a> <a href="vault/pirate/20270103-1100-tt-fridayrequest_4.jpg"><img src="vault/pirate/20270103-1100-tt-fridayrequest_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-4:58pm on a friday. jordan's laptop pinged.
-
-#corporatelife #fridayfeeling #firstjob #storytime #work
-```
-
-</details>
-
-### vault/20270104-1100-tt-linkedinrecruiter
-
-<a href="vault/pirate/20270104-1100-tt-linkedinrecruiter_1.jpg"><img src="vault/pirate/20270104-1100-tt-linkedinrecruiter_1.jpg" width="110"></a> <a href="vault/pirate/20270104-1100-tt-linkedinrecruiter_2.jpg"><img src="vault/pirate/20270104-1100-tt-linkedinrecruiter_2.jpg" width="110"></a> <a href="vault/pirate/20270104-1100-tt-linkedinrecruiter_3.jpg"><img src="vault/pirate/20270104-1100-tt-linkedinrecruiter_3.jpg" width="110"></a> <a href="vault/pirate/20270104-1100-tt-linkedinrecruiter_4.jpg"><img src="vault/pirate/20270104-1100-tt-linkedinrecruiter_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-a recruiter found jordan on linkedin. it went downhill quickly.
-
-#linkedin #recruiter #jobsearch #storytime #corporatelife
-```
-
-</details>
-
-### vault/20270106-1100-tt-referencerequest
-
-<a href="vault/pirate/20270106-1100-tt-referencerequest_1.jpg"><img src="vault/pirate/20270106-1100-tt-referencerequest_1.jpg" width="110"></a> <a href="vault/pirate/20270106-1100-tt-referencerequest_2.jpg"><img src="vault/pirate/20270106-1100-tt-referencerequest_2.jpg" width="110"></a> <a href="vault/pirate/20270106-1100-tt-referencerequest_3.jpg"><img src="vault/pirate/20270106-1100-tt-referencerequest_3.jpg" width="110"></a> <a href="vault/pirate/20270106-1100-tt-referencerequest_4.jpg"><img src="vault/pirate/20270106-1100-tt-referencerequest_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-jordan's old boss was asked for a reference.
-
-#reference #firstjob #jobsearch #storytime #corporatelife
+#jobsearch #jobadverts #graduatejobs #corporatelife #workhumor
 ```
 
 </details>
@@ -434,9 +434,9 @@ denzel washington told graduates they would fail. then he told them how to do it
 
 </details>
 
-### vault/20261218-1100-tt-carreyfather
+### vault/20261218-1100-tt-carreyfathervideo
 
-<a href="vault/only/20261218-1100-tt-carreyfather_1.jpg"><img src="vault/only/20261218-1100-tt-carreyfather_1.jpg" width="110"></a> <a href="vault/only/20261218-1100-tt-carreyfather_2.jpg"><img src="vault/only/20261218-1100-tt-carreyfather_2.jpg" width="110"></a> <a href="vault/only/20261218-1100-tt-carreyfather_3.jpg"><img src="vault/only/20261218-1100-tt-carreyfather_3.jpg" width="110"></a> <a href="vault/only/20261218-1100-tt-carreyfather_4.jpg"><img src="vault/only/20261218-1100-tt-carreyfather_4.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
@@ -462,9 +462,9 @@ the warren buffett line every graduate should read before their first day.
 
 </details>
 
-### vault/20261221-1100-tt-obamaaskforhelp
+### vault/20261221-1100-tt-obamaaskforhelpvideo
 
-<a href="vault/only/20261221-1100-tt-obamaaskforhelp_1.jpg"><img src="vault/only/20261221-1100-tt-obamaaskforhelp_1.jpg" width="110"></a> <a href="vault/only/20261221-1100-tt-obamaaskforhelp_2.jpg"><img src="vault/only/20261221-1100-tt-obamaaskforhelp_2.jpg" width="110"></a> <a href="vault/only/20261221-1100-tt-obamaaskforhelp_3.jpg"><img src="vault/only/20261221-1100-tt-obamaaskforhelp_3.jpg" width="110"></a> <a href="vault/only/20261221-1100-tt-obamaaskforhelp_4.jpg"><img src="vault/only/20261221-1100-tt-obamaaskforhelp_4.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
@@ -490,9 +490,9 @@ spacex failed three times before it reached orbit. this is how musk explained ca
 
 </details>
 
-### vault/20261225-1100-tt-gateslousyteacher
+### vault/20261225-1100-tt-gateslousyteachervideo
 
-<a href="vault/only/20261225-1100-tt-gateslousyteacher_1.jpg"><img src="vault/only/20261225-1100-tt-gateslousyteacher_1.jpg" width="110"></a> <a href="vault/only/20261225-1100-tt-gateslousyteacher_2.jpg"><img src="vault/only/20261225-1100-tt-gateslousyteacher_2.jpg" width="110"></a> <a href="vault/only/20261225-1100-tt-gateslousyteacher_3.jpg"><img src="vault/only/20261225-1100-tt-gateslousyteacher_3.jpg" width="110"></a> <a href="vault/only/20261225-1100-tt-gateslousyteacher_4.jpg"><img src="vault/only/20261225-1100-tt-gateslousyteacher_4.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
@@ -518,9 +518,9 @@ the warren buffett line about trees that explains your whole career.
 
 </details>
 
-### vault/20261228-1100-tt-bransonmistakes
+### vault/20261228-1100-tt-bransonmistakesvideo
 
-<a href="vault/only/20261228-1100-tt-bransonmistakes_1.jpg"><img src="vault/only/20261228-1100-tt-bransonmistakes_1.jpg" width="110"></a> <a href="vault/only/20261228-1100-tt-bransonmistakes_2.jpg"><img src="vault/only/20261228-1100-tt-bransonmistakes_2.jpg" width="110"></a> <a href="vault/only/20261228-1100-tt-bransonmistakes_3.jpg"><img src="vault/only/20261228-1100-tt-bransonmistakes_3.jpg" width="110"></a> <a href="vault/only/20261228-1100-tt-bransonmistakes_4.jpg"><img src="vault/only/20261228-1100-tt-bransonmistakes_4.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
@@ -546,9 +546,9 @@ jeff bezos on being stubborn and flexible at the same time.
 
 </details>
 
-### vault/20270101-1100-tt-obamahardships
+### vault/20270101-1100-tt-obamahardshipsvideo
 
-<a href="vault/only/20270101-1100-tt-obamahardships_1.jpg"><img src="vault/only/20270101-1100-tt-obamahardships_1.jpg" width="110"></a> <a href="vault/only/20270101-1100-tt-obamahardships_2.jpg"><img src="vault/only/20270101-1100-tt-obamahardships_2.jpg" width="110"></a> <a href="vault/only/20270101-1100-tt-obamahardships_3.jpg"><img src="vault/only/20270101-1100-tt-obamahardships_3.jpg" width="110"></a> <a href="vault/only/20270101-1100-tt-obamahardships_4.jpg"><img src="vault/only/20270101-1100-tt-obamahardships_4.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
@@ -574,9 +574,9 @@ even warren buffett won't trade his sleep for more money. remember that in janua
 
 </details>
 
-### vault/20270104-1100-tt-buffettactivity
+### vault/20270104-1100-tt-buffettactivityvideo
 
-<a href="vault/only/20270104-1100-tt-buffettactivity_1.jpg"><img src="vault/only/20270104-1100-tt-buffettactivity_1.jpg" width="110"></a> <a href="vault/only/20270104-1100-tt-buffettactivity_2.jpg"><img src="vault/only/20270104-1100-tt-buffettactivity_2.jpg" width="110"></a> <a href="vault/only/20270104-1100-tt-buffettactivity_3.jpg"><img src="vault/only/20270104-1100-tt-buffettactivity_3.jpg" width="110"></a> <a href="vault/only/20270104-1100-tt-buffettactivity_4.jpg"><img src="vault/only/20270104-1100-tt-buffettactivity_4.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
@@ -610,186 +610,228 @@ Nothing waiting.
 
 ## Wei Stories
 
-**13 waiting** (13 from the vault). 12 posted by the system so far.
+**16 waiting** (16 from the vault). 12 posted by the system so far.
 
-### vault/20261216-1900-tt-probationep4
+### vault/20261216-1900-tt-probationvidep1
 
-<a href="vault/stories/20261216-1900-tt-probationep4_1.jpg"><img src="vault/stories/20261216-1900-tt-probationep4_1.jpg" width="110"></a> <a href="vault/stories/20261216-1900-tt-probationep4_2.jpg"><img src="vault/stories/20261216-1900-tt-probationep4_2.jpg" width="110"></a> <a href="vault/stories/20261216-1900-tt-probationep4_3.jpg"><img src="vault/stories/20261216-1900-tt-probationep4_3.jpg" width="110"></a> <a href="vault/stories/20261216-1900-tt-probationep4_4.jpg"><img src="vault/stories/20261216-1900-tt-probationep4_4.jpg" width="110"></a> <a href="vault/stories/20261216-1900-tt-probationep4_5.jpg"><img src="vault/stories/20261216-1900-tt-probationep4_5.jpg" width="110"></a> <a href="vault/stories/20261216-1900-tt-probationep4_6.jpg"><img src="vault/stories/20261216-1900-tt-probationep4_6.jpg" width="110"></a>
+(video)
+
+<details><summary>Caption</summary>
+
+```
+maya started a new job. the office was on a floor the lift didn't go to. (ep 1)
+
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
+```
+
+</details>
+
+### vault/20261218-1900-tt-probationvidep2
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+the handbook had 40 rules. rule 40 was blacked out. (ep 2)
+
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
+```
+
+</details>
+
+### vault/20261220-1900-tt-probationvidep3
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+maya used the kettle after 4pm. everyone stopped typing. (ep 3)
+
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
+```
+
+</details>
+
+### vault/20261221-1900-tt-probationvidep4
+
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 the desk next to maya's was always empty. the chair was always warm. (ep 4)
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
 
-### vault/20261218-1900-tt-probationep5
+### vault/20261223-1900-tt-probationvidep5
 
-<a href="vault/stories/20261218-1900-tt-probationep5_1.jpg"><img src="vault/stories/20261218-1900-tt-probationep5_1.jpg" width="110"></a> <a href="vault/stories/20261218-1900-tt-probationep5_2.jpg"><img src="vault/stories/20261218-1900-tt-probationep5_2.jpg" width="110"></a> <a href="vault/stories/20261218-1900-tt-probationep5_3.jpg"><img src="vault/stories/20261218-1900-tt-probationep5_3.jpg" width="110"></a> <a href="vault/stories/20261218-1900-tt-probationep5_4.jpg"><img src="vault/stories/20261218-1900-tt-probationep5_4.jpg" width="110"></a> <a href="vault/stories/20261218-1900-tt-probationep5_5.jpg"><img src="vault/stories/20261218-1900-tt-probationep5_5.jpg" width="110"></a> <a href="vault/stories/20261218-1900-tt-probationep5_6.jpg"><img src="vault/stories/20261218-1900-tt-probationep5_6.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 maya followed the footsteps up to floor 9. she wasn't supposed to. (ep 5)
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
 
-### vault/20261220-1900-tt-probationep6
+### vault/20261225-1900-tt-probationvidep6
 
-<a href="vault/stories/20261220-1900-tt-probationep6_1.jpg"><img src="vault/stories/20261220-1900-tt-probationep6_1.jpg" width="110"></a> <a href="vault/stories/20261220-1900-tt-probationep6_2.jpg"><img src="vault/stories/20261220-1900-tt-probationep6_2.jpg" width="110"></a> <a href="vault/stories/20261220-1900-tt-probationep6_3.jpg"><img src="vault/stories/20261220-1900-tt-probationep6_3.jpg" width="110"></a> <a href="vault/stories/20261220-1900-tt-probationep6_4.jpg"><img src="vault/stories/20261220-1900-tt-probationep6_4.jpg" width="110"></a> <a href="vault/stories/20261220-1900-tt-probationep6_5.jpg"><img src="vault/stories/20261220-1900-tt-probationep6_5.jpg" width="110"></a> <a href="vault/stories/20261220-1900-tt-probationep6_6.jpg"><img src="vault/stories/20261220-1900-tt-probationep6_6.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 her probation review had one question. nobody had ever answered it like this. (ep 6)
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
 
-### vault/20261221-1900-tt-probationep7
+### vault/20261227-1900-tt-probationvidep7
 
-<a href="vault/stories/20261221-1900-tt-probationep7_1.jpg"><img src="vault/stories/20261221-1900-tt-probationep7_1.jpg" width="110"></a> <a href="vault/stories/20261221-1900-tt-probationep7_2.jpg"><img src="vault/stories/20261221-1900-tt-probationep7_2.jpg" width="110"></a> <a href="vault/stories/20261221-1900-tt-probationep7_3.jpg"><img src="vault/stories/20261221-1900-tt-probationep7_3.jpg" width="110"></a> <a href="vault/stories/20261221-1900-tt-probationep7_4.jpg"><img src="vault/stories/20261221-1900-tt-probationep7_4.jpg" width="110"></a> <a href="vault/stories/20261221-1900-tt-probationep7_5.jpg"><img src="vault/stories/20261221-1900-tt-probationep7_5.jpg" width="110"></a> <a href="vault/stories/20261221-1900-tt-probationep7_6.jpg"><img src="vault/stories/20261221-1900-tt-probationep7_6.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 maya finally found rule 40. it was in her contract all along. (ep 7)
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
 
-### vault/20261223-1900-tt-probationep8
+### vault/20261228-1900-tt-probationvidep8
 
-<a href="vault/stories/20261223-1900-tt-probationep8_1.jpg"><img src="vault/stories/20261223-1900-tt-probationep8_1.jpg" width="110"></a> <a href="vault/stories/20261223-1900-tt-probationep8_2.jpg"><img src="vault/stories/20261223-1900-tt-probationep8_2.jpg" width="110"></a> <a href="vault/stories/20261223-1900-tt-probationep8_3.jpg"><img src="vault/stories/20261223-1900-tt-probationep8_3.jpg" width="110"></a> <a href="vault/stories/20261223-1900-tt-probationep8_4.jpg"><img src="vault/stories/20261223-1900-tt-probationep8_4.jpg" width="110"></a> <a href="vault/stories/20261223-1900-tt-probationep8_5.jpg"><img src="vault/stories/20261223-1900-tt-probationep8_5.jpg" width="110"></a> <a href="vault/stories/20261223-1900-tt-probationep8_6.jpg"><img src="vault/stories/20261223-1900-tt-probationep8_6.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 day 90. maya made her decision. (final episode)
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
 
-### vault/20261225-1900-tt-lastinterviewep1
+### vault/20261230-1900-tt-lastinterviewvidep1
 
-<a href="vault/stories/20261225-1900-tt-lastinterviewep1_1.jpg"><img src="vault/stories/20261225-1900-tt-lastinterviewep1_1.jpg" width="110"></a> <a href="vault/stories/20261225-1900-tt-lastinterviewep1_2.jpg"><img src="vault/stories/20261225-1900-tt-lastinterviewep1_2.jpg" width="110"></a> <a href="vault/stories/20261225-1900-tt-lastinterviewep1_3.jpg"><img src="vault/stories/20261225-1900-tt-lastinterviewep1_3.jpg" width="110"></a> <a href="vault/stories/20261225-1900-tt-lastinterviewep1_4.jpg"><img src="vault/stories/20261225-1900-tt-lastinterviewep1_4.jpg" width="110"></a> <a href="vault/stories/20261225-1900-tt-lastinterviewep1_5.jpg"><img src="vault/stories/20261225-1900-tt-lastinterviewep1_5.jpg" width="110"></a> <a href="vault/stories/20261225-1900-tt-lastinterviewep1_6.jpg"><img src="vault/stories/20261225-1900-tt-lastinterviewep1_6.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 dev applied for 212 jobs. one replied with an interview at midnight. (ep 1)
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
 
-### vault/20261227-1900-tt-lastinterviewep2
+### vault/20270101-1900-tt-lastinterviewvidep2
 
-<a href="vault/stories/20261227-1900-tt-lastinterviewep2_1.jpg"><img src="vault/stories/20261227-1900-tt-lastinterviewep2_1.jpg" width="110"></a> <a href="vault/stories/20261227-1900-tt-lastinterviewep2_2.jpg"><img src="vault/stories/20261227-1900-tt-lastinterviewep2_2.jpg" width="110"></a> <a href="vault/stories/20261227-1900-tt-lastinterviewep2_3.jpg"><img src="vault/stories/20261227-1900-tt-lastinterviewep2_3.jpg" width="110"></a> <a href="vault/stories/20261227-1900-tt-lastinterviewep2_4.jpg"><img src="vault/stories/20261227-1900-tt-lastinterviewep2_4.jpg" width="110"></a> <a href="vault/stories/20261227-1900-tt-lastinterviewep2_5.jpg"><img src="vault/stories/20261227-1900-tt-lastinterviewep2_5.jpg" width="110"></a> <a href="vault/stories/20261227-1900-tt-lastinterviewep2_6.jpg"><img src="vault/stories/20261227-1900-tt-lastinterviewep2_6.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 the panel asked about his weakness. 'perfectionism' was the wrong answer. (ep 2)
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
 
-### vault/20261228-1900-tt-lastinterviewep3
+### vault/20270103-1900-tt-lastinterviewvidep3
 
-<a href="vault/stories/20261228-1900-tt-lastinterviewep3_1.jpg"><img src="vault/stories/20261228-1900-tt-lastinterviewep3_1.jpg" width="110"></a> <a href="vault/stories/20261228-1900-tt-lastinterviewep3_2.jpg"><img src="vault/stories/20261228-1900-tt-lastinterviewep3_2.jpg" width="110"></a> <a href="vault/stories/20261228-1900-tt-lastinterviewep3_3.jpg"><img src="vault/stories/20261228-1900-tt-lastinterviewep3_3.jpg" width="110"></a> <a href="vault/stories/20261228-1900-tt-lastinterviewep3_4.jpg"><img src="vault/stories/20261228-1900-tt-lastinterviewep3_4.jpg" width="110"></a> <a href="vault/stories/20261228-1900-tt-lastinterviewep3_5.jpg"><img src="vault/stories/20261228-1900-tt-lastinterviewep3_5.jpg" width="110"></a> <a href="vault/stories/20261228-1900-tt-lastinterviewep3_6.jpg"><img src="vault/stories/20261228-1900-tt-lastinterviewep3_6.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 dev told the truth about his weakness. a door opened. (ep 3)
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
 
-### vault/20261230-1900-tt-lastinterviewep4
+### vault/20270104-1900-tt-lastinterviewvidep4
 
-<a href="vault/stories/20261230-1900-tt-lastinterviewep4_1.jpg"><img src="vault/stories/20261230-1900-tt-lastinterviewep4_1.jpg" width="110"></a> <a href="vault/stories/20261230-1900-tt-lastinterviewep4_2.jpg"><img src="vault/stories/20261230-1900-tt-lastinterviewep4_2.jpg" width="110"></a> <a href="vault/stories/20261230-1900-tt-lastinterviewep4_3.jpg"><img src="vault/stories/20261230-1900-tt-lastinterviewep4_3.jpg" width="110"></a> <a href="vault/stories/20261230-1900-tt-lastinterviewep4_4.jpg"><img src="vault/stories/20261230-1900-tt-lastinterviewep4_4.jpg" width="110"></a> <a href="vault/stories/20261230-1900-tt-lastinterviewep4_5.jpg"><img src="vault/stories/20261230-1900-tt-lastinterviewep4_5.jpg" width="110"></a> <a href="vault/stories/20261230-1900-tt-lastinterviewep4_6.jpg"><img src="vault/stories/20261230-1900-tt-lastinterviewep4_6.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 the waiting room was full of candidates. all of them were him. (ep 4)
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
 
-### vault/20270101-1900-tt-lastinterviewep5
+### vault/20270106-1900-tt-lastinterviewvidep5
 
-<a href="vault/stories/20270101-1900-tt-lastinterviewep5_1.jpg"><img src="vault/stories/20270101-1900-tt-lastinterviewep5_1.jpg" width="110"></a> <a href="vault/stories/20270101-1900-tt-lastinterviewep5_2.jpg"><img src="vault/stories/20270101-1900-tt-lastinterviewep5_2.jpg" width="110"></a> <a href="vault/stories/20270101-1900-tt-lastinterviewep5_3.jpg"><img src="vault/stories/20270101-1900-tt-lastinterviewep5_3.jpg" width="110"></a> <a href="vault/stories/20270101-1900-tt-lastinterviewep5_4.jpg"><img src="vault/stories/20270101-1900-tt-lastinterviewep5_4.jpg" width="110"></a> <a href="vault/stories/20270101-1900-tt-lastinterviewep5_5.jpg"><img src="vault/stories/20270101-1900-tt-lastinterviewep5_5.jpg" width="110"></a> <a href="vault/stories/20270101-1900-tt-lastinterviewep5_6.jpg"><img src="vault/stories/20270101-1900-tt-lastinterviewep5_6.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 every version of him had been called. now it was number 212's turn. (ep 5)
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
 
-### vault/20270103-1900-tt-lastinterviewep6
+### vault/20270108-1900-tt-lastinterviewvidep6
 
-<a href="vault/stories/20270103-1900-tt-lastinterviewep6_1.jpg"><img src="vault/stories/20270103-1900-tt-lastinterviewep6_1.jpg" width="110"></a> <a href="vault/stories/20270103-1900-tt-lastinterviewep6_2.jpg"><img src="vault/stories/20270103-1900-tt-lastinterviewep6_2.jpg" width="110"></a> <a href="vault/stories/20270103-1900-tt-lastinterviewep6_3.jpg"><img src="vault/stories/20270103-1900-tt-lastinterviewep6_3.jpg" width="110"></a> <a href="vault/stories/20270103-1900-tt-lastinterviewep6_4.jpg"><img src="vault/stories/20270103-1900-tt-lastinterviewep6_4.jpg" width="110"></a> <a href="vault/stories/20270103-1900-tt-lastinterviewep6_5.jpg"><img src="vault/stories/20270103-1900-tt-lastinterviewep6_5.jpg" width="110"></a> <a href="vault/stories/20270103-1900-tt-lastinterviewep6_6.jpg"><img src="vault/stories/20270103-1900-tt-lastinterviewep6_6.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 the final question wasn't about the job. it was about him. (ep 6)
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
 
-### vault/20270104-1900-tt-lastinterviewep7
+### vault/20270110-1900-tt-lastinterviewvidep7
 
-<a href="vault/stories/20270104-1900-tt-lastinterviewep7_1.jpg"><img src="vault/stories/20270104-1900-tt-lastinterviewep7_1.jpg" width="110"></a> <a href="vault/stories/20270104-1900-tt-lastinterviewep7_2.jpg"><img src="vault/stories/20270104-1900-tt-lastinterviewep7_2.jpg" width="110"></a> <a href="vault/stories/20270104-1900-tt-lastinterviewep7_3.jpg"><img src="vault/stories/20270104-1900-tt-lastinterviewep7_3.jpg" width="110"></a> <a href="vault/stories/20270104-1900-tt-lastinterviewep7_4.jpg"><img src="vault/stories/20270104-1900-tt-lastinterviewep7_4.jpg" width="110"></a> <a href="vault/stories/20270104-1900-tt-lastinterviewep7_5.jpg"><img src="vault/stories/20270104-1900-tt-lastinterviewep7_5.jpg" width="110"></a> <a href="vault/stories/20270104-1900-tt-lastinterviewep7_6.jpg"><img src="vault/stories/20270104-1900-tt-lastinterviewep7_6.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 'do you have any questions?' dev asked the one he shouldn't have. (ep 7)
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
 
-### vault/20270106-1900-tt-lastinterviewep8
+### vault/20270111-1900-tt-lastinterviewvidep8
 
-<a href="vault/stories/20270106-1900-tt-lastinterviewep8_1.jpg"><img src="vault/stories/20270106-1900-tt-lastinterviewep8_1.jpg" width="110"></a> <a href="vault/stories/20270106-1900-tt-lastinterviewep8_2.jpg"><img src="vault/stories/20270106-1900-tt-lastinterviewep8_2.jpg" width="110"></a> <a href="vault/stories/20270106-1900-tt-lastinterviewep8_3.jpg"><img src="vault/stories/20270106-1900-tt-lastinterviewep8_3.jpg" width="110"></a> <a href="vault/stories/20270106-1900-tt-lastinterviewep8_4.jpg"><img src="vault/stories/20270106-1900-tt-lastinterviewep8_4.jpg" width="110"></a> <a href="vault/stories/20270106-1900-tt-lastinterviewep8_5.jpg"><img src="vault/stories/20270106-1900-tt-lastinterviewep8_5.jpg" width="110"></a> <a href="vault/stories/20270106-1900-tt-lastinterviewep8_6.jpg"><img src="vault/stories/20270106-1900-tt-lastinterviewep8_6.jpg" width="110"></a>
+(video)
 
 <details><summary>Caption</summary>
 
 ```
 the last interview. the final episode.
 
-#storytime #fiction #corporatelife #weistories #series
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
 
 </details>
