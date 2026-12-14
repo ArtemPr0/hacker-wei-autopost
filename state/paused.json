@@ -1,1 +1,7 @@
-{"paused": false, "accounts": {"hacker": true, "unemployed": true}}
+{
+ "paused": false,
+ "accounts": {
+  "hacker": false,
+  "unemployed": true
+ }
+}
