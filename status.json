@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:08:52Z",
+ "updated": "2026-12-14T09:01:27Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -23,7 +23,7 @@
    "has_writer": false,
    "active": false,
    "paused": true,
-   "schedule": "Up to 1 a day at 11:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 60,
@@ -356,7 +356,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
    "waiting": 13,
    "vault_waiting": 13,
    "posted": 12,
@@ -567,7 +567,7 @@
    "has_writer": false,
    "active": false,
    "paused": true,
-   "schedule": "Up to 2 a day at 07:30, 15:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 2 a day at 07:30, 19:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 16,
@@ -687,7 +687,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at 19:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
    "waiting": 13,
    "vault_waiting": 13,
    "posted": 12,
@@ -899,7 +899,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 3 a day at 13:00, 15:00, 19:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 3 a day at 15:00, 17:00, 19:00 UTC today (best two windows plus one new time)",
    "waiting": 4,
    "vault_waiting": 4,
    "posted": 0,
@@ -1023,7 +1023,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at 19:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
    "waiting": 3,
    "vault_waiting": 3,
    "posted": 33,
@@ -1188,7 +1188,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
    "waiting": 10,
    "vault_waiting": 10,
    "posted": 5,
@@ -1367,28 +1367,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 18:30 UTC today (best two windows plus one new time)",
-   "waiting": 4,
-   "vault_waiting": 4,
-   "posted": 14,
+   "waiting": 3,
+   "vault_waiting": 3,
+   "posted": 15,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261215-0845-li-groupexercise",
-     "title": "Today I attended an assessment centre.",
-     "slides": 1,
-     "tags": {
-      "format": "photo",
-      "series": "Mr Wei job hunt",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261215-0845-li-groupexercise_1.jpg",
-     "at": "2026-12-15T08:45:00Z",
-     "platform": "linkedin"
-    },
     {
      "id": "vault/20261216-0845-li-quickchat",
      "title": "A recruiter asked me for a \"quick chat\".",
@@ -1437,6 +1422,17 @@
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261215-0845-li-groupexercise",
+     "title": "Today I attended an assessment centre.",
+     "date": "2026-12-15",
+     "at": "2026-12-15T08:45:00Z",
+     "instagram": false,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261215-0845-li-groupexercise_1.jpg"
+    },
     {
      "id": "vault/20261210-0845-li-competitivesalary",
      "title": "I have now seen the phrase \"competitive salary\" 63 times.",
@@ -1513,17 +1509,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261127-0730-li-personalitytest_1.jpg"
-    },
-    {
-     "id": "vault/20261127-0730-ig-phototowerbridge",
-     "title": "tourist in my own job search",
-     "date": "2026-11-27",
-     "at": "2026-11-27T19:00:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261127-0730-ig-phototowerbridge_1.jpg"
     }
    ],
    "connected": {

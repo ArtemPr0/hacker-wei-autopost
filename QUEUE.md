@@ -824,36 +824,7 @@ Missed the autumn rush? It's not over. What to know about graduate scheme deadli
 
 ## Mr Wei
 
-**4 waiting** (4 from the vault). 14 posted by the system so far.
-
-### vault/20261215-0845-li-groupexercise
-
-<a href="vault/mrpathwei/20261215-0845-li-groupexercise_1.jpg"><img src="vault/mrpathwei/20261215-0845-li-groupexercise_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Today I attended an assessment centre.
-
-The group exercise: rank 10 items for surviving on the moon.
-Six candidates. 30 minutes. One assessor writing in silence.
-
-One candidate said "Let's be mindful of time" every 4 minutes.
-One candidate summarised what everyone had just said.
-One candidate built on ideas. Mostly mine.
-
-I have been to the moon.
-I said oxygen should be first.
-
-Feedback: I "did not bring others along".
-
-Which candidate are you in a group exercise?
-
-Regards,
-Mr Wei
-```
-
-</details>
+**3 waiting** (3 from the vault). 15 posted by the system so far.
 
 ### vault/20261216-0845-li-quickchat
 
