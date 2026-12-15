@@ -898,7 +898,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**3 waiting** (3 from the vault). 33 posted by the system so far.
+**18 waiting** (18 from the vault). 33 posted by the system so far.
 
 ### vault/20261216-1700-ig-pestopeas
 
@@ -936,6 +936,216 @@ A tin of tuna and a tin of tomatoes. That's dinner. Spicy tuna pasta in 15 minut
 
 ```
 Three bowls of soup for under £1 each. Leek and potato, the cosiest thing you can make in December.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20261221-1700-ig-sausagecasserole
+
+<a href="vault/chef/20261221-1700-ig-sausagecasserole_1.jpg"><img src="vault/chef/20261221-1700-ig-sausagecasserole_1.jpg" width="110"></a> <a href="vault/chef/20261221-1700-ig-sausagecasserole_2.jpg"><img src="vault/chef/20261221-1700-ig-sausagecasserole_2.jpg" width="110"></a> <a href="vault/chef/20261221-1700-ig-sausagecasserole_3.jpg"><img src="vault/chef/20261221-1700-ig-sausagecasserole_3.jpg" width="110"></a> <a href="vault/chef/20261221-1700-ig-sausagecasserole_4.jpg"><img src="vault/chef/20261221-1700-ig-sausagecasserole_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Cosy, cheap and made in one pan. Sausage and bean casserole for two, or one with leftovers for tomorrow.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20261223-1700-ig-spanishomelette
+
+<a href="vault/chef/20261223-1700-ig-spanishomelette_1.jpg"><img src="vault/chef/20261223-1700-ig-spanishomelette_1.jpg" width="110"></a> <a href="vault/chef/20261223-1700-ig-spanishomelette_2.jpg"><img src="vault/chef/20261223-1700-ig-spanishomelette_2.jpg" width="110"></a> <a href="vault/chef/20261223-1700-ig-spanishomelette_3.jpg"><img src="vault/chef/20261223-1700-ig-spanishomelette_3.jpg" width="110"></a> <a href="vault/chef/20261223-1700-ig-spanishomelette_4.jpg"><img src="vault/chef/20261223-1700-ig-spanishomelette_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Eggs, potatoes, an onion. The Spanish omelette is proof that cheap food can be the best food.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20261225-1700-ig-applecrumble
+
+<a href="vault/chef/20261225-1700-ig-applecrumble_1.jpg"><img src="vault/chef/20261225-1700-ig-applecrumble_1.jpg" width="110"></a> <a href="vault/chef/20261225-1700-ig-applecrumble_2.jpg"><img src="vault/chef/20261225-1700-ig-applecrumble_2.jpg" width="110"></a> <a href="vault/chef/20261225-1700-ig-applecrumble_3.jpg"><img src="vault/chef/20261225-1700-ig-applecrumble_3.jpg" width="110"></a> <a href="vault/chef/20261225-1700-ig-applecrumble_4.jpg"><img src="vault/chef/20261225-1700-ig-applecrumble_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Merry Christmas from Chef Wei. A warm apple crumble for one, because you deserve pudding too.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20261227-1700-ig-bubbleandsqueak
+
+<a href="vault/chef/20261227-1700-ig-bubbleandsqueak_1.jpg"><img src="vault/chef/20261227-1700-ig-bubbleandsqueak_1.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-bubbleandsqueak_2.jpg"><img src="vault/chef/20261227-1700-ig-bubbleandsqueak_2.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-bubbleandsqueak_3.jpg"><img src="vault/chef/20261227-1700-ig-bubbleandsqueak_3.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-bubbleandsqueak_4.jpg"><img src="vault/chef/20261227-1700-ig-bubbleandsqueak_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Don't bin the Christmas leftovers. Bubble and squeak with a fried egg is the best meal of the week.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20261228-1700-ig-ramenupgrade
+
+<a href="vault/chef/20261228-1700-ig-ramenupgrade_1.jpg"><img src="vault/chef/20261228-1700-ig-ramenupgrade_1.jpg" width="110"></a> <a href="vault/chef/20261228-1700-ig-ramenupgrade_2.jpg"><img src="vault/chef/20261228-1700-ig-ramenupgrade_2.jpg" width="110"></a> <a href="vault/chef/20261228-1700-ig-ramenupgrade_3.jpg"><img src="vault/chef/20261228-1700-ig-ramenupgrade_3.jpg" width="110"></a> <a href="vault/chef/20261228-1700-ig-ramenupgrade_4.jpg"><img src="vault/chef/20261228-1700-ig-ramenupgrade_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Instant noodles, but make it a meal. Four upgrades that cost almost nothing.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20261230-1700-ig-potatocakes
+
+<a href="vault/chef/20261230-1700-ig-potatocakes_1.jpg"><img src="vault/chef/20261230-1700-ig-potatocakes_1.jpg" width="110"></a> <a href="vault/chef/20261230-1700-ig-potatocakes_2.jpg"><img src="vault/chef/20261230-1700-ig-potatocakes_2.jpg" width="110"></a> <a href="vault/chef/20261230-1700-ig-potatocakes_3.jpg"><img src="vault/chef/20261230-1700-ig-potatocakes_3.jpg" width="110"></a> <a href="vault/chef/20261230-1700-ig-potatocakes_4.jpg"><img src="vault/chef/20261230-1700-ig-potatocakes_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Got leftover mash? Turn it into crispy cheese and onion potato cakes in 20 minutes.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20270101-1700-ig-bananapancakes
+
+<a href="vault/chef/20270101-1700-ig-bananapancakes_1.jpg"><img src="vault/chef/20270101-1700-ig-bananapancakes_1.jpg" width="110"></a> <a href="vault/chef/20270101-1700-ig-bananapancakes_2.jpg"><img src="vault/chef/20270101-1700-ig-bananapancakes_2.jpg" width="110"></a> <a href="vault/chef/20270101-1700-ig-bananapancakes_3.jpg"><img src="vault/chef/20270101-1700-ig-bananapancakes_3.jpg" width="110"></a> <a href="vault/chef/20270101-1700-ig-bananapancakes_4.jpg"><img src="vault/chef/20270101-1700-ig-bananapancakes_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Three ingredients. Ten minutes. The pancakes that use up your brown bananas.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20270103-1700-ig-blackbeanchilli
+
+<a href="vault/chef/20270103-1700-ig-blackbeanchilli_1.jpg"><img src="vault/chef/20270103-1700-ig-blackbeanchilli_1.jpg" width="110"></a> <a href="vault/chef/20270103-1700-ig-blackbeanchilli_2.jpg"><img src="vault/chef/20270103-1700-ig-blackbeanchilli_2.jpg" width="110"></a> <a href="vault/chef/20270103-1700-ig-blackbeanchilli_3.jpg"><img src="vault/chef/20270103-1700-ig-blackbeanchilli_3.jpg" width="110"></a> <a href="vault/chef/20270103-1700-ig-blackbeanchilli_4.jpg"><img src="vault/chef/20270103-1700-ig-blackbeanchilli_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+No meat, no problem. Black bean chilli for three, under £1 a portion.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20270104-1700-ig-redlentildhal
+
+<a href="vault/chef/20270104-1700-ig-redlentildhal_1.jpg"><img src="vault/chef/20270104-1700-ig-redlentildhal_1.jpg" width="110"></a> <a href="vault/chef/20270104-1700-ig-redlentildhal_2.jpg"><img src="vault/chef/20270104-1700-ig-redlentildhal_2.jpg" width="110"></a> <a href="vault/chef/20270104-1700-ig-redlentildhal_3.jpg"><img src="vault/chef/20270104-1700-ig-redlentildhal_3.jpg" width="110"></a> <a href="vault/chef/20270104-1700-ig-redlentildhal_4.jpg"><img src="vault/chef/20270104-1700-ig-redlentildhal_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+The cheapest comfort food there is. Red lentil dhal for three, under £1 a portion.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20270106-1700-ig-tunamelt
+
+<a href="vault/chef/20270106-1700-ig-tunamelt_1.jpg"><img src="vault/chef/20270106-1700-ig-tunamelt_1.jpg" width="110"></a> <a href="vault/chef/20270106-1700-ig-tunamelt_2.jpg"><img src="vault/chef/20270106-1700-ig-tunamelt_2.jpg" width="110"></a> <a href="vault/chef/20270106-1700-ig-tunamelt_3.jpg"><img src="vault/chef/20270106-1700-ig-tunamelt_3.jpg" width="110"></a> <a href="vault/chef/20270106-1700-ig-tunamelt_4.jpg"><img src="vault/chef/20270106-1700-ig-tunamelt_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Cheaper than a meal deal and miles better. The tuna melt.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20270108-1700-ig-eggspinachcurry
+
+<a href="vault/chef/20270108-1700-ig-eggspinachcurry_1.jpg"><img src="vault/chef/20270108-1700-ig-eggspinachcurry_1.jpg" width="110"></a> <a href="vault/chef/20270108-1700-ig-eggspinachcurry_2.jpg"><img src="vault/chef/20270108-1700-ig-eggspinachcurry_2.jpg" width="110"></a> <a href="vault/chef/20270108-1700-ig-eggspinachcurry_3.jpg"><img src="vault/chef/20270108-1700-ig-eggspinachcurry_3.jpg" width="110"></a> <a href="vault/chef/20270108-1700-ig-eggspinachcurry_4.jpg"><img src="vault/chef/20270108-1700-ig-eggspinachcurry_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Cheaper than any takeaway and ready in 25 minutes. Egg and spinach curry.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20270110-1700-ig-minestrone
+
+<a href="vault/chef/20270110-1700-ig-minestrone_1.jpg"><img src="vault/chef/20270110-1700-ig-minestrone_1.jpg" width="110"></a> <a href="vault/chef/20270110-1700-ig-minestrone_2.jpg"><img src="vault/chef/20270110-1700-ig-minestrone_2.jpg" width="110"></a> <a href="vault/chef/20270110-1700-ig-minestrone_3.jpg"><img src="vault/chef/20270110-1700-ig-minestrone_3.jpg" width="110"></a> <a href="vault/chef/20270110-1700-ig-minestrone_4.jpg"><img src="vault/chef/20270110-1700-ig-minestrone_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+January needs soup. Big pot minestrone for four, under £1 a bowl.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20270111-1700-ig-frenchtoast
+
+<a href="vault/chef/20270111-1700-ig-frenchtoast_1.jpg"><img src="vault/chef/20270111-1700-ig-frenchtoast_1.jpg" width="110"></a> <a href="vault/chef/20270111-1700-ig-frenchtoast_2.jpg"><img src="vault/chef/20270111-1700-ig-frenchtoast_2.jpg" width="110"></a> <a href="vault/chef/20270111-1700-ig-frenchtoast_3.jpg"><img src="vault/chef/20270111-1700-ig-frenchtoast_3.jpg" width="110"></a> <a href="vault/chef/20270111-1700-ig-frenchtoast_4.jpg"><img src="vault/chef/20270111-1700-ig-frenchtoast_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Stale bread is not a problem. It's brunch. Banana French toast in 10 minutes.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20270113-1700-ig-sweetpotatotraybake
+
+<a href="vault/chef/20270113-1700-ig-sweetpotatotraybake_1.jpg"><img src="vault/chef/20270113-1700-ig-sweetpotatotraybake_1.jpg" width="110"></a> <a href="vault/chef/20270113-1700-ig-sweetpotatotraybake_2.jpg"><img src="vault/chef/20270113-1700-ig-sweetpotatotraybake_2.jpg" width="110"></a> <a href="vault/chef/20270113-1700-ig-sweetpotatotraybake_3.jpg"><img src="vault/chef/20270113-1700-ig-sweetpotatotraybake_3.jpg" width="110"></a> <a href="vault/chef/20270113-1700-ig-sweetpotatotraybake_4.jpg"><img src="vault/chef/20270113-1700-ig-sweetpotatotraybake_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Throw it on one tray and let the oven do the work. Sweet potato and chickpea traybake for two.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20270115-1700-ig-mugcake
+
+<a href="vault/chef/20270115-1700-ig-mugcake_1.jpg"><img src="vault/chef/20270115-1700-ig-mugcake_1.jpg" width="110"></a> <a href="vault/chef/20270115-1700-ig-mugcake_2.jpg"><img src="vault/chef/20270115-1700-ig-mugcake_2.jpg" width="110"></a> <a href="vault/chef/20270115-1700-ig-mugcake_3.jpg"><img src="vault/chef/20270115-1700-ig-mugcake_3.jpg" width="110"></a> <a href="vault/chef/20270115-1700-ig-mugcake_4.jpg"><img src="vault/chef/20270115-1700-ig-mugcake_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+A warm chocolate cake in two minutes, made in a mug. Under 50p.
 
 #studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
 ```

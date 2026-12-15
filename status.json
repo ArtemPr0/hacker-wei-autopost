@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:32:57Z",
+ "updated": "2026-12-15T01:36:02Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -1115,8 +1115,8 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 3,
-   "vault_waiting": 3,
+   "waiting": 18,
+   "vault_waiting": 18,
    "posted": 33,
    "manual": false,
    "off": false,
@@ -1165,6 +1165,51 @@
      "vault": true,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261220-1700-ig-leekpotatosoup_1.jpg",
      "at": "2026-12-20T17:00:00Z",
+     "platform": "instagram"
+    },
+    {
+     "id": "vault/20261221-1700-ig-sausagecasserole",
+     "title": "Cosy, cheap and made in one pan. Sausage and bean casserole for two, or one with leftovers for tomorrow.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Under \u00a31",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261221-1700-ig-sausagecasserole_1.jpg",
+     "at": "2026-12-21T17:00:00Z",
+     "platform": "instagram"
+    },
+    {
+     "id": "vault/20261223-1700-ig-spanishomelette",
+     "title": "Eggs, potatoes, an onion. The Spanish omelette is proof that cheap food can be the best food.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Under \u00a31",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261223-1700-ig-spanishomelette_1.jpg",
+     "at": "2026-12-23T17:00:00Z",
+     "platform": "instagram"
+    },
+    {
+     "id": "vault/20261225-1700-ig-applecrumble",
+     "title": "Merry Christmas from Chef Wei. A warm apple crumble for one, because you deserve pudding too.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Under \u00a31",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261225-1700-ig-applecrumble_1.jpg",
+     "at": "2026-12-25T17:00:00Z",
      "platform": "instagram"
     }
    ],
