@@ -4,7 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**16 waiting** (16 from the vault). 60 posted by the system so far.
+**18 waiting** (18 from the vault). 60 posted by the system so far.
 
 ### vault/20261216-1500-tt-hackworkday
 
@@ -230,9 +230,37 @@ know the number before they ask you for one.
 
 </details>
 
+### vault/20270113-1500-tt-hacklever
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+another hiring system nobody searches.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
+### vault/20270115-1500-tt-hackhiringposts
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+managers often post on linkedin before the advert goes up.
+
+#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
+```
+
+</details>
+
 ## Pirate Wei
 
-**13 waiting** (13 from the vault). 20 posted by the system so far.
+**18 waiting** (18 from the vault). 20 posted by the system so far.
 
 ### vault/20261216-1100-tt-memewrongattachment
 
@@ -416,9 +444,79 @@ fast-paced environment. translated.
 
 </details>
 
+### vault/20270108-1100-tt-memewellbeintouch2
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+'we'll be in touch.' it has now been 7 weeks.
+
+#jobsearch #ghosted #graduatejobs #workhumor #corporatelife
+```
+
+</details>
+
+### vault/20270110-1100-tt-memelaptopnotready
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+day one. no laptop. no login. just vibes.
+
+#firstjob #firstday #corporatelife #officememes #workhumor
+```
+
+</details>
+
+### vault/20270111-1100-tt-memeonewayvideo
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+30 seconds to explain my whole personality. fine.
+
+#videointerview #jobsearch #graduatejobs #workhumor #interviewtips
+```
+
+</details>
+
+### vault/20270113-1100-tt-memenewyearlinkedin
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+new year, new job announcements. not mine though.
+
+#linkedin #newyear #jobsearch #graduatejobs #workhumor
+```
+
+</details>
+
+### vault/20270115-1100-tt-memegrad3years
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+graduate role. 3 years experience. make it make sense.
+
+#graduatejobs #entrylevel #jobsearch #workhumor #jobadverts
+```
+
+</details>
+
 ## The Only Wei
 
-**13 waiting** (13 from the vault). 12 posted by the system so far.
+**18 waiting** (18 from the vault). 12 posted by the system so far.
 
 ### vault/20261216-1100-tt-denzelfallforward
 
@@ -602,6 +700,76 @@ oprah interviewed thousands of people. this is the one thing she says she knows 
 
 </details>
 
+### vault/20270108-1100-tt-mungerwiservideo
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+warren buffett's partner gave graduates one daily rule.
+
+#charliemunger #quotes #mindset #careeradvice #graduates
+```
+
+</details>
+
+### vault/20270110-1100-tt-blakelyfailvideo
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+the question her dad asked every week at dinner.
+
+#sarablakely #quotes #mindset #careeradvice #graduates
+```
+
+</details>
+
+### vault/20270111-1100-tt-rhimesdreamsvideo
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+the creator of grey's anatomy on dreams vs work.
+
+#shondarhimes #quotes #mindset #careeradvice #graduates
+```
+
+</details>
+
+### vault/20270113-1100-tt-feynmanfoolvideo
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+a nobel physicist's first rule for graduates.
+
+#richardfeynman #quotes #mindset #careeradvice #graduates
+```
+
+</details>
+
+### vault/20270115-1100-tt-glassthegapvideo
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+for anyone whose first year after uni feels slow.
+
+#iraglass #quotes #mindset #careeradvice #graduates
+```
+
+</details>
+
 ## You Are Unemployed
 
 **0 waiting** (0 from the vault). 16 posted by the system so far.
@@ -610,7 +778,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**16 waiting** (16 from the vault). 12 posted by the system so far.
+**20 waiting** (20 from the vault). 12 posted by the system so far.
 
 ### vault/20261216-1900-tt-probationvidep1
 
@@ -830,6 +998,62 @@ the final question wasn't about the job. it was about him. (ep 6)
 
 ```
 the last interview. the final episode.
+
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
+```
+
+</details>
+
+### vault/20270113-1900-tt-thereferencevidep1
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+she gave them two references. they got three. (ep 1)
+
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
+```
+
+</details>
+
+### vault/20270115-1900-tt-thereferencevidep2
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+the third reference came from a company she'd never worked for. (ep 2)
+
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
+```
+
+</details>
+
+### vault/20270117-1900-tt-thereferencevidep3
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+floor 9 had her file. it was four years old. (ep 3)
+
+#scarystories #officehorror #animation #story #corporatelife #horrorstory
+```
+
+</details>
+
+### vault/20270118-1900-tt-thereferencevidep4
+
+(video)
+
+<details><summary>Caption</summary>
+
+```
+the reference. the final episode.
 
 #scarystories #officehorror #animation #story #corporatelife #horrorstory
 ```
