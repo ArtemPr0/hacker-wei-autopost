@@ -944,7 +944,7 @@ Three bowls of soup for under £1 each. Leek and potato, the cosiest thing you c
 
 ## Pathwei App
 
-**10 waiting** (10 from the vault). 5 posted by the system so far.
+**14 waiting** (14 from the vault). 5 posted by the system so far.
 
 ### vault/20261216-1500-ig-coverlettermistakes
 
@@ -1086,9 +1086,65 @@ Missed the autumn rush? It's not over. What to know about graduate scheme deadli
 
 </details>
 
+### vault/20270108-1500-ig-firstsalaryoffer
+
+<a href="vault/pathweiapp/20270108-1500-ig-firstsalaryoffer_1.jpg"><img src="vault/pathweiapp/20270108-1500-ig-firstsalaryoffer_1.jpg" width="110"></a> <a href="vault/pathweiapp/20270108-1500-ig-firstsalaryoffer_2.jpg"><img src="vault/pathweiapp/20270108-1500-ig-firstsalaryoffer_2.jpg" width="110"></a> <a href="vault/pathweiapp/20270108-1500-ig-firstsalaryoffer_3.jpg"><img src="vault/pathweiapp/20270108-1500-ig-firstsalaryoffer_3.jpg" width="110"></a> <a href="vault/pathweiapp/20270108-1500-ig-firstsalaryoffer_4.jpg"><img src="vault/pathweiapp/20270108-1500-ig-firstsalaryoffer_4.jpg" width="110"></a> <a href="vault/pathweiapp/20270108-1500-ig-firstsalaryoffer_5.jpg"><img src="vault/pathweiapp/20270108-1500-ig-firstsalaryoffer_5.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Your first offer feels like the finish line. Three things to check before you accept.
+
+#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
+```
+
+</details>
+
+### vault/20270111-1500-ig-rejectionfeedback
+
+<a href="vault/pathweiapp/20270111-1500-ig-rejectionfeedback_1.jpg"><img src="vault/pathweiapp/20270111-1500-ig-rejectionfeedback_1.jpg" width="110"></a> <a href="vault/pathweiapp/20270111-1500-ig-rejectionfeedback_2.jpg"><img src="vault/pathweiapp/20270111-1500-ig-rejectionfeedback_2.jpg" width="110"></a> <a href="vault/pathweiapp/20270111-1500-ig-rejectionfeedback_3.jpg"><img src="vault/pathweiapp/20270111-1500-ig-rejectionfeedback_3.jpg" width="110"></a> <a href="vault/pathweiapp/20270111-1500-ig-rejectionfeedback_4.jpg"><img src="vault/pathweiapp/20270111-1500-ig-rejectionfeedback_4.jpg" width="110"></a> <a href="vault/pathweiapp/20270111-1500-ig-rejectionfeedback_5.jpg"><img src="vault/pathweiapp/20270111-1500-ig-rejectionfeedback_5.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+A rejection after an interview hurts, but it can be useful. Here's how to get something from it.
+
+#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
+```
+
+</details>
+
+### vault/20270113-1500-ig-januaryreset
+
+<a href="vault/pathweiapp/20270113-1500-ig-januaryreset_1.jpg"><img src="vault/pathweiapp/20270113-1500-ig-januaryreset_1.jpg" width="110"></a> <a href="vault/pathweiapp/20270113-1500-ig-januaryreset_2.jpg"><img src="vault/pathweiapp/20270113-1500-ig-januaryreset_2.jpg" width="110"></a> <a href="vault/pathweiapp/20270113-1500-ig-januaryreset_3.jpg"><img src="vault/pathweiapp/20270113-1500-ig-januaryreset_3.jpg" width="110"></a> <a href="vault/pathweiapp/20270113-1500-ig-januaryreset_4.jpg"><img src="vault/pathweiapp/20270113-1500-ig-januaryreset_4.jpg" width="110"></a> <a href="vault/pathweiapp/20270113-1500-ig-januaryreset_5.jpg"><img src="vault/pathweiapp/20270113-1500-ig-januaryreset_5.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+New year, same job search? Three steps to reset it properly.
+
+#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
+```
+
+</details>
+
+### vault/20270115-1500-ig-phonescreen
+
+<a href="vault/pathweiapp/20270115-1500-ig-phonescreen_1.jpg"><img src="vault/pathweiapp/20270115-1500-ig-phonescreen_1.jpg" width="110"></a> <a href="vault/pathweiapp/20270115-1500-ig-phonescreen_2.jpg"><img src="vault/pathweiapp/20270115-1500-ig-phonescreen_2.jpg" width="110"></a> <a href="vault/pathweiapp/20270115-1500-ig-phonescreen_3.jpg"><img src="vault/pathweiapp/20270115-1500-ig-phonescreen_3.jpg" width="110"></a> <a href="vault/pathweiapp/20270115-1500-ig-phonescreen_4.jpg"><img src="vault/pathweiapp/20270115-1500-ig-phonescreen_4.jpg" width="110"></a> <a href="vault/pathweiapp/20270115-1500-ig-phonescreen_5.jpg"><img src="vault/pathweiapp/20270115-1500-ig-phonescreen_5.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+A phone screen is usually 15 to 30 minutes. Here's how to make it count.
+
+#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
+```
+
+</details>
+
 ## Mr Wei
 
-**3 waiting** (3 from the vault). 15 posted by the system so far.
+**26 waiting** (26 from the vault). 15 posted by the system so far.
 
 ### vault/20261216-0845-li-quickchat
 
@@ -1151,6 +1207,18 @@ Mr Wei
 
 </details>
 
+### vault/20261221-1900-ig-outuntiljanuary
+
+<a href="vault/mrpathwei/20261221-1900-ig-outuntiljanuary_1.jpg"><img src="vault/mrpathwei/20261221-1900-ig-outuntiljanuary_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+out of office until january
+```
+
+</details>
+
 ### vault/20261222-0845-li-yearinnumbers
 
 <a href="vault/mrpathwei/20261222-0845-li-yearinnumbers_1.jpg"><img src="vault/mrpathwei/20261222-0845-li-yearinnumbers_1.jpg" width="110"></a>
@@ -1181,6 +1249,299 @@ Mr Wei
 ```
 
 </details>
+
+### vault/20261223-0845-li-christmasbox
+
+<a href="vault/mrpathwei/20261223-0845-li-christmasbox_1.jpg"><img src="vault/mrpathwei/20261223-0845-li-christmasbox_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+My mother asked what I wanted for Christmas.
+
+I said a graduate job.
+
+She posted me back to Earth in a box. Inside was a note: "Try again in January."
+
+Most people pause their job search in December. I paused mine by accident. I was in a box.
+
+What are you asking for this Christmas?
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20261223-1900-ig-officeparty
+
+<a href="vault/mrpathwei/20261223-1900-ig-officeparty_1.jpg"><img src="vault/mrpathwei/20261223-1900-ig-officeparty_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+went to an office christmas party. i don't work here
+```
+
+</details>
+
+### vault/20261224-0845-li-outofoffice
+
+<a href="vault/mrpathwei/20261224-0845-li-outofoffice_1.jpg"><img src="vault/mrpathwei/20261224-0845-li-outofoffice_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Out-of-office replies I received this week:
+
+"I am away until 4 January."
+"I am away until 5 January."
+"I am away. Please contact my colleague." (Also away.)
+"I am currently out of the office with limited access to email." (Replied in 4 minutes. Rejection.)
+
+On my planet we do not have an out-of-office. We have an out-of-orbit. It is mostly the same.
+
+Happy Christmas Eve to everyone still checking their inbox.
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20261225-1900-ig-merrychristmas
+
+<a href="vault/mrpathwei/20261225-1900-ig-merrychristmas_1.jpg"><img src="vault/mrpathwei/20261225-1900-ig-merrychristmas_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+merry christmas from a very unemployed alien
+```
+
+</details>
+
+### vault/20261228-1900-ig-cafeapplications
+
+<a href="vault/mrpathwei/20261228-1900-ig-cafeapplications_1.jpg"><img src="vault/mrpathwei/20261228-1900-ig-cafeapplications_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+applying from a café so it feels like a job
+```
+
+</details>
+
+### vault/20261229-0845-li-betweenchristmas
+
+<a href="vault/mrpathwei/20261229-0845-li-betweenchristmas_1.jpg"><img src="vault/mrpathwei/20261229-0845-li-betweenchristmas_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+The week between Christmas and New Year is strange.
+
+Nobody is hiring. Nobody is rejecting. Nobody is replying.
+
+For the first time since September, my inbox and I are at peace.
+
+I am using it to do three things:
+1. Rewrite my CV for the roles I actually want.
+2. Delete 14 applications I sent "just in case".
+3. Sit on this bench and look at the river.
+
+How are you spending the quiet week?
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20261230-0845-li-inboxdetox
+
+<a href="vault/mrpathwei/20261230-0845-li-inboxdetox_1.jpg"><img src="vault/mrpathwei/20261230-0845-li-inboxdetox_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+I stopped checking my email for 48 hours.
+
+Here is everything I missed:
+A newsletter.
+A newsletter about the first newsletter.
+A survey asking how I found the application process for a job I was rejected from.
+
+I rated it 3 stars. It felt fair.
+
+I recommend the detox. On Earth you call it "a day off". I had to look it up.
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20261230-1900-ig-recap2026
+
+<a href="vault/mrpathwei/20261230-1900-ig-recap2026_1.jpg"><img src="vault/mrpathwei/20261230-1900-ig-recap2026_1.jpg" width="110"></a> <a href="vault/mrpathwei/20261230-1900-ig-recap2026_2.jpg"><img src="vault/mrpathwei/20261230-1900-ig-recap2026_2.jpg" width="110"></a> <a href="vault/mrpathwei/20261230-1900-ig-recap2026_3.jpg"><img src="vault/mrpathwei/20261230-1900-ig-recap2026_3.jpg" width="110"></a> <a href="vault/mrpathwei/20261230-1900-ig-recap2026_4.jpg"><img src="vault/mrpathwei/20261230-1900-ig-recap2026_4.jpg" width="110"></a> <a href="vault/mrpathwei/20261230-1900-ig-recap2026_5.jpg"><img src="vault/mrpathwei/20261230-1900-ig-recap2026_5.jpg" width="110"></a> <a href="vault/mrpathwei/20261230-1900-ig-recap2026_6.jpg"><img src="vault/mrpathwei/20261230-1900-ig-recap2026_6.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+2026 recap. 0 jobs. many photos
+```
+
+</details>
+
+### vault/20261231-0845-li-resolutions
+
+<a href="vault/mrpathwei/20261231-0845-li-resolutions_1.jpg"><img src="vault/mrpathwei/20261231-0845-li-resolutions_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+My job search resolutions for 2027:
+
+Apply to fewer roles, properly.
+Write a new cover letter for each one, not a new first line.
+Follow up once, politely, then move on.
+Stop calling myself "a passionate self-starter". I do not know what it means.
+Lie down on a rooftop when it gets too much.
+
+What is your one resolution for your career this year?
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20270101-1900-ig-newyearsamebench
+
+<a href="vault/mrpathwei/20270101-1900-ig-newyearsamebench_1.jpg"><img src="vault/mrpathwei/20270101-1900-ig-newyearsamebench_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+new year. same bench. new applications
+```
+
+</details>
+
+### vault/20270104-1900-ig-groupexercise
+
+<a href="vault/mrpathwei/20270104-1900-ig-groupexercise_1.jpg"><img src="vault/mrpathwei/20270104-1900-ig-groupexercise_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+group exercise. i said one thing in 40 minutes. it was good though
+```
+
+</details>
+
+### vault/20270105-0845-li-firstcommute
+
+<a href="vault/mrpathwei/20270105-0845-li-firstcommute_1.jpg"><img src="vault/mrpathwei/20270105-0845-li-firstcommute_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+First commute of the year.
+
+Everyone on this escalator was going back to work.
+
+I was going to a café to apply for work.
+
+The man behind me said "Back to it then?" I said yes. Technically true.
+
+If you are restarting your job search this week, you are not behind. You are just back on the escalator.
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20270106-0845-li-everyoneinthequeue
+
+<a href="vault/mrpathwei/20270106-0845-li-everyoneinthequeue_1.jpg"><img src="vault/mrpathwei/20270106-0845-li-everyoneinthequeue_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+I stood in a coffee queue this morning and did some research.
+
+Everyone in the queue had a lanyard.
+Everyone in the queue had a laptop bag.
+Everyone in the queue looked tired.
+
+I had no lanyard, no laptop bag, and I also looked tired.
+
+So I am at least one third of the way there.
+
+Be kind to the person in the queue without a lanyard.
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20270106-1900-ig-quickchat
+
+<a href="vault/mrpathwei/20270106-1900-ig-quickchat_1.jpg"><img src="vault/mrpathwei/20270106-1900-ig-quickchat_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+recruiter: "just a quick chat". 47 minutes later
+```
+
+</details>
+
+### vault/20270107-0845-li-theysaidtheydcall
+
+<a href="vault/mrpathwei/20270107-0845-li-theysaidtheydcall_1.jpg"><img src="vault/mrpathwei/20270107-0845-li-theysaidtheydcall_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+They said they would call me "early next week".
+
+That was the 9th of December.
+
+So I found a phone box and called them.
+
+The recruiter remembered me. She said the role was "still being finalised internally".
+
+I said I would like to be finalised internally too.
+
+She laughed. I am counting that as progress.
+
+How long do you wait before you follow up?
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20270108-1900-ig-firstrejection2027
+
+<a href="vault/mrpathwei/20270108-1900-ig-firstrejection2027_1.jpg"><img src="vault/mrpathwei/20270108-1900-ig-firstrejection2027_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+first rejection of 2027. personal best: 3 minutes
+```
+
+</details>
+
+...and 6 more after these.
 
 ## Pathwei LinkedIn
 
