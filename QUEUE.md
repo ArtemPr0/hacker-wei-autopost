@@ -4,21 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**18 waiting** (18 from the vault). 60 posted by the system so far.
-
-### vault/20261216-1500-tt-hackworkday
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-most big companies post here first
-
-#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
-```
-
-</details>
+**17 waiting** (17 from the vault). 61 posted by the system so far.
 
 ### vault/20261218-1500-tt-hackashby
 
@@ -260,21 +246,7 @@ managers often post on linkedin before the advert goes up.
 
 ## Pirate Wei
 
-**18 waiting** (18 from the vault). 20 posted by the system so far.
-
-### vault/20261216-1100-tt-memewrongattachment
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-please find attached. not that one.
-
-#firstjob #corporatelife #officememes #workhumor #emails
-```
-
-</details>
+**17 waiting** (17 from the vault). 21 posted by the system so far.
 
 ### vault/20261218-1100-tt-samassessmentcentre
 
@@ -516,21 +488,7 @@ graduate role. 3 years experience. make it make sense.
 
 ## The Only Wei
 
-**18 waiting** (18 from the vault). 12 posted by the system so far.
-
-### vault/20261216-1100-tt-denzelfallforward
-
-<a href="vault/only/20261216-1100-tt-denzelfallforward_1.jpg"><img src="vault/only/20261216-1100-tt-denzelfallforward_1.jpg" width="110"></a> <a href="vault/only/20261216-1100-tt-denzelfallforward_2.jpg"><img src="vault/only/20261216-1100-tt-denzelfallforward_2.jpg" width="110"></a> <a href="vault/only/20261216-1100-tt-denzelfallforward_3.jpg"><img src="vault/only/20261216-1100-tt-denzelfallforward_3.jpg" width="110"></a> <a href="vault/only/20261216-1100-tt-denzelfallforward_4.jpg"><img src="vault/only/20261216-1100-tt-denzelfallforward_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-denzel washington told graduates they would fail. then he told them how to do it.
-
-#denzelwashington #quotes #mindset #careeradvice #graduates
-```
-
-</details>
+**17 waiting** (17 from the vault). 13 posted by the system so far.
 
 ### vault/20261218-1100-tt-carreyfathervideo
 
@@ -778,21 +736,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**20 waiting** (20 from the vault). 12 posted by the system so far.
-
-### vault/20261216-1900-tt-probationvidep1
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-maya started a new job. the office was on a floor the lift didn't go to. (ep 1)
-
-#scarystories #officehorror #animation #story #corporatelife #horrorstory
-```
-
-</details>
+**19 waiting** (19 from the vault). 13 posted by the system so far.
 
 ### vault/20261218-1900-tt-probationvidep2
 
@@ -1122,21 +1066,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**18 waiting** (18 from the vault). 33 posted by the system so far.
-
-### vault/20261216-1700-ig-pestopeas
-
-<a href="vault/chef/20261216-1700-ig-pestopeas_1.jpg"><img src="vault/chef/20261216-1700-ig-pestopeas_1.jpg" width="110"></a> <a href="vault/chef/20261216-1700-ig-pestopeas_2.jpg"><img src="vault/chef/20261216-1700-ig-pestopeas_2.jpg" width="110"></a> <a href="vault/chef/20261216-1700-ig-pestopeas_3.jpg"><img src="vault/chef/20261216-1700-ig-pestopeas_3.jpg" width="110"></a> <a href="vault/chef/20261216-1700-ig-pestopeas_4.jpg"><img src="vault/chef/20261216-1700-ig-pestopeas_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Ten minutes, one pan, under £1. Pesto pasta with peas for the nights you have zero energy.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
+**17 waiting** (17 from the vault). 34 posted by the system so far.
 
 ### vault/20261218-1700-ig-tunapasta
 
@@ -1378,21 +1308,7 @@ A warm chocolate cake in two minutes, made in a mug. Under 50p.
 
 ## Pathwei App
 
-**14 waiting** (14 from the vault). 5 posted by the system so far.
-
-### vault/20261216-1500-ig-coverlettermistakes
-
-<a href="vault/pathweiapp/20261216-1500-ig-coverlettermistakes_1.jpg"><img src="vault/pathweiapp/20261216-1500-ig-coverlettermistakes_1.jpg" width="110"></a> <a href="vault/pathweiapp/20261216-1500-ig-coverlettermistakes_2.jpg"><img src="vault/pathweiapp/20261216-1500-ig-coverlettermistakes_2.jpg" width="110"></a> <a href="vault/pathweiapp/20261216-1500-ig-coverlettermistakes_3.jpg"><img src="vault/pathweiapp/20261216-1500-ig-coverlettermistakes_3.jpg" width="110"></a> <a href="vault/pathweiapp/20261216-1500-ig-coverlettermistakes_4.jpg"><img src="vault/pathweiapp/20261216-1500-ig-coverlettermistakes_4.jpg" width="110"></a> <a href="vault/pathweiapp/20261216-1500-ig-coverlettermistakes_5.jpg"><img src="vault/pathweiapp/20261216-1500-ig-coverlettermistakes_5.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Cover letters still get read. These three mistakes are the quickest way to lose the reader.
-
-#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
-```
-
-</details>
+**13 waiting** (13 from the vault). 6 posted by the system so far.
 
 ### vault/20261218-1500-ig-starmethod
 
@@ -1578,38 +1494,7 @@ A phone screen is usually 15 to 30 minutes. Here's how to make it count.
 
 ## Mr Wei
 
-**26 waiting** (26 from the vault). 15 posted by the system so far.
-
-### vault/20261216-0845-li-quickchat
-
-<a href="vault/mrpathwei/20261216-0845-li-quickchat_1.jpg"><img src="vault/mrpathwei/20261216-0845-li-quickchat_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-A recruiter asked me for a "quick chat".
-
-It lasted 47 minutes.
-
-She asked me to walk her through my CV.
-She had my CV.
-She read it while I walked her through it.
-
-At the end she said I was a great fit.
-Then she said the client had paused hiring until the new year.
-
-I asked when in the new year.
-"Early Q1, hopefully."
-
-In my galaxy, "hopefully" is not a date.
-
-What does "quick chat" mean where you work?
-
-Regards,
-Mr Wei
-```
-
-</details>
+**25 waiting** (25 from the vault). 16 posted by the system so far.
 
 ### vault/20261217-0845-li-nobodyhiresindecember
 
@@ -1975,7 +1860,19 @@ first rejection of 2027. personal best: 3 minutes
 
 </details>
 
-...and 6 more after these.
+### vault/20270111-1900-ig-howtogetin
+
+<a href="vault/mrpathwei/20270111-1900-ig-howtogetin_1.jpg"><img src="vault/mrpathwei/20270111-1900-ig-howtogetin_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+20 minutes working out how to get in. it's a metaphor
+```
+
+</details>
+
+...and 5 more after these.
 
 ## Pathwei LinkedIn
 

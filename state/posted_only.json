@@ -119,6 +119,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-14T07:30:00.000Z, post 6b1efb395f81751efe290af9)",
    "planned_at": "2026-12-14T11:00:00Z"
+  },
+  {
+   "post": "vault/20261216-1100-tt-denzelfallforward",
+   "date": "2026-12-16",
+   "at": "2026-12-16T15:00:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-12-16T15:00:00.000Z, post 6b21ff39ff6a69206466236b)",
+   "title": "denzel washington told graduates they would fail. then he told them how to do it.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-16T15:00:00.000Z, post 6b21ff393bd148c2c9a498b7)",
+   "planned_at": "2026-12-16T11:00:00Z"
   }
  ]
 }
