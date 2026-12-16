@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:02:34Z",
+ "updated": "2026-12-16T14:39:58Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -1514,28 +1514,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 18:30 UTC today (best two windows plus one new time)",
-   "waiting": 25,
-   "vault_waiting": 25,
-   "posted": 16,
+   "waiting": 24,
+   "vault_waiting": 24,
+   "posted": 17,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261217-0845-li-nobodyhiresindecember",
-     "title": "Everyone tells me nobody hires in December.",
-     "slides": 1,
-     "tags": {
-      "format": "photo",
-      "series": "Mr Wei job hunt",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261217-0845-li-nobodyhiresindecember_1.jpg",
-     "at": "2026-12-17T08:45:00Z",
-     "platform": "linkedin"
-    },
     {
      "id": "vault/20261221-1900-ig-outuntiljanuary",
      "title": "out of office until january",
@@ -1610,10 +1595,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261224-0845-li-outofoffice_1.jpg",
      "at": "2026-12-24T08:45:00Z",
      "platform": "linkedin"
+    },
+    {
+     "id": "vault/20261225-1900-ig-merrychristmas",
+     "title": "merry christmas from a very unemployed alien",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei in London",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261225-1900-ig-merrychristmas_1.jpg",
+     "at": "2026-12-25T19:00:00Z",
+     "platform": "instagram"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261217-0845-li-nobodyhiresindecember",
+     "title": "Everyone tells me nobody hires in December.",
+     "date": "2026-12-17",
+     "at": "2026-12-17T08:45:00Z",
+     "instagram": false,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261217-0845-li-nobodyhiresindecember_1.jpg"
+    },
     {
      "id": "vault/20261216-0845-li-quickchat",
      "title": "A recruiter asked me for a \"quick chat\".",
@@ -1690,17 +1701,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261129-1500-ig-photophonebox_1.jpg"
-    },
-    {
-     "id": "vault/20261128-1900-ig-photopool",
-     "title": "day off from applying",
-     "date": "2026-11-28",
-     "at": "2026-11-28T07:30:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261128-1900-ig-photopool_1.jpg"
     }
    ],
    "connected": {

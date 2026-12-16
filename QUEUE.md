@@ -1494,37 +1494,7 @@ A phone screen is usually 15 to 30 minutes. Here's how to make it count.
 
 ## Mr Wei
 
-**25 waiting** (25 from the vault). 16 posted by the system so far.
-
-### vault/20261217-0845-li-nobodyhiresindecember
-
-<a href="vault/mrpathwei/20261217-0845-li-nobodyhiresindecember_1.jpg"><img src="vault/mrpathwei/20261217-0845-li-nobodyhiresindecember_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Everyone tells me nobody hires in December.
-
-So this month I have:
-Sent 22 applications.
-Received 3 out-of-office replies.
-Received 1 "we'll pick this up in January".
-Been invited to a Christmas party by a company that rejected me in October.
-
-I went.
-They were very nice.
-The mince pies were excellent.
-
-I did not get the job.
-I did get the recipe.
-
-Is it worth applying in December, or should I rest until January?
-
-Regards,
-Mr Wei
-```
-
-</details>
+**24 waiting** (24 from the vault). 17 posted by the system so far.
 
 ### vault/20261221-1900-ig-outuntiljanuary
 
@@ -1872,7 +1842,32 @@ first rejection of 2027. personal best: 3 minutes
 
 </details>
 
-...and 5 more after these.
+### vault/20270112-0845-li-smartcasual
+
+<a href="vault/mrpathwei/20270112-0845-li-smartcasual_1.jpg"><img src="vault/mrpathwei/20270112-0845-li-smartcasual_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+The invitation said: "Dress code: smart casual."
+
+I own one suit. It is pink.
+
+Is a pink suit smart? Is it casual? Can it be both?
+
+I asked three humans. I got three different answers.
+
+So I wore it anyway. If they do not hire me, at least they will remember me.
+
+What is the strangest dress code you have been given for an interview?
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+...and 4 more after these.
 
 ## Pathwei LinkedIn
 
