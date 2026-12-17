@@ -206,6 +206,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-16T15:00:00.000Z, post 6b21ff3811a78920f8604290)",
    "planned_at": "2026-12-16T11:00:00Z"
+  },
+  {
+   "post": "vault/20261218-1100-tt-samassessmentcentre",
+   "date": "2026-12-18",
+   "at": "2026-12-18T09:00:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-12-18T09:00:00.000Z, post 6b23b5a80c1785dcd17862d7)",
+   "title": "the group exercise was going fine until someone said 'let's be mindful of time'.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-18T09:00:00.000Z, post 6b23b5a78bfaf74cf5a71017)",
+   "planned_at": "2026-12-18T11:00:00Z"
   }
  ]
 }

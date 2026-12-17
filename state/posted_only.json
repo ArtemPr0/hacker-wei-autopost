@@ -129,6 +129,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-16T15:00:00.000Z, post 6b21ff393bd148c2c9a498b7)",
    "planned_at": "2026-12-16T11:00:00Z"
+  },
+  {
+   "post": "vault/20261218-1100-tt-carreyfathervideo",
+   "date": "2026-12-18",
+   "at": "2026-12-18T09:00:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-12-18T09:00:00.000Z, post 6b23b5a9e686150189d51ddc)",
+   "title": "jim carrey's dad took the safe job. what happened next shaped everything jim did.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-18T09:00:00.000Z, post 6b23b5a885b585f30fe71aa3)",
+   "planned_at": "2026-12-18T11:00:00Z"
   }
  ]
 }

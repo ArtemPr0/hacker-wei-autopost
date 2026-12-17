@@ -127,6 +127,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-16T15:00:00.000Z, post 6b21ff3aff6a69206466236e)",
    "planned_at": "2026-12-16T19:00:00Z"
+  },
+  {
+   "post": "vault/20261218-1900-tt-probationvidep2",
+   "date": "2026-12-18",
+   "at": "2026-12-18T09:00:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-12-18T09:00:00.000Z, post 6b23b5aa950f1e1630946e8d)",
+   "title": "the handbook had 40 rules. rule 40 was blacked out. (ep 2)",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-18T09:00:00.000Z, post 6b23b5a985b585f30fe71aa6)",
+   "planned_at": "2026-12-18T19:00:00Z"
   }
  ]
 }

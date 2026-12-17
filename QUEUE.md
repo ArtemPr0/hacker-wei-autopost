@@ -4,21 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**17 waiting** (17 from the vault). 61 posted by the system so far.
-
-### vault/20261218-1500-tt-hackashby
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-startups hire through this. hardly anyone searches it.
-
-#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
-```
-
-</details>
+**16 waiting** (16 from the vault). 62 posted by the system so far.
 
 ### vault/20261220-1500-tt-hackgooglealerts
 
@@ -246,21 +232,7 @@ managers often post on linkedin before the advert goes up.
 
 ## Pirate Wei
 
-**17 waiting** (17 from the vault). 21 posted by the system so far.
-
-### vault/20261218-1100-tt-samassessmentcentre
-
-<a href="vault/pirate/20261218-1100-tt-samassessmentcentre_1.jpg"><img src="vault/pirate/20261218-1100-tt-samassessmentcentre_1.jpg" width="110"></a> <a href="vault/pirate/20261218-1100-tt-samassessmentcentre_2.jpg"><img src="vault/pirate/20261218-1100-tt-samassessmentcentre_2.jpg" width="110"></a> <a href="vault/pirate/20261218-1100-tt-samassessmentcentre_3.jpg"><img src="vault/pirate/20261218-1100-tt-samassessmentcentre_3.jpg" width="110"></a> <a href="vault/pirate/20261218-1100-tt-samassessmentcentre_4.jpg"><img src="vault/pirate/20261218-1100-tt-samassessmentcentre_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-the group exercise was going fine until someone said 'let's be mindful of time'.
-
-#assessmentcentre #graduatejobs #storytime #jobsearch #ukstudents
-```
-
-</details>
+**16 waiting** (16 from the vault). 22 posted by the system so far.
 
 ### vault/20261220-1100-tt-memequickchat
 
@@ -488,21 +460,7 @@ graduate role. 3 years experience. make it make sense.
 
 ## The Only Wei
 
-**17 waiting** (17 from the vault). 13 posted by the system so far.
-
-### vault/20261218-1100-tt-carreyfathervideo
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-jim carrey's dad took the safe job. what happened next shaped everything jim did.
-
-#jimcarrey #quotes #mindset #careeradvice #graduates
-```
-
-</details>
+**16 waiting** (16 from the vault). 14 posted by the system so far.
 
 ### vault/20261220-1100-tt-buffettreputation
 
@@ -736,21 +694,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**19 waiting** (19 from the vault). 13 posted by the system so far.
-
-### vault/20261218-1900-tt-probationvidep2
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-the handbook had 40 rules. rule 40 was blacked out. (ep 2)
-
-#scarystories #officehorror #animation #story #corporatelife #horrorstory
-```
-
-</details>
+**18 waiting** (18 from the vault). 14 posted by the system so far.
 
 ### vault/20261220-1900-tt-probationvidep3
 
@@ -1066,21 +1010,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**17 waiting** (17 from the vault). 34 posted by the system so far.
-
-### vault/20261218-1700-ig-tunapasta
-
-<a href="vault/chef/20261218-1700-ig-tunapasta_1.jpg"><img src="vault/chef/20261218-1700-ig-tunapasta_1.jpg" width="110"></a> <a href="vault/chef/20261218-1700-ig-tunapasta_2.jpg"><img src="vault/chef/20261218-1700-ig-tunapasta_2.jpg" width="110"></a> <a href="vault/chef/20261218-1700-ig-tunapasta_3.jpg"><img src="vault/chef/20261218-1700-ig-tunapasta_3.jpg" width="110"></a> <a href="vault/chef/20261218-1700-ig-tunapasta_4.jpg"><img src="vault/chef/20261218-1700-ig-tunapasta_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-A tin of tuna and a tin of tomatoes. That's dinner. Spicy tuna pasta in 15 minutes.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
+**16 waiting** (16 from the vault). 35 posted by the system so far.
 
 ### vault/20261220-1700-ig-leekpotatosoup
 
@@ -1308,21 +1238,7 @@ A warm chocolate cake in two minutes, made in a mug. Under 50p.
 
 ## Pathwei App
 
-**13 waiting** (13 from the vault). 6 posted by the system so far.
-
-### vault/20261218-1500-ig-starmethod
-
-<a href="vault/pathweiapp/20261218-1500-ig-starmethod_1.jpg"><img src="vault/pathweiapp/20261218-1500-ig-starmethod_1.jpg" width="110"></a> <a href="vault/pathweiapp/20261218-1500-ig-starmethod_2.jpg"><img src="vault/pathweiapp/20261218-1500-ig-starmethod_2.jpg" width="110"></a> <a href="vault/pathweiapp/20261218-1500-ig-starmethod_3.jpg"><img src="vault/pathweiapp/20261218-1500-ig-starmethod_3.jpg" width="110"></a> <a href="vault/pathweiapp/20261218-1500-ig-starmethod_4.jpg"><img src="vault/pathweiapp/20261218-1500-ig-starmethod_4.jpg" width="110"></a> <a href="vault/pathweiapp/20261218-1500-ig-starmethod_5.jpg"><img src="vault/pathweiapp/20261218-1500-ig-starmethod_5.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Competency questions are easier than they look once you have a structure. Save this before your next interview.
-
-#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
-```
-
-</details>
+**12 waiting** (12 from the vault). 7 posted by the system so far.
 
 ### vault/20261221-1500-ig-christmasapplications
 
