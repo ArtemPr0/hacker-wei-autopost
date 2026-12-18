@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T06:50:14Z",
+"updated": "2026-12-18T14:09:18Z",
 "days": 90,
 "channels": [
 {
@@ -12,6 +12,28 @@
 "disconnected": false,
 "problems": [],
 "posts": [
+{
+"id": "6b23b5a885b585f30fe71aa3",
+"at": "2026-12-18T09:02:44.773Z",
+"text": "jim carrey's dad took the safe job. what happened next shaped everything jim did.",
+"link": "https://tiktok.com/@the.only.wei/video/7720566710822112545",
+"thumb": "https://images.buffer.com/thumbnail/4LL19Df1HrxbNiT3Y_7m5bgbi8Fdd0OvvbQ6SvcyCB8?url=https%3A%2F%2Fraw.githubusercontent.com%2FArtemPr0%2Fhacker-wei-autopost%2F87eb2c294fd21196728de15a74481e11ec3fe127%2Fvault%2Fonly%2F20261218-1100-tt-carreyfathervideo.mp4",
+"metrics": {
+"reactions": 2,
+"comments": 0,
+"engagementRate": 0.69,
+"views": 288,
+"shares": 0,
+"reach": 0,
+"totalTimeWatched": 10.22,
+"averageTimeWatched": 2.12
+},
+"metrics_at": "2026-12-18T13:01:59.890Z",
+"fmt": "video",
+"series": "Real quotes",
+"hook": "statement",
+"tagged": true
+},
 {
 "id": "6b21ff393bd148c2c9a498b7",
 "at": "2026-12-16T15:04:29.968Z",
@@ -28,7 +50,7 @@
 "totalTimeWatched": 26.52,
 "averageTimeWatched": 3.06
 },
-"metrics_at": "2026-12-18T05:48:02.657Z",
+"metrics_at": "2026-12-18T13:01:59.890Z",
 "fmt": "carousel",
 "series": "Real quotes",
 "hook": "statement",
@@ -44,13 +66,13 @@
 "reactions": 9,
 "comments": 0,
 "engagementRate": 1.91,
-"views": 470,
+"views": 471,
 "shares": 0,
 "reach": 443,
-"totalTimeWatched": 31.45,
-"averageTimeWatched": 3.77
+"totalTimeWatched": 31.48,
+"averageTimeWatched": 3.76
 },
-"metrics_at": "2026-12-18T05:48:02.579Z",
+"metrics_at": "2026-12-18T13:01:59.890Z",
 "fmt": "carousel",
 "series": "Real quotes",
 "hook": "statement",
@@ -72,7 +94,7 @@
 "totalTimeWatched": 58.55,
 "averageTimeWatched": 6.67
 },
-"metrics_at": "2026-12-18T05:48:02.604Z",
+"metrics_at": "2026-12-18T13:01:59.890Z",
 "fmt": "carousel",
 "series": "Real quotes",
 "hook": "statement",
@@ -94,7 +116,7 @@
 "totalTimeWatched": 54.63,
 "averageTimeWatched": 6.86
 },
-"metrics_at": "2026-12-18T05:48:02.660Z",
+"metrics_at": "2026-12-18T13:01:59.890Z",
 "fmt": "carousel",
 "series": "Real quotes",
 "hook": "statement",
@@ -116,7 +138,7 @@
 "totalTimeWatched": 24.95,
 "averageTimeWatched": 2.06
 },
-"metrics_at": "2026-12-18T05:48:02.543Z",
+"metrics_at": "2026-12-18T13:01:59.890Z",
 "fmt": "video",
 "series": "Unwritten rules",
 "hook": "statement",
@@ -138,7 +160,7 @@
 "totalTimeWatched": 9.87,
 "averageTimeWatched": 1.77
 },
-"metrics_at": "2026-12-18T05:48:02.654Z",
+"metrics_at": "2026-12-18T13:01:59.891Z",
 "fmt": "video",
 "series": "Real quotes",
 "hook": "statement",
@@ -160,7 +182,7 @@
 "totalTimeWatched": 12.72,
 "averageTimeWatched": 2.38
 },
-"metrics_at": "2026-12-18T05:48:02.546Z",
+"metrics_at": "2026-12-18T13:01:59.891Z",
 "fmt": "video",
 "series": "UK jobs news",
 "hook": "number",
@@ -182,7 +204,7 @@
 "totalTimeWatched": 17.42,
 "averageTimeWatched": 1.74
 },
-"metrics_at": "2026-12-18T05:48:02.572Z",
+"metrics_at": "2026-12-18T13:01:59.891Z",
 "fmt": "video",
 "series": "Real quotes",
 "hook": "statement",
@@ -204,7 +226,7 @@
 "totalTimeWatched": 11.35,
 "averageTimeWatched": 1.88
 },
-"metrics_at": "2026-12-18T05:48:02.508Z",
+"metrics_at": "2026-12-18T13:01:59.891Z",
 "fmt": "video",
 "series": "Real quotes",
 "hook": "statement",
@@ -226,7 +248,7 @@
 "totalTimeWatched": 22.5,
 "averageTimeWatched": 3.16
 },
-"metrics_at": "2026-12-18T05:48:02.617Z",
+"metrics_at": "2026-12-18T13:01:59.891Z",
 "fmt": "carousel",
 "series": "Real quotes",
 "hook": "statement",
@@ -248,7 +270,7 @@
 "totalTimeWatched": 27.03,
 "averageTimeWatched": 3.89
 },
-"metrics_at": "2026-12-18T05:48:02.587Z",
+"metrics_at": "2026-12-18T13:01:59.891Z",
 "fmt": "carousel",
 "series": "Real quotes",
 "hook": "statement",
@@ -270,7 +292,7 @@
 "totalTimeWatched": 16.65,
 "averageTimeWatched": 3.2
 },
-"metrics_at": "2026-12-18T05:48:02.602Z",
+"metrics_at": "2026-12-18T13:01:59.891Z",
 "fmt": "carousel",
 "series": "Steve Martin",
 "hook": "statement",
@@ -292,7 +314,7 @@
 "totalTimeWatched": 6.5,
 "averageTimeWatched": 4.06
 },
-"metrics_at": "2026-12-18T05:48:02.607Z",
+"metrics_at": "2026-12-18T13:01:59.891Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -314,7 +336,7 @@
 "totalTimeWatched": 22.08,
 "averageTimeWatched": 3.94
 },
-"metrics_at": "2026-12-18T05:48:02.666Z",
+"metrics_at": "2026-12-18T13:01:59.891Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -336,7 +358,7 @@
 "totalTimeWatched": 4.77,
 "averageTimeWatched": 1.68
 },
-"metrics_at": "2026-12-18T05:48:02.589Z",
+"metrics_at": "2026-12-18T13:01:59.891Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -1147,6 +1169,28 @@
 "problems": [],
 "posts": [
 {
+"id": "6b23b5a685b585f30fe71a9d",
+"at": "2026-12-18T09:03:45.890Z",
+"text": "startups hire through this. hardly anyone searches it.",
+"link": "https://tiktok.com/@hacker.wei/video/7720566702781582631",
+"thumb": "https://images.buffer.com/thumbnail/DWZW3j-mIhcrshkssrsILI9mtU0EoV3Zb0nBJ7OOdHU?url=https%3A%2F%2Fraw.githubusercontent.com%2FArtemPr0%2Fhacker-wei-autopost%2F87eb2c294fd21196728de15a74481e11ec3fe127%2Fvault%2Fhacker%2F20261218-1500-tt-hackashby.mp4",
+"metrics": {
+"reactions": 1,
+"comments": 0,
+"engagementRate": 0.45,
+"views": 223,
+"shares": 0,
+"reach": 0,
+"totalTimeWatched": 6.88,
+"averageTimeWatched": 1.94
+},
+"metrics_at": "2026-12-18T12:58:43.530Z",
+"fmt": "video",
+"series": "Job hacks",
+"hook": "statement",
+"tagged": true
+},
+{
 "id": "6b21ff37392630679039b474",
 "at": "2026-12-16T15:05:39.045Z",
 "text": "most big companies post here first #graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs",
@@ -1162,7 +1206,7 @@
 "totalTimeWatched": 28.27,
 "averageTimeWatched": 2.05
 },
-"metrics_at": "2026-12-18T05:45:07.464Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "video",
 "series": "Job hacks",
 "hook": "statement",
@@ -1181,10 +1225,10 @@
 "views": 138,
 "shares": 0,
 "reach": 138,
-"totalTimeWatched": 3.05,
-"averageTimeWatched": 1.23
+"totalTimeWatched": 2.8,
+"averageTimeWatched": 1.12
 },
-"metrics_at": "2026-12-18T05:45:07.432Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1206,7 +1250,7 @@
 "totalTimeWatched": 1.55,
 "averageTimeWatched": 1.11
 },
-"metrics_at": "2026-12-18T05:45:07.391Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1228,7 +1272,7 @@
 "totalTimeWatched": 2.75,
 "averageTimeWatched": 1.68
 },
-"metrics_at": "2026-12-18T05:45:07.405Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1250,7 +1294,7 @@
 "totalTimeWatched": 8.82,
 "averageTimeWatched": 6.61
 },
-"metrics_at": "2026-12-18T05:45:07.403Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "question",
@@ -1272,7 +1316,7 @@
 "totalTimeWatched": 0.33,
 "averageTimeWatched": 1.05
 },
-"metrics_at": "2026-12-18T05:45:07.488Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1294,7 +1338,7 @@
 "totalTimeWatched": 0.1,
 "averageTimeWatched": 3
 },
-"metrics_at": "2026-12-18T05:45:07.388Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1316,7 +1360,7 @@
 "totalTimeWatched": 0.32,
 "averageTimeWatched": 3.17
 },
-"metrics_at": "2026-12-18T05:45:07.544Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1338,7 +1382,7 @@
 "totalTimeWatched": 1.93,
 "averageTimeWatched": 4
 },
-"metrics_at": "2026-12-18T05:45:07.462Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1360,7 +1404,7 @@
 "totalTimeWatched": 7.28,
 "averageTimeWatched": 2.63
 },
-"metrics_at": "2026-12-18T05:45:07.493Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1382,7 +1426,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.419Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1404,7 +1448,7 @@
 "totalTimeWatched": 0.67,
 "averageTimeWatched": 1.08
 },
-"metrics_at": "2026-12-18T05:45:07.560Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1426,7 +1470,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.582Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1448,7 +1492,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.422Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1470,7 +1514,7 @@
 "totalTimeWatched": 0.18,
 "averageTimeWatched": 1.1
 },
-"metrics_at": "2026-12-18T05:45:07.454Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1492,7 +1536,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.442Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1514,7 +1558,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.444Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1536,7 +1580,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.452Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1558,7 +1602,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.472Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1580,7 +1624,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.446Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1602,7 +1646,7 @@
 "totalTimeWatched": 0.07,
 "averageTimeWatched": 1
 },
-"metrics_at": "2026-12-18T05:45:07.537Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1624,7 +1668,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.425Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1646,7 +1690,7 @@
 "totalTimeWatched": 0.07,
 "averageTimeWatched": 4
 },
-"metrics_at": "2026-12-18T05:45:07.602Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "question",
@@ -1668,7 +1712,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.481Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "question",
@@ -1690,7 +1734,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.439Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1712,7 +1756,7 @@
 "totalTimeWatched": 5.78,
 "averageTimeWatched": 1.33
 },
-"metrics_at": "2026-12-18T05:45:07.656Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1734,7 +1778,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.428Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1756,7 +1800,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.401Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "carousel",
 "series": "",
 "hook": "question",
@@ -1778,7 +1822,7 @@
 "totalTimeWatched": 30.78,
 "averageTimeWatched": 2.62
 },
-"metrics_at": "2026-12-18T05:45:07.435Z",
+"metrics_at": "2026-12-18T12:58:43.530Z",
 "fmt": "video",
 "series": "Hacker tips",
 "hook": "statement",
@@ -1800,7 +1844,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.636Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1822,7 +1866,7 @@
 "totalTimeWatched": 0.13,
 "averageTimeWatched": 0.62
 },
-"metrics_at": "2026-12-18T05:45:07.604Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1844,7 +1888,7 @@
 "totalTimeWatched": 26.18,
 "averageTimeWatched": 2.19
 },
-"metrics_at": "2026-12-18T05:45:07.531Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "video",
 "series": "Hacker tips",
 "hook": "statement",
@@ -1866,7 +1910,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.578Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1888,7 +1932,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.459Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1910,7 +1954,7 @@
 "totalTimeWatched": 30.02,
 "averageTimeWatched": 2.71
 },
-"metrics_at": "2026-12-18T05:45:07.571Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "video",
 "series": "Hacker tips",
 "hook": "statement",
@@ -1932,7 +1976,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.535Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -1954,7 +1998,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.449Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "question",
@@ -1976,7 +2020,7 @@
 "totalTimeWatched": 16.67,
 "averageTimeWatched": 1.46
 },
-"metrics_at": "2026-12-18T05:45:07.568Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "video",
 "series": "Hacker tips",
 "hook": "question",
@@ -1998,7 +2042,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:45:07.565Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2020,7 +2064,7 @@
 "totalTimeWatched": 0.2,
 "averageTimeWatched": 12
 },
-"metrics_at": "2026-12-18T05:45:07.599Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2042,7 +2086,7 @@
 "totalTimeWatched": 27.02,
 "averageTimeWatched": 2.5
 },
-"metrics_at": "2026-12-17T13:57:21.363Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "video",
 "series": "Hacker tips",
 "hook": "number",
@@ -2064,7 +2108,7 @@
 "totalTimeWatched": 0.02,
 "averageTimeWatched": 0.5
 },
-"metrics_at": "2026-12-17T13:57:21.363Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2086,7 +2130,7 @@
 "totalTimeWatched": 0.03,
 "averageTimeWatched": 2
 },
-"metrics_at": "2026-12-17T13:57:21.363Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2108,7 +2152,7 @@
 "totalTimeWatched": 19.37,
 "averageTimeWatched": 1.72
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "video",
 "series": "Hacker tips",
 "hook": "number",
@@ -2130,7 +2174,7 @@
 "totalTimeWatched": 7.42,
 "averageTimeWatched": 1.79
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2152,7 +2196,7 @@
 "totalTimeWatched": 17.02,
 "averageTimeWatched": 1.62
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "video",
 "series": "Hacker tips",
 "hook": "statement",
@@ -2174,7 +2218,7 @@
 "totalTimeWatched": 0.03,
 "averageTimeWatched": 0.67
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "question",
@@ -2196,7 +2240,7 @@
 "totalTimeWatched": 60.45,
 "averageTimeWatched": 4.99
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "Cv",
 "hook": "statement",
@@ -2218,7 +2262,7 @@
 "totalTimeWatched": 0.05,
 "averageTimeWatched": 3
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2240,7 +2284,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2262,7 +2306,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2284,7 +2328,7 @@
 "totalTimeWatched": 10.2,
 "averageTimeWatched": 3.06
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2306,7 +2350,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2328,7 +2372,7 @@
 "totalTimeWatched": 0.58,
 "averageTimeWatched": 2.33
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2350,7 +2394,7 @@
 "totalTimeWatched": 15.07,
 "averageTimeWatched": 7.23
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "number",
@@ -2372,7 +2416,7 @@
 "totalTimeWatched": 0.12,
 "averageTimeWatched": 7
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2394,7 +2438,7 @@
 "totalTimeWatched": 0.98,
 "averageTimeWatched": 2.36
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2416,7 +2460,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2438,7 +2482,7 @@
 "totalTimeWatched": 21.07,
 "averageTimeWatched": 1.8
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -2460,7 +2504,7 @@
 "totalTimeWatched": 0.27,
 "averageTimeWatched": 1.14
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2482,7 +2526,7 @@
 "totalTimeWatched": 0.33,
 "averageTimeWatched": 1
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -2497,14 +2541,14 @@
 "metrics": {
 "reactions": 5,
 "comments": 0,
-"engagementRate": 0.65,
-"views": 775,
+"engagementRate": 0.64,
+"views": 776,
 "shares": 0,
-"reach": 713,
-"totalTimeWatched": 33.27,
+"reach": 715,
+"totalTimeWatched": 33.3,
 "averageTimeWatched": 2.44
 },
-"metrics_at": "2026-12-17T13:57:21.364Z",
+"metrics_at": "2026-12-18T12:58:43.531Z",
 "fmt": "",
 "series": "",
 "hook": "statement",
@@ -2736,7 +2780,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.202Z",
+"metrics_at": "2026-12-18T12:36:57.387Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2758,7 +2802,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.162Z",
+"metrics_at": "2026-12-18T12:36:57.387Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "number",
@@ -2780,7 +2824,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.170Z",
+"metrics_at": "2026-12-18T12:36:57.387Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "statement",
@@ -2802,7 +2846,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.185Z",
+"metrics_at": "2026-12-18T12:36:57.387Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2824,7 +2868,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.174Z",
+"metrics_at": "2026-12-18T12:36:57.387Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2846,7 +2890,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.201Z",
+"metrics_at": "2026-12-18T12:36:57.387Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "statement",
@@ -2868,7 +2912,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.163Z",
+"metrics_at": "2026-12-18T12:36:57.387Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "number",
@@ -2890,7 +2934,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.198Z",
+"metrics_at": "2026-12-18T12:36:57.387Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2912,7 +2956,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.191Z",
+"metrics_at": "2026-12-18T12:36:57.387Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -2934,7 +2978,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.196Z",
+"metrics_at": "2026-12-18T12:36:57.387Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "statement",
@@ -2956,7 +3000,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.204Z",
+"metrics_at": "2026-12-18T12:36:57.388Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "statement",
@@ -2978,7 +3022,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.192Z",
+"metrics_at": "2026-12-18T12:36:57.388Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -3000,7 +3044,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.184Z",
+"metrics_at": "2026-12-18T12:36:57.388Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -3022,7 +3066,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.197Z",
+"metrics_at": "2026-12-18T12:36:57.388Z",
 "fmt": "video",
 "series": "Obsession",
 "hook": "question",
@@ -3044,7 +3088,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.171Z",
+"metrics_at": "2026-12-18T12:36:57.388Z",
 "fmt": "video",
 "series": "Most Successful",
 "hook": "statement",
@@ -3066,7 +3110,7 @@
 "totalTimeWatched": 0,
 "averageTimeWatched": 0
 },
-"metrics_at": "2026-12-18T05:27:05.181Z",
+"metrics_at": "2026-12-18T12:36:57.388Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3245,16 +3289,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7719954087927663894?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b22ca9c8cca4976dfd38519_thumbnail.jpg",
 "metrics": {
-"reactions": 25,
+"reactions": 29,
 "comments": 11,
-"engagementRate": 7.93,
-"views": 454,
+"engagementRate": 7.37,
+"views": 543,
 "shares": 0,
-"reach": 0,
-"totalTimeWatched": 137.58,
-"averageTimeWatched": 13.85
+"reach": 364,
+"totalTimeWatched": 170.6,
+"averageTimeWatched": 14.26
 },
-"metrics_at": "2026-12-17T18:34:10.423Z",
+"metrics_at": "2026-12-18T10:42:11.750Z",
 "fmt": "video",
 "series": "",
 "hook": "confession",
@@ -3267,16 +3311,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7719574784211799318?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b2172d2a2c5114b169d67ce_thumbnail.jpg",
 "metrics": {
-"reactions": 144,
+"reactions": 149,
 "comments": 19,
-"engagementRate": 4.65,
-"views": 3524,
+"engagementRate": 4.59,
+"views": 3683,
 "shares": 1,
-"reach": 1970,
-"totalTimeWatched": 1718.3,
-"averageTimeWatched": 20.13
+"reach": 3264,
+"totalTimeWatched": 1832.73,
+"averageTimeWatched": 20.38
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.761Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3289,16 +3333,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7718048810643000598?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b1c059ec23b3117fee1d23f_thumbnail.jpg",
 "metrics": {
-"reactions": 704,
+"reactions": 718,
 "comments": 69,
-"engagementRate": 7.02,
-"views": 11195,
+"engagementRate": 7.04,
+"views": 11371,
 "shares": 13,
-"reach": 10657,
-"totalTimeWatched": 8318.07,
-"averageTimeWatched": 31.55
+"reach": 11020,
+"totalTimeWatched": 8511.28,
+"averageTimeWatched": 31.75
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.716Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3311,16 +3355,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7717699221910080790?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b1ac79054456ce0378f8a5a_thumbnail.jpg",
 "metrics": {
-"reactions": 3867,
-"comments": 209,
-"engagementRate": 6.95,
-"views": 59125,
+"reactions": 3922,
+"comments": 210,
+"engagementRate": 6.96,
+"views": 59885,
 "shares": 36,
-"reach": 57169,
+"reach": 58471,
 "totalTimeWatched": 60755.43,
 "averageTimeWatched": 40.72
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.747Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3333,16 +3377,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7716628413959654678?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b16fa7e1a0fb5033be7a8cf_thumbnail.jpg",
 "metrics": {
-"reactions": 231,
+"reactions": 233,
 "comments": 33,
-"engagementRate": 6.12,
-"views": 4361,
+"engagementRate": 6.11,
+"views": 4403,
 "shares": 3,
-"reach": 4219,
-"totalTimeWatched": 1518.28,
-"averageTimeWatched": 17.67
+"reach": 4322,
+"totalTimeWatched": 1556.33,
+"averageTimeWatched": 17.65
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.771Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -3355,16 +3399,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7715113528293707030?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b1198aa453f9a0dcba2d94b_thumbnail.jpg",
 "metrics": {
-"reactions": 2974,
+"reactions": 3011,
 "comments": 110,
-"engagementRate": 9.74,
-"views": 31791,
+"engagementRate": 9.77,
+"views": 32065,
 "shares": 13,
-"reach": 30657,
-"totalTimeWatched": 12401.67,
-"averageTimeWatched": 16.84
+"reach": 31388,
+"totalTimeWatched": 12727.63,
+"averageTimeWatched": 16.76
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.755Z",
 "fmt": "video",
 "series": "",
 "hook": "confession",
@@ -3377,16 +3421,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7714275037397699862?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b0e9df35723dfd838e02b9a_thumbnail.jpg",
 "metrics": {
-"reactions": 612,
+"reactions": 615,
 "comments": 33,
-"engagementRate": 6,
-"views": 10875,
+"engagementRate": 5.97,
+"views": 10985,
 "shares": 8,
-"reach": 10558,
-"totalTimeWatched": 5184.22,
-"averageTimeWatched": 21.39
+"reach": 10754,
+"totalTimeWatched": 5317.47,
+"averageTimeWatched": 21.4
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.749Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3399,16 +3443,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7713619757987138838?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b0c4ae8645615dbd84dea7a_thumbnail.jpg",
 "metrics": {
-"reactions": 3842,
+"reactions": 3858,
 "comments": 193,
-"engagementRate": 10.83,
-"views": 37475,
-"shares": 22,
-"reach": 36792,
-"totalTimeWatched": 14585.47,
-"averageTimeWatched": 13.06
+"engagementRate": 10.82,
+"views": 37645,
+"shares": 23,
+"reach": 37210,
+"totalTimeWatched": 14768.07,
+"averageTimeWatched": 13.07
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.722Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3421,16 +3465,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7713213041856236822?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b0ad73297d8e877516b9cff_thumbnail.jpg",
 "metrics": {
-"reactions": 6524,
-"comments": 193,
-"engagementRate": 11.75,
-"views": 57388,
-"shares": 28,
-"reach": 56570,
-"totalTimeWatched": 17042.9,
-"averageTimeWatched": 10.22
+"reactions": 6561,
+"comments": 194,
+"engagementRate": 11.78,
+"views": 57622,
+"shares": 30,
+"reach": 57107,
+"totalTimeWatched": 17205.92,
+"averageTimeWatched": 10.21
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.769Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -3465,16 +3509,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7712488326275534102?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b086877cbddb066c4302944_thumbnail.jpg",
 "metrics": {
-"reactions": 19286,
-"comments": 306,
+"reactions": 19342,
+"comments": 307,
 "engagementRate": 12.97,
-"views": 152079,
+"views": 152509,
 "shares": 126,
-"reach": 150933,
-"totalTimeWatched": 72423.53,
-"averageTimeWatched": 15.65
+"reach": 151603,
+"totalTimeWatched": 72747.5,
+"averageTimeWatched": 15.64
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.766Z",
 "fmt": "video",
 "series": "",
 "hook": "confession",
@@ -3487,16 +3531,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7712086699978935574?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b06e31cc0c45611e95462e9_thumbnail.jpg",
 "metrics": {
-"reactions": 56599,
+"reactions": 56609,
 "comments": 872,
 "engagementRate": 10.45,
-"views": 556589,
+"views": 556759,
 "shares": 702,
-"reach": 555981,
-"totalTimeWatched": 256643.32,
-"averageTimeWatched": 14.55
+"reach": 556372,
+"totalTimeWatched": 256785.15,
+"averageTimeWatched": 14.54
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.763Z",
 "fmt": "video",
 "series": "",
 "hook": "confession",
@@ -3534,13 +3578,13 @@
 "reactions": 87,
 "comments": 3,
 "engagementRate": 0.88,
-"views": 11384,
+"views": 11408,
 "shares": 10,
-"reach": 11329,
-"totalTimeWatched": 642.07,
+"reach": 11366,
+"totalTimeWatched": 644.7,
 "averageTimeWatched": 2.41
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.705Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3553,16 +3597,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7710286160991390998?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6b0073ae519c00cad8571871_thumbnail.jpg",
 "metrics": {
-"reactions": 68,
+"reactions": 70,
 "comments": 4,
-"engagementRate": 0.72,
-"views": 10097,
+"engagementRate": 0.74,
+"views": 10123,
 "shares": 1,
-"reach": 10038,
-"totalTimeWatched": 548.35,
+"reach": 10077,
+"totalTimeWatched": 549.95,
 "averageTimeWatched": 2.32
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.774Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -3575,16 +3619,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7709961224443694358?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6aff4b13d778a5b42d26f996_thumbnail.jpg",
 "metrics": {
-"reactions": 56,
+"reactions": 57,
 "comments": 5,
-"engagementRate": 0.73,
-"views": 8358,
+"engagementRate": 0.74,
+"views": 8378,
 "shares": 0,
-"reach": 8308,
-"totalTimeWatched": 280.9,
+"reach": 8343,
+"totalTimeWatched": 281.73,
 "averageTimeWatched": 1.44
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.768Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3597,16 +3641,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7709912193046760726?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6aff2c1c597501ffa355c166_thumbnail.jpg",
 "metrics": {
-"reactions": 59,
+"reactions": 60,
 "comments": 2,
-"engagementRate": 0.9,
-"views": 6906,
+"engagementRate": 0.91,
+"views": 6925,
 "shares": 1,
-"reach": 6865,
-"totalTimeWatched": 193.72,
+"reach": 6892,
+"totalTimeWatched": 193.98,
 "averageTimeWatched": 1.2
 },
-"metrics_at": "2026-12-17T18:34:10.424Z",
+"metrics_at": "2026-12-18T10:42:11.753Z",
 "fmt": "video",
 "series": "",
 "hook": "pov",
@@ -3619,16 +3663,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7706965166537067798?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6afe38f49cb077cbd988762c_thumbnail.jpg",
 "metrics": {
-"reactions": 15,
+"reactions": 16,
 "comments": 0,
-"engagementRate": 0.66,
-"views": 2267,
+"engagementRate": 0.69,
+"views": 2312,
 "shares": 0,
-"reach": 2230,
-"totalTimeWatched": 110.43,
-"averageTimeWatched": 2.29
+"reach": 2301,
+"totalTimeWatched": 114,
+"averageTimeWatched": 2.3
 },
-"metrics_at": "2026-12-14T12:45:05.189Z",
+"metrics_at": "2026-12-18T10:42:11.800Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3641,16 +3685,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7706944622320160022?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6afe38f49cb077cbd9887622_thumbnail.jpg",
 "metrics": {
-"reactions": 204,
+"reactions": 217,
 "comments": 10,
-"engagementRate": 4.44,
-"views": 4890,
+"engagementRate": 4.6,
+"views": 4999,
 "shares": 3,
-"reach": 4751,
-"totalTimeWatched": 962.82,
-"averageTimeWatched": 8.85
+"reach": 4983,
+"totalTimeWatched": 1025.68,
+"averageTimeWatched": 8.94
 },
-"metrics_at": "2026-12-14T12:45:05.041Z",
+"metrics_at": "2026-12-18T10:42:11.814Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3663,16 +3707,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7706554342068751638?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6afe38f49cb077cbd9887689_thumbnail.jpg",
 "metrics": {
-"reactions": 455,
-"comments": 25,
-"engagementRate": 5.01,
-"views": 9701,
+"reactions": 489,
+"comments": 27,
+"engagementRate": 5.26,
+"views": 9923,
 "shares": 6,
-"reach": 9521,
-"totalTimeWatched": 1900.17,
-"averageTimeWatched": 9.17
+"reach": 9898,
+"totalTimeWatched": 1991.73,
+"averageTimeWatched": 9.22
 },
-"metrics_at": "2026-12-14T12:45:05.215Z",
+"metrics_at": "2026-12-18T10:42:11.807Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3685,16 +3729,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7706148669128576278?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6afe38f49cb077cbd9887632_thumbnail.jpg",
 "metrics": {
-"reactions": 183,
+"reactions": 185,
 "comments": 13,
-"engagementRate": 2.1,
-"views": 9797,
+"engagementRate": 2.11,
+"views": 9847,
 "shares": 10,
-"reach": 9752,
-"totalTimeWatched": 1616.6,
-"averageTimeWatched": 8.3
+"reach": 9830,
+"totalTimeWatched": 1621.88,
+"averageTimeWatched": 8.26
 },
-"metrics_at": "2026-12-14T12:45:05.113Z",
+"metrics_at": "2026-12-18T10:42:11.727Z",
 "fmt": "video",
 "series": "",
 "hook": "confession",
@@ -3707,16 +3751,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7705537117576776982?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6afe38f49cb077cbd988762e_thumbnail.jpg",
 "metrics": {
-"reactions": 23,
+"reactions": 25,
 "comments": 3,
-"engagementRate": 1.05,
-"views": 2679,
+"engagementRate": 1.1,
+"views": 2716,
 "shares": 2,
-"reach": 2650,
-"totalTimeWatched": 150.37,
-"averageTimeWatched": 2.54
+"reach": 2707,
+"totalTimeWatched": 151.52,
+"averageTimeWatched": 2.52
 },
-"metrics_at": "2026-12-14T12:45:05.089Z",
+"metrics_at": "2026-12-18T10:42:11.725Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -3729,16 +3773,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7704720454178737430?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6afe38f49cb077cbd9887636_thumbnail.jpg",
 "metrics": {
-"reactions": 241,
+"reactions": 243,
 "comments": 14,
-"engagementRate": 5.98,
-"views": 4283,
+"engagementRate": 5.96,
+"views": 4329,
 "shares": 1,
-"reach": 4258,
-"totalTimeWatched": 715.37,
-"averageTimeWatched": 7.36
+"reach": 4318,
+"totalTimeWatched": 727.2,
+"averageTimeWatched": 7.38
 },
-"metrics_at": "2026-12-14T12:45:05.019Z",
+"metrics_at": "2026-12-18T10:42:11.720Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3751,16 +3795,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7704687931843153174?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6afe38f49cb077cbd9887634_thumbnail.jpg",
 "metrics": {
-"reactions": 16,
+"reactions": 17,
 "comments": 2,
-"engagementRate": 1.07,
-"views": 1774,
+"engagementRate": 1.11,
+"views": 1805,
 "shares": 1,
-"reach": 1754,
-"totalTimeWatched": 104.73,
-"averageTimeWatched": 2.85
+"reach": 1800,
+"totalTimeWatched": 106.08,
+"averageTimeWatched": 2.82
 },
-"metrics_at": "2026-12-14T12:45:04.985Z",
+"metrics_at": "2026-12-18T10:42:11.760Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3773,16 +3817,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7704654398881893634?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6afe38f49cb077cbd9887630_thumbnail.jpg",
 "metrics": {
-"reactions": 15,
+"reactions": 16,
 "comments": 5,
-"engagementRate": 1.4,
-"views": 1570,
+"engagementRate": 1.44,
+"views": 1593,
 "shares": 2,
-"reach": 1556,
-"totalTimeWatched": 138.52,
-"averageTimeWatched": 4.24
+"reach": 1589,
+"totalTimeWatched": 139.72,
+"averageTimeWatched": 4.18
 },
-"metrics_at": "2026-12-14T12:45:05.132Z",
+"metrics_at": "2026-12-18T10:42:11.872Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -3795,16 +3839,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7704422495218109718?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6afe38f49cb077cbd988756d_thumbnail.jpg",
 "metrics": {
-"reactions": 31,
+"reactions": 32,
 "comments": 2,
-"engagementRate": 2.91,
-"views": 1168,
+"engagementRate": 2.93,
+"views": 1193,
 "shares": 1,
-"reach": 1152,
-"totalTimeWatched": 135.75,
-"averageTimeWatched": 5.47
+"reach": 1189,
+"totalTimeWatched": 141.32,
+"averageTimeWatched": 5.53
 },
-"metrics_at": "2026-12-14T12:45:05.024Z",
+"metrics_at": "2026-12-18T10:42:11.869Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -3817,16 +3861,16 @@
 "link": "https://www.tiktok.com/@pathwei_ai/video/7703958973560573187?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe38f2ece6dfde5f14e346/6afe38f49cb077cbd9887736_thumbnail.jpg",
 "metrics": {
-"reactions": 77,
+"reactions": 79,
 "comments": 4,
 "engagementRate": 6.2,
-"views": 1307,
+"views": 1338,
 "shares": 0,
-"reach": 1286,
-"totalTimeWatched": 271.78,
-"averageTimeWatched": 9.09
+"reach": 1334,
+"totalTimeWatched": 285.65,
+"averageTimeWatched": 9.24
 },
-"metrics_at": "2026-12-14T12:45:05.128Z",
+"metrics_at": "2026-12-18T10:42:11.791Z",
 "fmt": "video",
 "series": "",
 "hook": "confession",
@@ -4131,10 +4175,32 @@
 "problems": [],
 "posts": [
 {
+"id": "6b23b5a78bfaf74cf5a71017",
+"at": "2026-12-18T09:02:45.157Z",
+"text": "the group exercise was going fine until someone said 'let's be mindful of time'. #assessmentcentre #graduatejobs #storytime #jobsearch #ukst",
+"link": "https://www.tiktok.com/@pirate.wei/video/7720566629662215463?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+"thumb": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6afe34aed1466d64a86236dd/6afe3889ece6dfde5f14dc77/6b23b5a78bfaf74cf5a71017_thumbnail.jpg",
+"metrics": {
+"reactions": 1,
+"comments": 0,
+"engagementRate": 0.51,
+"views": 196,
+"shares": 0,
+"reach": 0,
+"totalTimeWatched": 29.08,
+"averageTimeWatched": 9.29
+},
+"metrics_at": "2026-12-18T10:41:07.989Z",
+"fmt": "carousel",
+"series": "Sam's inbox",
+"hook": "statement",
+"tagged": true
+},
+{
 "id": "6b21ff3811a78920f8604290",
 "at": "2026-12-16T15:04:39.771Z",
-"text": "please find attached. not that one.",
-"link": "https://tiktok.com/@pirate.wei/video/7719917737979464999",
+"text": "please find attached. not that one. #firstjob #corporatelife #officememes #workhumor #emails",
+"link": "https://www.tiktok.com/@pirate.wei/video/7719917737979464999?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://images.buffer.com/thumbnail/wagDxccUSiHC-VutmfLglIbyYLS5KXclfHER4sHQW14?url=https%3A%2F%2Fraw.githubusercontent.com%2FArtemPr0%2Fhacker-wei-autopost%2F0cbc5b6248e946a8c4fce031b599f49a441b591c%2Fvault%2Fpirate%2F20261216-1100-tt-memewrongattachment.mp4",
 "metrics": {
 "reactions": 0,
@@ -4142,11 +4208,11 @@
 "engagementRate": 0,
 "views": 217,
 "shares": 0,
-"reach": 0,
+"reach": 210,
 "totalTimeWatched": 11.08,
 "averageTimeWatched": 2.88
 },
-"metrics_at": "2026-12-17T18:34:14.518Z",
+"metrics_at": "2026-12-18T10:41:07.994Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "pov",
@@ -4168,7 +4234,7 @@
 "totalTimeWatched": 55.22,
 "averageTimeWatched": 4.8
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.018Z",
 "fmt": "carousel",
 "series": "Sam's inbox",
 "hook": "statement",
@@ -4190,7 +4256,7 @@
 "totalTimeWatched": 36.15,
 "averageTimeWatched": 3.44
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.103Z",
 "fmt": "carousel",
 "series": "Sam's inbox",
 "hook": "number",
@@ -4205,14 +4271,14 @@
 "metrics": {
 "reactions": 39,
 "comments": 0,
-"engagementRate": 2.03,
-"views": 1966,
+"engagementRate": 1.99,
+"views": 2007,
 "shares": 1,
 "reach": 1414,
-"totalTimeWatched": 178.28,
-"averageTimeWatched": 5.57
+"totalTimeWatched": 203.35,
+"averageTimeWatched": 5.87
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:07.992Z",
 "fmt": "carousel",
 "series": "Sam's inbox",
 "hook": "statement",
@@ -4234,7 +4300,7 @@
 "totalTimeWatched": 38.02,
 "averageTimeWatched": 3.86
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.075Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "pov",
@@ -4256,7 +4322,7 @@
 "totalTimeWatched": 93.03,
 "averageTimeWatched": 5.25
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.008Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "pov",
@@ -4278,7 +4344,7 @@
 "totalTimeWatched": 28.05,
 "averageTimeWatched": 3.13
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.051Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "confession",
@@ -4300,7 +4366,7 @@
 "totalTimeWatched": 73.87,
 "averageTimeWatched": 7.64
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.064Z",
 "fmt": "carousel",
 "series": "Alex inbox",
 "hook": "number",
@@ -4322,7 +4388,7 @@
 "totalTimeWatched": 82.4,
 "averageTimeWatched": 5.68
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.078Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "number",
@@ -4344,7 +4410,7 @@
 "totalTimeWatched": 89.7,
 "averageTimeWatched": 4.37
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.073Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "pov",
@@ -4366,7 +4432,7 @@
 "totalTimeWatched": 143.73,
 "averageTimeWatched": 5.07
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.098Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "pov",
@@ -4388,7 +4454,7 @@
 "totalTimeWatched": 52.57,
 "averageTimeWatched": 6
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.092Z",
 "fmt": "carousel",
 "series": "Alex inbox",
 "hook": "statement",
@@ -4410,7 +4476,7 @@
 "totalTimeWatched": 47.88,
 "averageTimeWatched": 4.52
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.105Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "pov",
@@ -4432,7 +4498,7 @@
 "totalTimeWatched": 40.62,
 "averageTimeWatched": 4.01
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.036Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "pov",
@@ -4454,7 +4520,7 @@
 "totalTimeWatched": 29.5,
 "averageTimeWatched": 2.54
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.100Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "statement",
@@ -4476,7 +4542,7 @@
 "totalTimeWatched": 65.85,
 "averageTimeWatched": 6.02
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.101Z",
 "fmt": "carousel",
 "series": "Alex inbox",
 "hook": "number",
@@ -4498,7 +4564,7 @@
 "totalTimeWatched": 40.37,
 "averageTimeWatched": 3.61
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.034Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "pov",
@@ -4520,7 +4586,7 @@
 "totalTimeWatched": 64.9,
 "averageTimeWatched": 5.7
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.031Z",
 "fmt": "carousel",
 "series": "Alex inbox",
 "hook": "confession",
@@ -4542,7 +4608,7 @@
 "totalTimeWatched": 1.32,
 "averageTimeWatched": 4.16
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.095Z",
 "fmt": "carousel",
 "series": "Email Story",
 "hook": "statement",
@@ -4564,7 +4630,7 @@
 "totalTimeWatched": 41.2,
 "averageTimeWatched": 3.5
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.043Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -4586,7 +4652,7 @@
 "totalTimeWatched": 38.7,
 "averageTimeWatched": 2.59
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.087Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -4630,7 +4696,7 @@
 "totalTimeWatched": 9,
 "averageTimeWatched": 1.94
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.012Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -4652,7 +4718,7 @@
 "totalTimeWatched": 1.37,
 "averageTimeWatched": 1.19
 },
-"metrics_at": "2026-12-17T18:34:14.519Z",
+"metrics_at": "2026-12-18T10:41:08.021Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -4674,7 +4740,7 @@
 "totalTimeWatched": 3.3,
 "averageTimeWatched": 1.48
 },
-"metrics_at": "2026-12-15T20:30:50.811Z",
+"metrics_at": "2026-12-18T10:41:08.014Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -4696,7 +4762,7 @@
 "totalTimeWatched": 3.3,
 "averageTimeWatched": 1.82
 },
-"metrics_at": "2026-12-14T21:31:33.375Z",
+"metrics_at": "2026-12-18T10:41:08.041Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -4718,7 +4784,7 @@
 "totalTimeWatched": 31.75,
 "averageTimeWatched": 6.37
 },
-"metrics_at": "2026-12-14T12:44:05.019Z",
+"metrics_at": "2026-12-18T10:41:08.025Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -4740,7 +4806,7 @@
 "totalTimeWatched": 25.18,
 "averageTimeWatched": 5.44
 },
-"metrics_at": "2026-12-14T12:44:05.064Z",
+"metrics_at": "2026-12-18T10:41:08.003Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -4762,7 +4828,7 @@
 "totalTimeWatched": 14.15,
 "averageTimeWatched": 1.23
 },
-"metrics_at": "2026-12-14T12:44:05.072Z",
+"metrics_at": "2026-12-18T10:41:08.082Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -4784,7 +4850,7 @@
 "totalTimeWatched": 16.52,
 "averageTimeWatched": 1.45
 },
-"metrics_at": "2026-12-14T12:44:05.012Z",
+"metrics_at": "2026-12-18T10:41:08.090Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -4806,7 +4872,7 @@
 "totalTimeWatched": 8.92,
 "averageTimeWatched": 1.19
 },
-"metrics_at": "2026-12-14T12:44:05.066Z",
+"metrics_at": "2026-12-18T10:41:08.000Z",
 "fmt": "video",
 "series": "",
 "hook": "confession",
@@ -4828,7 +4894,7 @@
 "totalTimeWatched": 3.05,
 "averageTimeWatched": 1.48
 },
-"metrics_at": "2026-12-14T12:44:04.975Z",
+"metrics_at": "2026-12-18T10:41:08.046Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -4850,7 +4916,7 @@
 "totalTimeWatched": 1.27,
 "averageTimeWatched": 1.27
 },
-"metrics_at": "2026-12-14T12:44:04.982Z",
+"metrics_at": "2026-12-18T10:41:08.027Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -4872,7 +4938,7 @@
 "totalTimeWatched": 19.7,
 "averageTimeWatched": 1.73
 },
-"metrics_at": "2026-12-14T12:44:04.993Z",
+"metrics_at": "2026-12-18T10:41:08.006Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -4887,14 +4953,14 @@
 "metrics": {
 "reactions": 1,
 "comments": 1,
-"engagementRate": 0.59,
-"views": 853,
+"engagementRate": 0.58,
+"views": 855,
 "shares": 3,
 "reach": 777,
 "totalTimeWatched": 21.03,
 "averageTimeWatched": 1.45
 },
-"metrics_at": "2026-12-14T12:44:05.015Z",
+"metrics_at": "2026-12-18T10:41:08.023Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -4916,7 +4982,7 @@
 "totalTimeWatched": 3.1,
 "averageTimeWatched": 14.31
 },
-"metrics_at": "2026-12-14T12:44:05.129Z",
+"metrics_at": "2026-12-18T10:41:08.039Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -4943,22 +5009,44 @@
 ],
 "posts": [
 {
+"id": "6b23b5a985b585f30fe71aa6",
+"at": "2026-12-18T09:03:47.033Z",
+"text": "the handbook had 40 rules. rule 40 was blacked out. (ep 2) #scarystories #officehorror #animation #story #corporatelife #horrorstory",
+"link": "https://www.tiktok.com/@wei.stories5/video/7720566714957565223?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+"thumb": "https://images.buffer.com/thumbnail/4oPol0G1n6xyZ_X_X31vJ4AL75QkuhcJeiMecBe1pb4?url=https%3A%2F%2Fraw.githubusercontent.com%2FArtemPr0%2Fhacker-wei-autopost%2F87eb2c294fd21196728de15a74481e11ec3fe127%2Fvault%2Fstories%2F20261218-1900-tt-probationvidep2.mp4",
+"metrics": {
+"reactions": 1,
+"comments": 0,
+"engagementRate": 0.69,
+"views": 145,
+"shares": 0,
+"reach": 0,
+"totalTimeWatched": 6.5,
+"averageTimeWatched": 2.96
+},
+"metrics_at": "2026-12-18T10:39:01.775Z",
+"fmt": "video",
+"series": "Probation",
+"hook": "statement",
+"tagged": true
+},
+{
 "id": "6b21ff3aff6a69206466236e",
 "at": "2026-12-16T15:05:33.740Z",
-"text": "maya started a new job. the office was on a floor the lift didn't go to. (ep 1)",
-"link": "https://tiktok.com/@wei.stories5/video/7719917781596015905",
+"text": "maya started a new job. the office was on a floor the lift didn't go to. (ep 1) #scarystories #officehorror #animation #story #corporatelife",
+"link": "https://www.tiktok.com/@wei.stories5/video/7719917781596015905?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "thumb": "https://images.buffer.com/thumbnail/nUjYxVkoOpPpCycTglWhxl9XAy8uqYOl_5EKvafkR4k?url=https%3A%2F%2Fraw.githubusercontent.com%2FArtemPr0%2Fhacker-wei-autopost%2F0cbc5b6248e946a8c4fce031b599f49a441b591c%2Fvault%2Fstories%2F20261216-1900-tt-probationvidep1.mp4",
 "metrics": {
 "reactions": 9,
 "comments": 0,
-"engagementRate": 2.58,
-"views": 349,
+"engagementRate": 2.56,
+"views": 351,
 "shares": 0,
-"reach": 0,
-"totalTimeWatched": 37.5,
-"averageTimeWatched": 5.79
+"reach": 309,
+"totalTimeWatched": 37.87,
+"averageTimeWatched": 5.81
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.784Z",
 "fmt": "video",
 "series": "Probation",
 "hook": "statement",
@@ -4976,11 +5064,11 @@
 "engagementRate": 0,
 "views": 374,
 "shares": 0,
-"reach": 338,
+"reach": 339,
 "totalTimeWatched": 35.15,
 "averageTimeWatched": 5.37
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.807Z",
 "fmt": "carousel",
 "series": "Probation",
 "hook": "statement",
@@ -5002,7 +5090,7 @@
 "totalTimeWatched": 62.77,
 "averageTimeWatched": 11.05
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.841Z",
 "fmt": "carousel",
 "series": "Probation",
 "hook": "statement",
@@ -5024,7 +5112,7 @@
 "totalTimeWatched": 12.88,
 "averageTimeWatched": 2.34
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.812Z",
 "fmt": "carousel",
 "series": "Probation",
 "hook": "statement",
@@ -5046,7 +5134,7 @@
 "totalTimeWatched": 94.3,
 "averageTimeWatched": 8.68
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.769Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5068,7 +5156,7 @@
 "totalTimeWatched": 73.53,
 "averageTimeWatched": 6.42
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.762Z",
 "fmt": "video",
 "series": "The Other Candidate",
 "hook": "statement",
@@ -5090,7 +5178,7 @@
 "totalTimeWatched": 73.6,
 "averageTimeWatched": 6.53
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.849Z",
 "fmt": "video",
 "series": "The Other Candidate",
 "hook": "statement",
@@ -5112,7 +5200,7 @@
 "totalTimeWatched": 73,
 "averageTimeWatched": 7.1
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.844Z",
 "fmt": "video",
 "series": "The Other Candidate",
 "hook": "statement",
@@ -5134,7 +5222,7 @@
 "totalTimeWatched": 67.95,
 "averageTimeWatched": 6.21
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.851Z",
 "fmt": "video",
 "series": "After Hours",
 "hook": "number",
@@ -5156,7 +5244,7 @@
 "totalTimeWatched": 49.95,
 "averageTimeWatched": 4.34
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.766Z",
 "fmt": "video",
 "series": "After Hours",
 "hook": "statement",
@@ -5178,7 +5266,7 @@
 "totalTimeWatched": 63.62,
 "averageTimeWatched": 5.31
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.846Z",
 "fmt": "video",
 "series": "After Hours",
 "hook": "question",
@@ -5193,14 +5281,14 @@
 "metrics": {
 "reactions": 11,
 "comments": 4,
-"engagementRate": 2.32,
-"views": 691,
+"engagementRate": 2.31,
+"views": 692,
 "shares": 1,
 "reach": 636,
-"totalTimeWatched": 93.95,
-"averageTimeWatched": 7.25
+"totalTimeWatched": 94,
+"averageTimeWatched": 7.21
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.835Z",
 "fmt": "video",
 "series": "After Hours",
 "hook": "statement",
@@ -5222,7 +5310,7 @@
 "totalTimeWatched": 85.87,
 "averageTimeWatched": 7.28
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.838Z",
 "fmt": "video",
 "series": "After Hours",
 "hook": "statement",
@@ -5244,7 +5332,7 @@
 "totalTimeWatched": 17.43,
 "averageTimeWatched": 4.17
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.825Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5260,13 +5348,13 @@
 "reactions": 5,
 "comments": 0,
 "engagementRate": 0.76,
-"views": 657,
+"views": 658,
 "shares": 0,
 "reach": 611,
 "totalTimeWatched": 58.93,
 "averageTimeWatched": 4.97
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.803Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5288,7 +5376,7 @@
 "totalTimeWatched": 60.5,
 "averageTimeWatched": 5.19
 },
-"metrics_at": "2026-12-17T18:32:25.632Z",
+"metrics_at": "2026-12-18T10:39:01.819Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5310,7 +5398,7 @@
 "totalTimeWatched": 71.7,
 "averageTimeWatched": 6.15
 },
-"metrics_at": "2026-12-15T20:28:29.128Z",
+"metrics_at": "2026-12-18T10:39:01.828Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5332,7 +5420,7 @@
 "totalTimeWatched": 103,
 "averageTimeWatched": 8.39
 },
-"metrics_at": "2026-12-14T21:30:41.811Z",
+"metrics_at": "2026-12-18T10:39:01.781Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5354,7 +5442,7 @@
 "totalTimeWatched": 36.27,
 "averageTimeWatched": 9.34
 },
-"metrics_at": "2026-12-14T12:41:11.089Z",
+"metrics_at": "2026-12-18T10:39:01.772Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5376,7 +5464,7 @@
 "totalTimeWatched": 21.73,
 "averageTimeWatched": 5.22
 },
-"metrics_at": "2026-12-14T12:41:11.081Z",
+"metrics_at": "2026-12-18T10:39:01.833Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -5398,7 +5486,7 @@
 "totalTimeWatched": 59.13,
 "averageTimeWatched": 4.7
 },
-"metrics_at": "2026-12-14T12:41:11.085Z",
+"metrics_at": "2026-12-18T10:39:01.789Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5420,7 +5508,7 @@
 "totalTimeWatched": 117.92,
 "averageTimeWatched": 10.95
 },
-"metrics_at": "2026-12-14T12:41:11.123Z",
+"metrics_at": "2026-12-18T10:39:01.830Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5442,7 +5530,7 @@
 "totalTimeWatched": 75.63,
 "averageTimeWatched": 5.41
 },
-"metrics_at": "2026-12-14T12:41:11.095Z",
+"metrics_at": "2026-12-18T10:39:01.792Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5457,14 +5545,14 @@
 "metrics": {
 "reactions": 23,
 "comments": 4,
-"engagementRate": 3.1,
-"views": 871,
+"engagementRate": 3.09,
+"views": 875,
 "shares": 0,
 "reach": 677,
 "totalTimeWatched": 91.13,
-"averageTimeWatched": 6.07
+"averageTimeWatched": 6.06
 },
-"metrics_at": "2026-12-14T12:41:11.122Z",
+"metrics_at": "2026-12-18T10:39:01.809Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5479,14 +5567,14 @@
 "metrics": {
 "reactions": 12,
 "comments": 7,
-"engagementRate": 2.26,
-"views": 972,
+"engagementRate": 2.24,
+"views": 980,
 "shares": 3,
-"reach": 715,
-"totalTimeWatched": 94.23,
-"averageTimeWatched": 5.74
+"reach": 836,
+"totalTimeWatched": 94.43,
+"averageTimeWatched": 5.65
 },
-"metrics_at": "2026-12-14T12:41:11.120Z",
+"metrics_at": "2026-12-18T10:39:01.778Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5501,14 +5589,14 @@
 "metrics": {
 "reactions": 7,
 "comments": 3,
-"engagementRate": 1.53,
-"views": 1047,
+"engagementRate": 1.52,
+"views": 1054,
 "shares": 6,
 "reach": 598,
-"totalTimeWatched": 80.7,
-"averageTimeWatched": 4.49
+"totalTimeWatched": 80.98,
+"averageTimeWatched": 4.48
 },
-"metrics_at": "2026-12-14T12:41:11.135Z",
+"metrics_at": "2026-12-18T10:39:01.815Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5526,11 +5614,11 @@
 "engagementRate": 17.95,
 "views": 117,
 "shares": 8,
-"reach": 99,
+"reach": 100,
 "totalTimeWatched": 31.08,
-"averageTimeWatched": 13.92
+"averageTimeWatched": 13.81
 },
-"metrics_at": "2026-12-14T12:41:11.093Z",
+"metrics_at": "2026-12-18T10:39:01.822Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5571,6 +5659,29 @@
 ],
 "posts": [
 {
+"id": "6b23b5a9e686150189d51ddc",
+"at": "2026-12-18T09:02:57.951Z",
+"text": "jim carrey's dad took the safe job. what happened next shaped everything jim did.",
+"link": "https://www.instagram.com/reel/DhFYo6CCfIR/",
+"thumb": "https://images.buffer.com/thumbnail/4LL19Df1HrxbNiT3Y_7m5bgbi8Fdd0OvvbQ6SvcyCB8?url=https%3A%2F%2Fraw.githubusercontent.com%2FArtemPr0%2Fhacker-wei-autopost%2F87eb2c294fd21196728de15a74481e11ec3fe127%2Fvault%2Fonly%2F20261218-1100-tt-carreyfathervideo.mp4",
+"metrics": {
+"reactions": 2,
+"comments": 0,
+"engagementRate": 1.99,
+"views": 187,
+"shares": 0,
+"saves": 1,
+"totalTimeWatched": 9.25,
+"averageTimeWatched": 3.47,
+"reach": 151
+},
+"metrics_at": "2026-12-18T12:51:27.558Z",
+"fmt": "video",
+"series": "Real quotes",
+"hook": "statement",
+"tagged": true
+},
+{
 "id": "6b21ff39ff6a69206466236b",
 "at": "2026-12-16T15:05:21.915Z",
 "text": "denzel washington told graduates they would fail. then he told them how to do it.",
@@ -5580,13 +5691,13 @@
 "reactions": 0,
 "comments": 0,
 "engagementRate": 0,
-"views": 4,
+"views": 5,
 "shares": 0,
 "saves": 0,
 "follows": 0,
-"reach": 1
+"reach": 2
 },
-"metrics_at": "2026-12-17T13:51:17.043Z",
+"metrics_at": "2026-12-18T12:51:27.558Z",
 "fmt": "carousel",
 "series": "Real quotes",
 "hook": "statement",
@@ -5608,7 +5719,7 @@
 "follows": 0,
 "reach": 2
 },
-"metrics_at": "2026-12-17T13:51:17.043Z",
+"metrics_at": "2026-12-18T12:51:27.558Z",
 "fmt": "carousel",
 "series": "Real quotes",
 "hook": "statement",
@@ -5630,7 +5741,7 @@
 "follows": 0,
 "reach": 3
 },
-"metrics_at": "2026-12-17T13:51:17.043Z",
+"metrics_at": "2026-12-18T12:51:27.559Z",
 "fmt": "carousel",
 "series": "Real quotes",
 "hook": "statement",
@@ -5653,7 +5764,7 @@
 "averageTimeWatched": 2.84,
 "reach": 102
 },
-"metrics_at": "2026-12-17T13:51:17.044Z",
+"metrics_at": "2026-12-18T12:51:27.559Z",
 "fmt": "video",
 "series": "UK jobs news",
 "hook": "number",
@@ -5676,7 +5787,7 @@
 "averageTimeWatched": 6.62,
 "reach": 122
 },
-"metrics_at": "2026-12-17T13:51:17.044Z",
+"metrics_at": "2026-12-18T12:51:27.559Z",
 "fmt": "video",
 "series": "Real quotes",
 "hook": "statement",
@@ -5698,7 +5809,7 @@
 "follows": 0,
 "reach": 2
 },
-"metrics_at": "2026-12-17T13:51:17.044Z",
+"metrics_at": "2026-12-18T12:51:27.559Z",
 "fmt": "carousel",
 "series": "Real quotes",
 "hook": "statement",
@@ -5720,7 +5831,7 @@
 "follows": 0,
 "reach": 5
 },
-"metrics_at": "2026-12-17T13:51:17.044Z",
+"metrics_at": "2026-12-18T12:51:27.559Z",
 "fmt": "carousel",
 "series": "Real quotes",
 "hook": "statement",
@@ -5742,7 +5853,7 @@
 "follows": 0,
 "reach": 5
 },
-"metrics_at": "2026-12-17T13:51:17.044Z",
+"metrics_at": "2026-12-18T12:51:27.559Z",
 "fmt": "carousel",
 "series": "Steve Martin",
 "hook": "statement",
@@ -5765,7 +5876,7 @@
 "averageTimeWatched": 9.34,
 "reach": 113
 },
-"metrics_at": "2026-12-17T13:51:17.044Z",
+"metrics_at": "2026-12-18T12:51:27.559Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -5788,7 +5899,7 @@
 "averageTimeWatched": 4.79,
 "reach": 61
 },
-"metrics_at": "2026-12-17T13:51:17.044Z",
+"metrics_at": "2026-12-18T12:51:27.559Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -5811,7 +5922,7 @@
 "averageTimeWatched": 8.75,
 "reach": 118
 },
-"metrics_at": "2026-12-17T13:51:17.044Z",
+"metrics_at": "2026-12-18T11:32:53.078Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -5834,7 +5945,7 @@
 "averageTimeWatched": 4.91,
 "reach": 105
 },
-"metrics_at": "2026-12-17T11:32:43.620Z",
+"metrics_at": "2026-12-18T11:32:53.071Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -5857,7 +5968,7 @@
 "averageTimeWatched": 3.89,
 "reach": 100
 },
-"metrics_at": "2026-12-17T11:32:43.647Z",
+"metrics_at": "2026-12-18T11:32:53.148Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5880,7 +5991,7 @@
 "averageTimeWatched": 14.13,
 "reach": 44
 },
-"metrics_at": "2026-12-17T11:32:43.622Z",
+"metrics_at": "2026-12-18T11:32:53.069Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5903,7 +6014,7 @@
 "averageTimeWatched": 8.08,
 "reach": 114
 },
-"metrics_at": "2026-12-17T11:32:43.650Z",
+"metrics_at": "2026-12-18T11:32:53.131Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5926,7 +6037,7 @@
 "averageTimeWatched": 1.51,
 "reach": 101
 },
-"metrics_at": "2026-12-17T11:32:43.630Z",
+"metrics_at": "2026-12-18T11:32:53.076Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -5949,7 +6060,7 @@
 "averageTimeWatched": 4.06,
 "reach": 110
 },
-"metrics_at": "2026-12-17T11:32:43.667Z",
+"metrics_at": "2026-12-18T11:32:53.142Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -5972,7 +6083,7 @@
 "averageTimeWatched": 3.06,
 "reach": 108
 },
-"metrics_at": "2026-12-17T11:32:43.627Z",
+"metrics_at": "2026-12-18T11:32:53.150Z",
 "fmt": "video",
 "series": "",
 "hook": "confession",
@@ -5995,7 +6106,7 @@
 "averageTimeWatched": 9.12,
 "reach": 113
 },
-"metrics_at": "2026-12-17T11:32:43.656Z",
+"metrics_at": "2026-12-18T11:32:53.074Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -6018,7 +6129,7 @@
 "averageTimeWatched": 3.93,
 "reach": 112
 },
-"metrics_at": "2026-12-17T11:32:43.663Z",
+"metrics_at": "2026-12-18T11:32:53.104Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -6041,7 +6152,7 @@
 "averageTimeWatched": 5.68,
 "reach": 49
 },
-"metrics_at": "2026-12-17T11:32:43.654Z",
+"metrics_at": "2026-12-18T11:32:53.140Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -6064,7 +6175,7 @@
 "averageTimeWatched": 5.43,
 "reach": 142
 },
-"metrics_at": "2026-12-17T11:32:43.644Z",
+"metrics_at": "2026-12-18T11:32:53.138Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -6087,7 +6198,7 @@
 "averageTimeWatched": 6.23,
 "reach": 84
 },
-"metrics_at": "2026-12-17T11:32:43.744Z",
+"metrics_at": "2026-12-18T11:32:53.072Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -6110,7 +6221,7 @@
 "averageTimeWatched": 6.88,
 "reach": 114
 },
-"metrics_at": "2026-12-17T11:32:43.592Z",
+"metrics_at": "2026-12-18T11:32:53.189Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -6133,7 +6244,7 @@
 "averageTimeWatched": 5.43,
 "reach": 109
 },
-"metrics_at": "2026-12-17T11:32:43.616Z",
+"metrics_at": "2026-12-18T11:32:53.146Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -6156,7 +6267,7 @@
 "averageTimeWatched": 10.72,
 "reach": 195
 },
-"metrics_at": "2026-12-17T11:32:43.617Z",
+"metrics_at": "2026-12-18T11:32:53.100Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -6178,7 +6289,7 @@
 "follows": 0,
 "reach": 11
 },
-"metrics_at": "2026-12-17T11:32:43.668Z",
+"metrics_at": "2026-12-18T11:32:53.144Z",
 "fmt": "carousel",
 "series": "",
 "hook": "question",
@@ -6201,7 +6312,7 @@
 "averageTimeWatched": 7.84,
 "reach": 111
 },
-"metrics_at": "2026-12-17T11:32:43.625Z",
+"metrics_at": "2026-12-18T11:32:53.152Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -6224,7 +6335,7 @@
 "averageTimeWatched": 2.94,
 "reach": 147
 },
-"metrics_at": "2026-12-17T11:32:43.651Z",
+"metrics_at": "2026-12-18T11:32:53.098Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -6247,7 +6358,7 @@
 "averageTimeWatched": 8.48,
 "reach": 140
 },
-"metrics_at": "2026-12-17T11:32:43.672Z",
+"metrics_at": "2026-12-18T11:32:53.102Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -6270,7 +6381,7 @@
 "averageTimeWatched": 3.95,
 "reach": 101
 },
-"metrics_at": "2026-12-17T11:32:43.635Z",
+"metrics_at": "2026-12-18T11:32:53.237Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -6292,7 +6403,7 @@
 "follows": 0,
 "reach": 5
 },
-"metrics_at": "2026-12-17T11:32:43.653Z",
+"metrics_at": "2026-12-18T11:32:53.239Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -6314,7 +6425,7 @@
 "follows": 0,
 "reach": 7
 },
-"metrics_at": "2026-12-17T11:32:43.665Z",
+"metrics_at": "2026-12-18T11:32:53.191Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -6336,7 +6447,7 @@
 "follows": 0,
 "reach": 6
 },
-"metrics_at": "2026-12-17T11:32:43.782Z",
+"metrics_at": "2026-12-18T11:32:53.135Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -6358,7 +6469,7 @@
 "follows": 0,
 "reach": 5
 },
-"metrics_at": "2026-12-17T11:32:43.723Z",
+"metrics_at": "2026-12-18T11:32:53.167Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -6380,7 +6491,7 @@
 "follows": 0,
 "reach": 8
 },
-"metrics_at": "2026-12-17T11:32:43.670Z",
+"metrics_at": "2026-12-18T11:32:53.095Z",
 "fmt": "carousel",
 "series": "",
 "hook": "question",
@@ -6403,7 +6514,7 @@
 "averageTimeWatched": 3.02,
 "reach": 130
 },
-"metrics_at": "2026-12-17T11:32:43.590Z",
+"metrics_at": "2026-12-18T11:32:53.091Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -6425,7 +6536,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T11:32:43.612Z",
+"metrics_at": "2026-12-18T11:32:53.115Z",
 "fmt": "photo",
 "series": "",
 "hook": "",
@@ -6487,6 +6598,28 @@
 ],
 "posts": [
 {
+"id": "6b23b5a80c1785dcd17862d7",
+"at": "2026-12-18T09:03:45.300Z",
+"text": "the group exercise was going fine until someone said 'let's be mindful of time'.",
+"link": "https://www.instagram.com/p/DhFYqjuDoIs/",
+"thumb": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/87eb2c294fd21196728de15a74481e11ec3fe127/vault/pirate/20261218-1100-tt-samassessmentcentre_1.jpg",
+"metrics": {
+"reactions": 0,
+"comments": 0,
+"engagementRate": 0,
+"views": 0,
+"shares": 0,
+"saves": 0,
+"follows": 0,
+"reach": 0
+},
+"metrics_at": "2026-12-18T11:32:52.607Z",
+"fmt": "carousel",
+"series": "Sam's inbox",
+"hook": "statement",
+"tagged": true
+},
+{
 "id": "6b21ff385737ad864460bf78",
 "at": "2026-12-16T15:04:32.618Z",
 "text": "please find attached. not that one.",
@@ -6503,7 +6636,7 @@
 "averageTimeWatched": 4.2,
 "reach": 109
 },
-"metrics_at": "2026-12-17T11:32:42.584Z",
+"metrics_at": "2026-12-18T11:32:52.575Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "pov",
@@ -6525,7 +6658,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T11:32:42.607Z",
+"metrics_at": "2026-12-18T11:32:52.619Z",
 "fmt": "carousel",
 "series": "Sam's inbox",
 "hook": "statement",
@@ -6547,7 +6680,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T11:32:42.581Z",
+"metrics_at": "2026-12-18T11:32:52.589Z",
 "fmt": "carousel",
 "series": "Sam's inbox",
 "hook": "number",
@@ -6569,7 +6702,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T11:32:42.629Z",
+"metrics_at": "2026-12-18T11:32:52.567Z",
 "fmt": "carousel",
 "series": "Sam's inbox",
 "hook": "statement",
@@ -6592,7 +6725,7 @@
 "averageTimeWatched": 7.4,
 "reach": 131
 },
-"metrics_at": "2026-12-17T11:32:42.649Z",
+"metrics_at": "2026-12-18T11:32:52.582Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "number",
@@ -6615,7 +6748,7 @@
 "averageTimeWatched": 2.63,
 "reach": 103
 },
-"metrics_at": "2026-12-17T11:32:42.600Z",
+"metrics_at": "2026-12-18T11:32:52.610Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "pov",
@@ -6638,7 +6771,7 @@
 "averageTimeWatched": 4.49,
 "reach": 109
 },
-"metrics_at": "2026-12-17T11:32:42.583Z",
+"metrics_at": "2026-12-18T11:32:52.603Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "pov",
@@ -6660,7 +6793,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T11:32:42.645Z",
+"metrics_at": "2026-12-18T11:32:52.541Z",
 "fmt": "carousel",
 "series": "Alex inbox",
 "hook": "statement",
@@ -6683,7 +6816,7 @@
 "averageTimeWatched": 4.74,
 "reach": 115
 },
-"metrics_at": "2026-12-17T11:32:42.628Z",
+"metrics_at": "2026-12-18T11:32:52.605Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "statement",
@@ -6705,7 +6838,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T11:32:42.636Z",
+"metrics_at": "2026-12-18T11:32:52.580Z",
 "fmt": "carousel",
 "series": "Alex inbox",
 "hook": "number",
@@ -6728,7 +6861,7 @@
 "averageTimeWatched": 4.18,
 "reach": 112
 },
-"metrics_at": "2026-12-17T11:32:42.624Z",
+"metrics_at": "2026-12-18T11:32:52.585Z",
 "fmt": "video",
 "series": "Work memes",
 "hook": "pov",
@@ -6750,7 +6883,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T11:32:42.640Z",
+"metrics_at": "2026-12-18T11:32:52.653Z",
 "fmt": "carousel",
 "series": "Alex inbox",
 "hook": "confession",
@@ -6772,7 +6905,7 @@
 "follows": 0,
 "reach": 2
 },
-"metrics_at": "2026-12-17T11:32:42.631Z",
+"metrics_at": "2026-12-18T11:32:52.544Z",
 "fmt": "carousel",
 "series": "Email Story",
 "hook": "statement",
@@ -6795,7 +6928,7 @@
 "averageTimeWatched": 4.31,
 "reach": 111
 },
-"metrics_at": "2026-12-17T11:32:42.643Z",
+"metrics_at": "2026-12-18T11:32:52.611Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -6818,7 +6951,7 @@
 "averageTimeWatched": 9.82,
 "reach": 1083
 },
-"metrics_at": "2026-12-17T11:32:42.603Z",
+"metrics_at": "2026-12-18T11:32:52.564Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -6841,7 +6974,7 @@
 "averageTimeWatched": 4.08,
 "reach": 0
 },
-"metrics_at": "2026-12-17T11:32:42.578Z",
+"metrics_at": "2026-12-18T11:32:52.617Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -6864,7 +6997,7 @@
 "averageTimeWatched": 9.17,
 "reach": 115
 },
-"metrics_at": "2026-12-17T11:32:42.621Z",
+"metrics_at": "2026-12-18T11:32:52.566Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -6887,7 +7020,7 @@
 "averageTimeWatched": 4.97,
 "reach": 61
 },
-"metrics_at": "2026-12-17T11:32:42.577Z",
+"metrics_at": "2026-12-18T11:32:52.627Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -6910,7 +7043,7 @@
 "averageTimeWatched": 3.03,
 "reach": 49
 },
-"metrics_at": "2026-12-17T11:32:42.626Z",
+"metrics_at": "2026-12-18T11:32:52.577Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -6933,7 +7066,7 @@
 "averageTimeWatched": 21.46,
 "reach": 4
 },
-"metrics_at": "2026-12-17T11:32:42.612Z",
+"metrics_at": "2026-12-18T11:32:52.615Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -6956,7 +7089,7 @@
 "averageTimeWatched": 12.58,
 "reach": 123
 },
-"metrics_at": "2026-12-17T11:32:42.616Z",
+"metrics_at": "2026-12-18T11:32:52.592Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -6979,7 +7112,7 @@
 "averageTimeWatched": 1.8,
 "reach": 85
 },
-"metrics_at": "2026-12-17T11:32:42.575Z",
+"metrics_at": "2026-12-18T11:32:52.573Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -7002,7 +7135,7 @@
 "averageTimeWatched": 4.62,
 "reach": 103
 },
-"metrics_at": "2026-12-17T11:32:42.614Z",
+"metrics_at": "2026-12-18T11:32:52.571Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -7025,7 +7158,7 @@
 "averageTimeWatched": 3.41,
 "reach": 103
 },
-"metrics_at": "2026-12-17T11:32:42.580Z",
+"metrics_at": "2026-12-18T11:32:52.587Z",
 "fmt": "video",
 "series": "",
 "hook": "confession",
@@ -7048,7 +7181,7 @@
 "averageTimeWatched": 7.9,
 "reach": 1270
 },
-"metrics_at": "2026-12-17T11:32:42.605Z",
+"metrics_at": "2026-12-18T11:32:52.730Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -7071,7 +7204,7 @@
 "averageTimeWatched": 4.09,
 "reach": 119
 },
-"metrics_at": "2026-12-17T11:32:42.598Z",
+"metrics_at": "2026-12-18T11:32:52.569Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -7094,7 +7227,7 @@
 "averageTimeWatched": 2.79,
 "reach": 99
 },
-"metrics_at": "2026-12-17T11:32:42.595Z",
+"metrics_at": "2026-12-18T11:32:52.630Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -7117,7 +7250,7 @@
 "averageTimeWatched": 5.09,
 "reach": 108
 },
-"metrics_at": "2026-12-17T11:32:42.647Z",
+"metrics_at": "2026-12-18T11:32:52.538Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -7140,7 +7273,7 @@
 "averageTimeWatched": 7.52,
 "reach": 408
 },
-"metrics_at": "2026-12-17T11:32:42.638Z",
+"metrics_at": "2026-12-18T11:32:52.728Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -7300,6 +7433,29 @@
 ],
 "posts": [
 {
+"id": "6b23b5a7e686150189d51dcf",
+"at": "2026-12-18T09:03:42.758Z",
+"text": "startups hire through this. hardly anyone searches it.",
+"link": "https://www.instagram.com/reel/DhFYtU4K6Kl/",
+"thumb": "https://images.buffer.com/thumbnail/DWZW3j-mIhcrshkssrsILI9mtU0EoV3Zb0nBJ7OOdHU?url=https%3A%2F%2Fraw.githubusercontent.com%2FArtemPr0%2Fhacker-wei-autopost%2F87eb2c294fd21196728de15a74481e11ec3fe127%2Fvault%2Fhacker%2F20261218-1500-tt-hackashby.mp4",
+"metrics": {
+"reactions": 0,
+"comments": 0,
+"engagementRate": 0,
+"views": 110,
+"shares": 0,
+"saves": 0,
+"totalTimeWatched": 2.91,
+"averageTimeWatched": 1.73,
+"reach": 98
+},
+"metrics_at": "2026-12-18T12:32:53.330Z",
+"fmt": "video",
+"series": "Job hacks",
+"hook": "statement",
+"tagged": true
+},
+{
 "id": "6b21ff375737ad864460be50",
 "at": "2026-12-16T15:05:18.043Z",
 "text": "most big companies post here first",
@@ -7316,7 +7472,7 @@
 "averageTimeWatched": 3.38,
 "reach": 17
 },
-"metrics_at": "2026-12-17T12:32:42.605Z",
+"metrics_at": "2026-12-18T12:32:53.359Z",
 "fmt": "video",
 "series": "Job hacks",
 "hook": "statement",
@@ -7339,7 +7495,7 @@
 "averageTimeWatched": 4.01,
 "reach": 110
 },
-"metrics_at": "2026-12-17T12:32:42.631Z",
+"metrics_at": "2026-12-18T12:32:53.339Z",
 "fmt": "video",
 "series": "Hacker tips",
 "hook": "statement",
@@ -7362,7 +7518,7 @@
 "averageTimeWatched": 4,
 "reach": 94
 },
-"metrics_at": "2026-12-17T12:32:42.589Z",
+"metrics_at": "2026-12-18T12:32:53.325Z",
 "fmt": "video",
 "series": "Hacker tips",
 "hook": "question",
@@ -7385,7 +7541,7 @@
 "averageTimeWatched": 2.97,
 "reach": 107
 },
-"metrics_at": "2026-12-17T12:32:42.600Z",
+"metrics_at": "2026-12-18T12:32:53.340Z",
 "fmt": "video",
 "series": "Hacker tips",
 "hook": "number",
@@ -7407,7 +7563,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T12:32:42.638Z",
+"metrics_at": "2026-12-18T12:32:53.344Z",
 "fmt": "carousel",
 "series": "",
 "hook": "question",
@@ -7429,7 +7585,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T12:32:42.636Z",
+"metrics_at": "2026-12-18T12:32:53.365Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7451,7 +7607,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T12:32:42.593Z",
+"metrics_at": "2026-12-18T12:32:53.400Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7473,7 +7629,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T12:32:42.597Z",
+"metrics_at": "2026-12-18T12:32:53.382Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7495,7 +7651,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T12:32:42.607Z",
+"metrics_at": "2026-12-18T12:32:53.369Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7517,7 +7673,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T12:32:42.595Z",
+"metrics_at": "2026-12-18T12:32:53.367Z",
 "fmt": "carousel",
 "series": "",
 "hook": "number",
@@ -7539,7 +7695,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T12:32:42.625Z",
+"metrics_at": "2026-12-18T12:32:53.380Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7561,7 +7717,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T12:32:42.601Z",
+"metrics_at": "2026-12-18T12:32:53.361Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7583,7 +7739,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T12:32:42.604Z",
+"metrics_at": "2026-12-18T12:32:53.327Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7606,7 +7762,7 @@
 "averageTimeWatched": 2.18,
 "reach": 48
 },
-"metrics_at": "2026-12-17T12:32:42.632Z",
+"metrics_at": "2026-12-18T12:32:53.363Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -7628,7 +7784,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T12:32:42.603Z",
+"metrics_at": "2026-12-18T12:32:53.355Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7651,7 +7807,7 @@
 "averageTimeWatched": 9.53,
 "reach": 2
 },
-"metrics_at": "2026-12-17T12:32:42.622Z",
+"metrics_at": "2026-12-18T12:32:53.331Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -7673,7 +7829,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T12:32:42.610Z",
+"metrics_at": "2026-12-18T12:32:53.349Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7695,7 +7851,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T12:32:42.634Z",
+"metrics_at": "2026-12-18T12:32:53.335Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7717,7 +7873,7 @@
 "follows": 0,
 "reach": 2
 },
-"metrics_at": "2026-12-17T12:32:42.628Z",
+"metrics_at": "2026-12-18T12:32:53.371Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7739,7 +7895,7 @@
 "follows": 0,
 "reach": 3
 },
-"metrics_at": "2026-12-17T12:32:42.623Z",
+"metrics_at": "2026-12-18T12:32:53.342Z",
 "fmt": "carousel",
 "series": "",
 "hook": "number",
@@ -7762,7 +7918,7 @@
 "averageTimeWatched": 9.1,
 "reach": 2
 },
-"metrics_at": "2026-12-17T12:32:42.635Z",
+"metrics_at": "2026-12-18T12:32:53.376Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -7785,7 +7941,7 @@
 "averageTimeWatched": 9.36,
 "reach": 3
 },
-"metrics_at": "2026-12-17T12:32:42.630Z",
+"metrics_at": "2026-12-18T12:32:53.358Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -7807,7 +7963,7 @@
 "follows": 0,
 "reach": 4
 },
-"metrics_at": "2026-12-17T12:32:42.612Z",
+"metrics_at": "2026-12-18T12:32:53.333Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7829,7 +7985,7 @@
 "follows": 0,
 "reach": 5
 },
-"metrics_at": "2026-12-17T12:32:42.608Z",
+"metrics_at": "2026-12-18T12:32:53.353Z",
 "fmt": "carousel",
 "series": "",
 "hook": "number",
@@ -7851,7 +8007,7 @@
 "follows": 0,
 "reach": 4
 },
-"metrics_at": "2026-12-17T12:32:42.614Z",
+"metrics_at": "2026-12-18T12:32:53.347Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -7873,7 +8029,7 @@
 "follows": 0,
 "reach": 10
 },
-"metrics_at": "2026-12-17T12:32:42.599Z",
+"metrics_at": "2026-12-18T12:32:53.351Z",
 "fmt": "carousel",
 "series": "",
 "hook": "number",
@@ -7927,7 +8083,7 @@
 "averageTimeWatched": 13.91,
 "reach": 254
 },
-"metrics_at": "2026-12-17T15:47:17.795Z",
+"metrics_at": "2026-12-18T11:39:03.867Z",
 "fmt": "video",
 "series": "",
 "hook": "confession",
@@ -7969,7 +8125,7 @@
 "averageTimeWatched": 8.15,
 "reach": 216
 },
-"metrics_at": "2026-12-17T15:47:17.839Z",
+"metrics_at": "2026-12-18T11:39:03.867Z",
 "fmt": "video",
 "series": "",
 "hook": "pov",
@@ -7984,15 +8140,15 @@
 "metrics": {
 "reactions": 8,
 "comments": 1,
-"engagementRate": 3.69,
-"views": 334,
+"engagementRate": 3.67,
+"views": 335,
 "shares": 0,
 "saves": 0,
-"totalTimeWatched": 45.46,
-"averageTimeWatched": 10.18,
-"reach": 244
+"totalTimeWatched": 45.48,
+"averageTimeWatched": 10.14,
+"reach": 245
 },
-"metrics_at": "2026-12-17T15:47:17.825Z",
+"metrics_at": "2026-12-18T11:39:03.867Z",
 "fmt": "video",
 "series": "",
 "hook": "question",
@@ -8741,6 +8897,28 @@
 ],
 "posts": [
 {
+"id": "6b23b5aa8bfaf74cf5a7101d",
+"at": "2026-12-18T09:03:13.298Z",
+"text": "A tin of tuna and a tin of tomatoes. That's dinner. Spicy tuna pasta in 15 minutes.",
+"link": "https://www.instagram.com/p/DhFYrp3CZtP/",
+"thumb": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/87eb2c294fd21196728de15a74481e11ec3fe127/vault/chef/20261218-1700-ig-tunapasta_1.jpg",
+"metrics": {
+"reactions": 0,
+"comments": 0,
+"engagementRate": 0,
+"views": 0,
+"shares": 0,
+"saves": 0,
+"follows": 0,
+"reach": 0
+},
+"metrics_at": "2026-12-18T10:05:17.966Z",
+"fmt": "carousel",
+"series": "Under £1",
+"hook": "statement",
+"tagged": true
+},
+{
 "id": "6b21ff3b3bd148c2c9a49932",
 "at": "2026-12-16T15:05:19.124Z",
 "text": "Ten minutes, one pan, under £1. Pesto pasta with peas for the nights you have zero energy.",
@@ -8756,7 +8934,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.852Z",
+"metrics_at": "2026-12-18T10:05:17.966Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "number",
@@ -8778,7 +8956,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.867Z",
+"metrics_at": "2026-12-18T10:05:17.966Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "statement",
@@ -8800,7 +8978,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.850Z",
+"metrics_at": "2026-12-18T10:05:17.967Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "statement",
@@ -8822,7 +9000,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.864Z",
+"metrics_at": "2026-12-18T10:05:17.967Z",
 "fmt": "carousel",
 "series": "",
 "hook": "number",
@@ -8844,7 +9022,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.931Z",
+"metrics_at": "2026-12-18T10:05:17.967Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -8866,7 +9044,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.934Z",
+"metrics_at": "2026-12-18T10:05:17.967Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -8888,7 +9066,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.952Z",
+"metrics_at": "2026-12-18T10:05:17.967Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -8910,7 +9088,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T18:57:24.854Z",
+"metrics_at": "2026-12-18T10:05:17.967Z",
 "fmt": "carousel",
 "series": "Budget meals",
 "hook": "statement",
@@ -8932,7 +9110,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.898Z",
+"metrics_at": "2026-12-18T10:05:17.967Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "statement",
@@ -8954,7 +9132,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.856Z",
+"metrics_at": "2026-12-18T10:05:17.967Z",
 "fmt": "carousel",
 "series": "Budget meals",
 "hook": "statement",
@@ -8976,7 +9154,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.927Z",
+"metrics_at": "2026-12-18T10:05:17.967Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "number",
@@ -8998,7 +9176,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.839Z",
+"metrics_at": "2026-12-18T10:05:17.968Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "number",
@@ -9020,7 +9198,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.881Z",
+"metrics_at": "2026-12-18T10:05:17.968Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "statement",
@@ -9042,7 +9220,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T18:57:24.858Z",
+"metrics_at": "2026-12-18T10:05:17.968Z",
 "fmt": "carousel",
 "series": "Budget meals",
 "hook": "statement",
@@ -9064,7 +9242,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.946Z",
+"metrics_at": "2026-12-18T10:05:17.968Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "number",
@@ -9086,7 +9264,7 @@
 "follows": 0,
 "reach": 3
 },
-"metrics_at": "2026-12-17T18:57:24.949Z",
+"metrics_at": "2026-12-18T10:05:17.968Z",
 "fmt": "carousel",
 "series": "Banana",
 "hook": "statement",
@@ -9108,7 +9286,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T18:57:24.954Z",
+"metrics_at": "2026-12-18T10:05:17.968Z",
 "fmt": "carousel",
 "series": "Red",
 "hook": "statement",
@@ -9130,7 +9308,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T18:57:24.951Z",
+"metrics_at": "2026-12-18T10:05:17.968Z",
 "fmt": "carousel",
 "series": "Tuna",
 "hook": "statement",
@@ -9152,7 +9330,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T18:57:24.896Z",
+"metrics_at": "2026-12-18T10:05:17.968Z",
 "fmt": "carousel",
 "series": "Batch",
 "hook": "number",
@@ -9174,7 +9352,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.862Z",
+"metrics_at": "2026-12-18T10:05:17.969Z",
 "fmt": "carousel",
 "series": "Chicken",
 "hook": "statement",
@@ -9196,7 +9374,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-17T18:57:24.930Z",
+"metrics_at": "2026-12-18T10:05:17.969Z",
 "fmt": "carousel",
 "series": "Cheesy",
 "hook": "statement",
@@ -9218,7 +9396,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T18:57:24.937Z",
+"metrics_at": "2026-12-18T10:05:17.969Z",
 "fmt": "carousel",
 "series": "Overnight",
 "hook": "number",
@@ -9240,7 +9418,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T18:57:24.940Z",
+"metrics_at": "2026-12-18T10:05:17.969Z",
 "fmt": "carousel",
 "series": "One",
 "hook": "number",
@@ -9262,7 +9440,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T18:57:24.919Z",
+"metrics_at": "2026-12-18T10:05:17.969Z",
 "fmt": "carousel",
 "series": "Egg",
 "hook": "statement",
@@ -9285,7 +9463,7 @@
 "averageTimeWatched": 1.39,
 "reach": 12
 },
-"metrics_at": "2026-12-17T18:57:24.926Z",
+"metrics_at": "2026-12-18T10:05:17.969Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -9308,7 +9486,7 @@
 "averageTimeWatched": 2.92,
 "reach": 8
 },
-"metrics_at": "2026-12-17T18:57:24.883Z",
+"metrics_at": "2026-12-18T10:05:17.969Z",
 "fmt": "video",
 "series": "",
 "hook": "",
@@ -9487,6 +9665,29 @@
 ],
 "posts": [
 {
+"id": "6b23b5aa950f1e1630946e8d",
+"at": "2026-12-18T09:03:32.726Z",
+"text": "the handbook had 40 rules. rule 40 was blacked out. (ep 2)",
+"link": "https://www.instagram.com/reel/DhFYpyrBHzt/",
+"thumb": "https://images.buffer.com/thumbnail/4oPol0G1n6xyZ_X_X31vJ4AL75QkuhcJeiMecBe1pb4?url=https%3A%2F%2Fraw.githubusercontent.com%2FArtemPr0%2Fhacker-wei-autopost%2F87eb2c294fd21196728de15a74481e11ec3fe127%2Fvault%2Fstories%2F20261218-1900-tt-probationvidep2.mp4",
+"metrics": {
+"reactions": 0,
+"comments": 0,
+"engagementRate": 0,
+"views": 102,
+"shares": 0,
+"saves": 0,
+"totalTimeWatched": 7.78,
+"averageTimeWatched": 5.13,
+"reach": 88
+},
+"metrics_at": "2026-12-18T10:45:51.408Z",
+"fmt": "video",
+"series": "Probation",
+"hook": "statement",
+"tagged": true
+},
+{
 "id": "6b21ff3b3bd148c2c9a4992e",
 "at": "2026-12-16T15:04:33.858Z",
 "text": "maya started a new job. the office was on a floor the lift didn't go to. (ep 1)",
@@ -9503,7 +9704,7 @@
 "averageTimeWatched": 4.21,
 "reach": 23
 },
-"metrics_at": "2026-12-17T18:57:15.920Z",
+"metrics_at": "2026-12-18T10:45:51.409Z",
 "fmt": "video",
 "series": "Probation",
 "hook": "statement",
@@ -9525,7 +9726,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T18:57:15.957Z",
+"metrics_at": "2026-12-18T10:45:51.409Z",
 "fmt": "carousel",
 "series": "Probation",
 "hook": "statement",
@@ -9547,7 +9748,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-17T18:57:15.924Z",
+"metrics_at": "2026-12-18T10:45:51.409Z",
 "fmt": "carousel",
 "series": "Probation",
 "hook": "statement",
@@ -9569,7 +9770,7 @@
 "follows": 0,
 "reach": 3
 },
-"metrics_at": "2026-12-17T18:57:15.949Z",
+"metrics_at": "2026-12-18T10:45:51.409Z",
 "fmt": "carousel",
 "series": "Probation",
 "hook": "statement",
@@ -9592,7 +9793,7 @@
 "averageTimeWatched": 26.46,
 "reach": 113
 },
-"metrics_at": "2026-12-17T18:57:15.921Z",
+"metrics_at": "2026-12-18T10:45:51.409Z",
 "fmt": "video",
 "series": "The Other Candidate",
 "hook": "statement",
@@ -9615,7 +9816,7 @@
 "averageTimeWatched": 7.37,
 "reach": 119
 },
-"metrics_at": "2026-12-17T18:57:15.962Z",
+"metrics_at": "2026-12-18T10:45:51.409Z",
 "fmt": "video",
 "series": "The Other Candidate",
 "hook": "statement",
@@ -9638,7 +9839,7 @@
 "averageTimeWatched": 5.41,
 "reach": 96
 },
-"metrics_at": "2026-12-17T18:57:15.901Z",
+"metrics_at": "2026-12-18T10:45:51.409Z",
 "fmt": "video",
 "series": "After Hours",
 "hook": "statement",
@@ -9661,7 +9862,7 @@
 "averageTimeWatched": 9.12,
 "reach": 107
 },
-"metrics_at": "2026-12-17T18:57:15.922Z",
+"metrics_at": "2026-12-18T10:45:51.409Z",
 "fmt": "video",
 "series": "After Hours",
 "hook": "question",
@@ -9684,7 +9885,7 @@
 "averageTimeWatched": 20.15,
 "reach": 3
 },
-"metrics_at": "2026-12-17T18:57:15.954Z",
+"metrics_at": "2026-12-18T10:45:51.409Z",
 "fmt": "video",
 "series": "After Hours",
 "hook": "statement",
@@ -9707,7 +9908,7 @@
 "averageTimeWatched": 20.98,
 "reach": 2
 },
-"metrics_at": "2026-12-17T18:57:15.953Z",
+"metrics_at": "2026-12-18T10:45:51.409Z",
 "fmt": "video",
 "series": "After Hours",
 "hook": "statement",
@@ -9730,7 +9931,7 @@
 "averageTimeWatched": 5.76,
 "reach": 36
 },
-"metrics_at": "2026-12-17T18:57:15.929Z",
+"metrics_at": "2026-12-18T10:45:51.410Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -9753,7 +9954,7 @@
 "averageTimeWatched": 20,
 "reach": 145
 },
-"metrics_at": "2026-12-17T18:57:15.937Z",
+"metrics_at": "2026-12-18T10:45:51.410Z",
 "fmt": "video",
 "series": "",
 "hook": "statement",
@@ -10303,7 +10504,7 @@
 "follows": 0,
 "reach": 7
 },
-"metrics_at": "2026-12-17T18:15:41.635Z",
+"metrics_at": "2026-12-18T12:51:33.991Z",
 "fmt": "photo",
 "series": "Mr Wei in London",
 "hook": "statement",
@@ -10325,7 +10526,7 @@
 "follows": 0,
 "reach": 11
 },
-"metrics_at": "2026-12-17T18:15:41.642Z",
+"metrics_at": "2026-12-18T12:51:33.992Z",
 "fmt": "photo",
 "series": "Mr Wei in London",
 "hook": "confession",
@@ -10347,7 +10548,7 @@
 "follows": 0,
 "reach": 10
 },
-"metrics_at": "2026-12-17T18:15:41.637Z",
+"metrics_at": "2026-12-18T12:51:33.992Z",
 "fmt": "photo",
 "series": "Mr Wei in London",
 "hook": "statement",
@@ -10369,7 +10570,7 @@
 "follows": 0,
 "reach": 13
 },
-"metrics_at": "2026-12-17T18:15:41.628Z",
+"metrics_at": "2026-12-18T12:51:33.992Z",
 "fmt": "photo",
 "series": "Mr Wei in London",
 "hook": "statement",
@@ -10392,7 +10593,7 @@
 "averageTimeWatched": 4.65,
 "reach": 122
 },
-"metrics_at": "2026-12-17T18:15:41.639Z",
+"metrics_at": "2026-12-18T12:51:33.992Z",
 "fmt": "video",
 "series": "Spotted in London",
 "hook": "pov",
@@ -10414,7 +10615,7 @@
 "follows": 0,
 "reach": 14
 },
-"metrics_at": "2026-12-17T18:15:41.643Z",
+"metrics_at": "2026-12-18T12:51:33.992Z",
 "fmt": "carousel",
 "series": "Mr Wei in London",
 "hook": "statement",
@@ -10436,7 +10637,7 @@
 "follows": 0,
 "reach": 15
 },
-"metrics_at": "2026-12-17T18:15:41.638Z",
+"metrics_at": "2026-12-18T12:51:33.992Z",
 "fmt": "photo",
 "series": "Mr Wei in London",
 "hook": "confession",
@@ -10478,6 +10679,28 @@
 "problems": [],
 "posts": [
 {
+"id": "6b23b5ab0c1785dcd1786452",
+"at": "2026-12-18T09:06:28.395Z",
+"text": "Competency questions are easier than they look once you have a structure. Save this before your next interview.",
+"link": "https://www.instagram.com/p/DhFY9DtlT20/",
+"thumb": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/87eb2c294fd21196728de15a74481e11ec3fe127/vault/pathweiapp/20261218-1500-ig-starmethod_1.jpg",
+"metrics": {
+"reactions": 1,
+"comments": 0,
+"engagementRate": 25,
+"views": 15,
+"shares": 0,
+"saves": 0,
+"follows": 0,
+"reach": 4
+},
+"metrics_at": "2026-12-18T12:51:14.158Z",
+"fmt": "carousel",
+"series": "Interview prep",
+"hook": "statement",
+"tagged": true
+},
+{
 "id": "6b21ff3c15fab30c3c501b13",
 "at": "2026-12-16T15:07:12.484Z",
 "text": "Cover letters still get read. These three mistakes are the quickest way to lose the reader.",
@@ -10493,7 +10716,7 @@
 "follows": 0,
 "reach": 3
 },
-"metrics_at": "2026-12-17T18:14:52.294Z",
+"metrics_at": "2026-12-18T12:51:14.159Z",
 "fmt": "carousel",
 "series": "Applications",
 "hook": "number",
@@ -10515,7 +10738,7 @@
 "follows": 0,
 "reach": 5
 },
-"metrics_at": "2026-12-17T18:14:52.275Z",
+"metrics_at": "2026-12-18T12:51:14.159Z",
 "fmt": "carousel",
 "series": "Interview prep",
 "hook": "statement",
@@ -10537,7 +10760,7 @@
 "follows": 0,
 "reach": 9
 },
-"metrics_at": "2026-12-17T18:14:52.318Z",
+"metrics_at": "2026-12-18T12:51:14.159Z",
 "fmt": "carousel",
 "series": "Applications",
 "hook": "question",
@@ -10559,7 +10782,7 @@
 "follows": 0,
 "reach": 9
 },
-"metrics_at": "2026-12-17T18:14:52.269Z",
+"metrics_at": "2026-12-18T12:51:14.159Z",
 "fmt": "carousel",
 "series": "CV fixes",
 "hook": "question",
@@ -10581,7 +10804,7 @@
 "follows": 0,
 "reach": 12
 },
-"metrics_at": "2026-12-17T18:14:52.297Z",
+"metrics_at": "2026-12-18T12:51:14.159Z",
 "fmt": "carousel",
 "series": "Interview prep",
 "hook": "question",
@@ -10603,7 +10826,7 @@
 "follows": 0,
 "reach": 15
 },
-"metrics_at": "2026-12-17T18:14:52.289Z",
+"metrics_at": "2026-12-18T12:51:14.159Z",
 "fmt": "carousel",
 "series": "CV fixes",
 "hook": "statement",
