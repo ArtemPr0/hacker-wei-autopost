@@ -139,6 +139,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-18T09:00:00.000Z, post 6b23b5a885b585f30fe71aa3)",
    "planned_at": "2026-12-18T11:00:00Z"
+  },
+  {
+   "post": "vault/20261220-1100-tt-buffettreputation",
+   "date": "2026-12-20",
+   "at": "2026-12-20T17:00:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-12-20T17:00:00.000Z, post 6b26cf2ec7a6e541bde08df0)",
+   "title": "the warren buffett line every graduate should read before their first day.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-20T17:00:00.000Z, post 6b26cf2e8853afb10bdd2ef7)",
+   "planned_at": "2026-12-20T11:00:00Z"
   }
  ]
 }

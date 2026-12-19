@@ -577,6 +577,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-18T09:00:00.000Z, post 6b23b5a685b585f30fe71a9d)",
    "planned_at": "2026-12-18T15:00:00Z"
+  },
+  {
+   "post": "vault/20261220-1500-tt-hackgooglealerts",
+   "date": "2026-12-20",
+   "at": "2026-12-20T17:00:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-12-20T17:00:00.000Z, post 6b26cf2cba690c34a1f094f7)",
+   "title": "stop checking. let google check for you.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-20T17:00:00.000Z, post 6b26cf2ccdca2b4c2a2f5389)",
+   "planned_at": "2026-12-20T15:00:00Z"
   }
  ]
 }

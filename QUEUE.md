@@ -4,21 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**16 waiting** (16 from the vault). 62 posted by the system so far.
-
-### vault/20261220-1500-tt-hackgooglealerts
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-stop checking. let google check for you.
-
-#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
-```
-
-</details>
+**15 waiting** (15 from the vault). 63 posted by the system so far.
 
 ### vault/20261221-1500-tt-hackpastweek
 
@@ -232,21 +218,7 @@ managers often post on linkedin before the advert goes up.
 
 ## Pirate Wei
 
-**16 waiting** (16 from the vault). 22 posted by the system so far.
-
-### vault/20261220-1100-tt-memequickchat
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-no agenda. friday. 4:45pm.
-
-#corporatelife #officememes #workhumor #manager #firstjob
-```
-
-</details>
+**15 waiting** (15 from the vault). 23 posted by the system so far.
 
 ### vault/20261221-1100-tt-samfinalinterview
 
@@ -460,21 +432,7 @@ graduate role. 3 years experience. make it make sense.
 
 ## The Only Wei
 
-**16 waiting** (16 from the vault). 14 posted by the system so far.
-
-### vault/20261220-1100-tt-buffettreputation
-
-<a href="vault/only/20261220-1100-tt-buffettreputation_1.jpg"><img src="vault/only/20261220-1100-tt-buffettreputation_1.jpg" width="110"></a> <a href="vault/only/20261220-1100-tt-buffettreputation_2.jpg"><img src="vault/only/20261220-1100-tt-buffettreputation_2.jpg" width="110"></a> <a href="vault/only/20261220-1100-tt-buffettreputation_3.jpg"><img src="vault/only/20261220-1100-tt-buffettreputation_3.jpg" width="110"></a> <a href="vault/only/20261220-1100-tt-buffettreputation_4.jpg"><img src="vault/only/20261220-1100-tt-buffettreputation_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-the warren buffett line every graduate should read before their first day.
-
-#warrenbuffett #quotes #mindset #careeradvice #graduates
-```
-
-</details>
+**15 waiting** (15 from the vault). 15 posted by the system so far.
 
 ### vault/20261221-1100-tt-obamaaskforhelpvideo
 
@@ -694,21 +652,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**18 waiting** (18 from the vault). 14 posted by the system so far.
-
-### vault/20261220-1900-tt-probationvidep3
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-maya used the kettle after 4pm. everyone stopped typing. (ep 3)
-
-#scarystories #officehorror #animation #story #corporatelife #horrorstory
-```
-
-</details>
+**17 waiting** (17 from the vault). 15 posted by the system so far.
 
 ### vault/20261221-1900-tt-probationvidep4
 
@@ -1010,21 +954,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**16 waiting** (16 from the vault). 35 posted by the system so far.
-
-### vault/20261220-1700-ig-leekpotatosoup
-
-<a href="vault/chef/20261220-1700-ig-leekpotatosoup_1.jpg"><img src="vault/chef/20261220-1700-ig-leekpotatosoup_1.jpg" width="110"></a> <a href="vault/chef/20261220-1700-ig-leekpotatosoup_2.jpg"><img src="vault/chef/20261220-1700-ig-leekpotatosoup_2.jpg" width="110"></a> <a href="vault/chef/20261220-1700-ig-leekpotatosoup_3.jpg"><img src="vault/chef/20261220-1700-ig-leekpotatosoup_3.jpg" width="110"></a> <a href="vault/chef/20261220-1700-ig-leekpotatosoup_4.jpg"><img src="vault/chef/20261220-1700-ig-leekpotatosoup_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Three bowls of soup for under £1 each. Leek and potato, the cosiest thing you can make in December.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
+**15 waiting** (15 from the vault). 36 posted by the system so far.
 
 ### vault/20261221-1700-ig-sausagecasserole
 
