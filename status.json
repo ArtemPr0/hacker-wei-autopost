@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:24:08Z",
+ "updated": "2026-12-20T01:12:46Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -23,7 +23,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 17:00 UTC today (best two windows plus one new time)",
    "waiting": 15,
    "vault_waiting": 15,
    "posted": 63,
@@ -214,7 +214,7 @@
     }
    ],
    "connected": {
-    "instagram": true,
+    "instagram": false,
     "tiktok": true
    }
   },
@@ -235,7 +235,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 17:00 UTC today (best two windows plus one new time)",
    "waiting": 15,
    "vault_waiting": 15,
    "posted": 23,
@@ -426,7 +426,7 @@
     }
    ],
    "connected": {
-    "instagram": true,
+    "instagram": false,
     "tiktok": true
    }
   },
@@ -447,7 +447,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 17:00 UTC today (best two windows plus one new time)",
    "waiting": 15,
    "vault_waiting": 15,
    "posted": 15,
@@ -638,7 +638,7 @@
     }
    ],
    "connected": {
-    "instagram": true,
+    "instagram": false,
     "tiktok": true
    }
   },
@@ -658,7 +658,7 @@
    "has_writer": false,
    "active": false,
    "paused": true,
-   "schedule": "Up to 2 a day at 07:30, 11:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 2 a day at 07:30, 15:00 UTC today (best two windows plus one new time)",
    "waiting": 0,
    "vault_waiting": 0,
    "posted": 16,
@@ -778,7 +778,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 17:00 UTC today (best two windows plus one new time)",
    "waiting": 17,
    "vault_waiting": 17,
    "posted": 15,
@@ -990,7 +990,7 @@
    "has_writer": false,
    "active": false,
    "paused": false,
-   "schedule": "Up to 3 a day at 13:00, 15:00, 19:00 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 3 a day at 15:00, 17:00, 19:00 UTC today (best two windows plus one new time)",
    "waiting": 4,
    "vault_waiting": 4,
    "posted": 0,
@@ -1114,7 +1114,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 17:00 UTC today (best two windows plus one new time)",
    "waiting": 15,
    "vault_waiting": 15,
    "posted": 36,
@@ -1804,9 +1804,6 @@
   "tiktok pathwei_ai",
   "tiktok pirate.wei",
   "tiktok wei.stories5",
-  "instagram weigradjobs",
-  "instagram pirate.wei",
-  "instagram hacker.weii",
   "instagram pathwei.ai",
   "instagram cheff.wei",
   "instagram weistories",
