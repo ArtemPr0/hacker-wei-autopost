@@ -404,21 +404,7 @@ graduate role. 3 years experience. make it make sense.
 
 ## The Only Wei
 
-**15 waiting** (15 from the vault). 15 posted by the system so far.
-
-### vault/20261221-1100-tt-obamaaskforhelpvideo
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-michelle obama's best career advice is something most of us are too proud to do.
-
-#michelleobama #quotes #mindset #careeradvice #graduates
-```
-
-</details>
+**14 waiting** (14 from the vault). 16 posted by the system so far.
 
 ### vault/20261223-1100-tt-muskodds
 
