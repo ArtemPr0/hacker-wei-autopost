@@ -610,21 +610,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**17 waiting** (17 from the vault). 15 posted by the system so far.
-
-### vault/20261221-1900-tt-probationvidep4
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-the desk next to maya's was always empty. the chair was always warm. (ep 4)
-
-#scarystories #officehorror #animation #story #corporatelife #horrorstory
-```
-
-</details>
+**16 waiting** (16 from the vault). 16 posted by the system so far.
 
 ### vault/20261223-1900-tt-probationvidep5
 
