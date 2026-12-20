@@ -4,21 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**15 waiting** (15 from the vault). 63 posted by the system so far.
-
-### vault/20261221-1500-tt-hackpastweek
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-old adverts waste your evenings. filter them out.
-
-#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
-```
-
-</details>
+**14 waiting** (14 from the vault). 64 posted by the system so far.
 
 ### vault/20261223-1500-tt-hackalumni
 
@@ -218,21 +204,7 @@ managers often post on linkedin before the advert goes up.
 
 ## Pirate Wei
 
-**15 waiting** (15 from the vault). 23 posted by the system so far.
-
-### vault/20261221-1100-tt-samfinalinterview
-
-<a href="vault/pirate/20261221-1100-tt-samfinalinterview_1.jpg"><img src="vault/pirate/20261221-1100-tt-samfinalinterview_1.jpg" width="110"></a> <a href="vault/pirate/20261221-1100-tt-samfinalinterview_2.jpg"><img src="vault/pirate/20261221-1100-tt-samfinalinterview_2.jpg" width="110"></a> <a href="vault/pirate/20261221-1100-tt-samfinalinterview_3.jpg"><img src="vault/pirate/20261221-1100-tt-samfinalinterview_3.jpg" width="110"></a> <a href="vault/pirate/20261221-1100-tt-samfinalinterview_4.jpg"><img src="vault/pirate/20261221-1100-tt-samfinalinterview_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-'do you have any questions for us?' sam had prepared one.
-
-#interviewtips #finalinterview #graduatejobs #storytime #jobsearch
-```
-
-</details>
+**14 waiting** (14 from the vault). 24 posted by the system so far.
 
 ### vault/20261223-1100-tt-memepermylastemail
 

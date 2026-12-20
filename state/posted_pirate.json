@@ -226,6 +226,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-20T17:00:00.000Z, post 6b26cf2dc7a6e541bde08def)",
    "planned_at": "2026-12-20T11:00:00Z"
+  },
+  {
+   "post": "vault/20261221-1100-tt-samfinalinterview",
+   "date": "2026-12-21",
+   "at": "2026-12-21T07:30:00Z",
+   "media_id": null,
+   "title": "'do you have any questions for us?' sam had prepared one.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-21T07:30:00.000Z, post 6b27d9dcc7a6e541bd3b19a8)",
+   "planned_at": "2026-12-21T11:00:00Z"
   }
  ]
 }
