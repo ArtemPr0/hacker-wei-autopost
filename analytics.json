@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T02:24:04Z",
+"updated": "2026-12-21T09:17:31Z",
 "days": 90,
 "channels": [
 {
@@ -4202,7 +4202,15 @@
 "brand_id": "pirate",
 "mode": "auto",
 "disconnected": false,
-"problems": [],
+"problems": [
+{
+"id": "6b27d9dcc7a6e541bd3b19a8",
+"at": "2026-12-21T07:30:00.000Z",
+"status": "error",
+"text": "'do you have any questions for us?' sam had prepared one.",
+"reason": "TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
+}
+],
 "posts": [
 {
 "id": "6b26cf2dc7a6e541bde08def",
@@ -5712,6 +5720,13 @@
 "channel": "The Only Wei Tiktok (@the.only.wei)",
 "at": "2026-12-20T17:00",
 "text": "the warren buffett line every graduate should read before their first day.",
+"reason": "TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
+},
+{
+"kind": "failed",
+"channel": "Pirate Wei Tiktok (@pirate.wei)",
+"at": "2026-12-21T07:30",
+"text": "'do you have any questions for us?' sam had prepared one.",
 "reason": "TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
 }
 ]
