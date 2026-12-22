@@ -204,21 +204,7 @@ managers often post on linkedin before the advert goes up.
 
 ## Pirate Wei
 
-**14 waiting** (14 from the vault). 24 posted by the system so far.
-
-### vault/20261223-1100-tt-memepermylastemail
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-per my last email. the four scariest words in an office.
-
-#corporatelife #officememes #workhumor #emails #firstjob
-```
-
-</details>
+**13 waiting** (13 from the vault). 25 posted by the system so far.
 
 ### vault/20261225-1100-tt-samoffer
 

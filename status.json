@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:40:49Z",
+ "updated": "2026-12-22T09:16:44Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -236,28 +236,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 14,
-   "vault_waiting": 14,
-   "posted": 24,
+   "waiting": 13,
+   "vault_waiting": 13,
+   "posted": 25,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261223-1100-tt-memepermylastemail",
-     "title": "per my last email. the four scariest words in an office.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Work memes",
-      "hook": "pov"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-12-23T11:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261225-1100-tt-samoffer",
      "title": "sam missed the call. then saw the email.",
@@ -332,10 +317,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20270101-1100-tt-samdayone_1.jpg",
      "at": "2027-01-01T11:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270103-1100-tt-memerecruiterdm",
+     "title": "'great exposure' is not a salary.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Work memes",
+      "hook": "pov"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-03T11:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261223-1100-tt-memepermylastemail",
+     "title": "per my last email. the four scariest words in an office.",
+     "date": "2026-12-23",
+     "at": "2026-12-23T07:30:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-23T07:30:00.000Z, post 6b2a3ff1080fe2ef03b24202)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261221-1100-tt-samfinalinterview",
      "title": "'do you have any questions for us?' sam had prepared one.",
@@ -412,17 +423,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261211-1100-tt-samapplied_1.jpg"
-    },
-    {
-     "id": "vault/20261130-1900-tt-memereplyall",
-     "title": "reply all. goodbye.",
-     "date": "2026-11-30",
-     "at": "2026-11-30T11:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-30T11:00:00.000Z, post 6b0c1959c0909a51061782d5)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {
