@@ -568,21 +568,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**16 waiting** (16 from the vault). 16 posted by the system so far.
-
-### vault/20261223-1900-tt-probationvidep5
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-maya followed the footsteps up to floor 9. she wasn't supposed to. (ep 5)
-
-#scarystories #officehorror #animation #story #corporatelife #horrorstory
-```
-
-</details>
+**15 waiting** (15 from the vault). 17 posted by the system so far.
 
 ### vault/20261225-1900-tt-probationvidep6
 

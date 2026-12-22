@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:01:51Z",
+ "updated": "2026-12-22T22:14:52Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -779,28 +779,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 16,
-   "vault_waiting": 16,
-   "posted": 16,
+   "waiting": 15,
+   "vault_waiting": 15,
+   "posted": 17,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261223-1900-tt-probationvidep5",
-     "title": "maya followed the footsteps up to floor 9. she wasn't supposed to. (ep 5)",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Probation",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-12-23T19:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261225-1900-tt-probationvidep6",
      "title": "her probation review had one question. nobody had ever answered it like this. (ep 6)",
@@ -875,10 +860,36 @@
      "cover": null,
      "at": "2027-01-01T19:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270103-1900-tt-lastinterviewvidep3",
+     "title": "dev told the truth about his weakness. a door opened. (ep 3)",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "The Last Interview",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-03T19:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261223-1900-tt-probationvidep5",
+     "title": "maya followed the footsteps up to floor 9. she wasn't supposed to. (ep 5)",
+     "date": "2026-12-23",
+     "at": "2026-12-23T19:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-23T19:00:00.000Z, post 6b2af6570e2d6912ecaf181a)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261221-1900-tt-probationvidep4",
      "title": "the desk next to maya's was always empty. the chair was always warm. (ep 4)",
@@ -955,17 +966,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261211-1900-tt-probationep1_1.jpg"
-    },
-    {
-     "id": "vault/20261130-1100-tt-theothercandidateep4thedeal",
-     "title": "part 4. they offered you a deal. read clause nine.",
-     "date": "2026-11-30",
-     "at": "2026-11-30T15:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-30T15:00:00.000Z, post 6b0c8eb6f3fb620256667827)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {
