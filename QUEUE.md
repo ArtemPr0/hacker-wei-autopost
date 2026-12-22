@@ -4,21 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**14 waiting** (14 from the vault). 64 posted by the system so far.
-
-### vault/20261223-1500-tt-hackalumni
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-the warmest connection you have. most grads never use it.
-
-#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
-```
-
-</details>
+**13 waiting** (13 from the vault). 65 posted by the system so far.
 
 ### vault/20261225-1500-tt-hackcompanieshouse
 
@@ -390,21 +376,7 @@ graduate role. 3 years experience. make it make sense.
 
 ## The Only Wei
 
-**14 waiting** (14 from the vault). 16 posted by the system so far.
-
-### vault/20261223-1100-tt-muskodds
-
-<a href="vault/only/20261223-1100-tt-muskodds_1.jpg"><img src="vault/only/20261223-1100-tt-muskodds_1.jpg" width="110"></a> <a href="vault/only/20261223-1100-tt-muskodds_2.jpg"><img src="vault/only/20261223-1100-tt-muskodds_2.jpg" width="110"></a> <a href="vault/only/20261223-1100-tt-muskodds_3.jpg"><img src="vault/only/20261223-1100-tt-muskodds_3.jpg" width="110"></a> <a href="vault/only/20261223-1100-tt-muskodds_4.jpg"><img src="vault/only/20261223-1100-tt-muskodds_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-spacex failed three times before it reached orbit. this is how musk explained carrying on.
-
-#elonmusk #quotes #mindset #careeradvice #graduates
-```
-
-</details>
+**13 waiting** (13 from the vault). 17 posted by the system so far.
 
 ### vault/20261225-1100-tt-gateslousyteachervideo
 

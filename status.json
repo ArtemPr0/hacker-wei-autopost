@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:16:44Z",
+ "updated": "2026-12-22T17:01:51Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,28 +24,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 14,
-   "vault_waiting": 14,
-   "posted": 64,
+   "waiting": 13,
+   "vault_waiting": 13,
+   "posted": 65,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261223-1500-tt-hackalumni",
-     "title": "the warmest connection you have. most grads never use it.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-12-23T15:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261225-1500-tt-hackcompanieshouse",
      "title": "if they want money from you, it's not a job.",
@@ -120,10 +105,36 @@
      "cover": null,
      "at": "2027-01-01T15:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270103-1500-tt-hackrecruiterfind",
+     "title": "a 2 line message can move you up the pile.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-03T15:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261223-1500-tt-hackalumni",
+     "title": "the warmest connection you have. most grads never use it.",
+     "date": "2026-12-23",
+     "at": "2026-12-23T11:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-23T11:00:00.000Z, post 6b2aace5d98eb5b0fea2a976)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261221-1500-tt-hackpastweek",
      "title": "old adverts waste your evenings. filter them out.",
@@ -197,17 +208,6 @@
      "at": "2026-12-08T17:00:00Z",
      "instagram": false,
      "tiktok": "sent (scheduled in Buffer for 2026-12-08T17:00:00.000Z, post 6b17472a61413e7533a19d0f)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
-    },
-    {
-     "id": "051",
-     "title": "Found a graduate scheme closing soon? Do not rush and send a messy application. Use these 5 rules instead.",
-     "date": "2026-12-08",
-     "at": "2026-12-08T11:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-08T11:00:00.000Z, post 6b174729471145638bda49dd)",
      "timed": true,
      "by_hand": false,
      "cover": null
@@ -448,28 +448,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 14,
-   "vault_waiting": 14,
-   "posted": 16,
+   "waiting": 13,
+   "vault_waiting": 13,
+   "posted": 17,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261223-1100-tt-muskodds",
-     "title": "spacex failed three times before it reached orbit. this is how musk explained carrying on.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Real quotes",
-      "hook": "number"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261223-1100-tt-muskodds_1.jpg",
-     "at": "2026-12-23T11:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261225-1100-tt-gateslousyteachervideo",
      "title": "bill gates thinks success is a bad teacher. here's why that's good news after a rejection.",
@@ -544,10 +529,36 @@
      "cover": null,
      "at": "2027-01-01T11:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270103-1100-tt-buffettsleep",
+     "title": "even warren buffett won't trade his sleep for more money. remember that in january.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Real quotes",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20270103-1100-tt-buffettsleep_1.jpg",
+     "at": "2027-01-03T11:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261223-1100-tt-muskodds",
+     "title": "spacex failed three times before it reached orbit. this is how musk explained carrying on.",
+     "date": "2026-12-23",
+     "at": "2026-12-23T15:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-23T15:00:00.000Z, post 6b2aaceaa43febbcaf823163)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261223-1100-tt-muskodds_1.jpg"
+    },
     {
      "id": "vault/20261221-1100-tt-obamaaskforhelpvideo",
      "title": "michelle obama's best career advice is something most of us are too proud to do.",
@@ -624,17 +635,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261211-1100-tt-bezoskindness_1.jpg"
-    },
-    {
-     "id": "vault/20261130-1500-tt-unwrittenrulepromotion",
-     "title": "the unwritten rule of corporate life",
-     "date": "2026-11-30",
-     "at": "2026-11-30T15:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-11-30T15:00:00.000Z, post 6b0c8eb429c771e720d67e0f)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {

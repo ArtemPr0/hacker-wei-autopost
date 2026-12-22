@@ -597,6 +597,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-21T11:00:00.000Z, post 6b27d9dcc7a6e541bd3b19a7)",
    "planned_at": "2026-12-21T15:00:00Z"
+  },
+  {
+   "post": "vault/20261223-1500-tt-hackalumni",
+   "date": "2026-12-23",
+   "at": "2026-12-23T11:00:00Z",
+   "media_id": null,
+   "title": "the warmest connection you have. most grads never use it.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-23T11:00:00.000Z, post 6b2aace5d98eb5b0fea2a976)",
+   "planned_at": "2026-12-23T15:00:00Z"
   }
  ]
 }
