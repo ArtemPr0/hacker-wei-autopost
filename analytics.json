@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T18:01:40Z",
+"updated": "2026-12-23T23:20:06Z",
 "days": 90,
 "channels": [
 {
@@ -5156,6 +5156,28 @@
 }
 ],
 "posts": [
+{
+"id": "6b2af6570e2d6912ecaf181a",
+"at": "2026-12-23T19:04:07.101Z",
+"text": "maya followed the footsteps up to floor 9. she wasn't supposed to. (ep 5)",
+"link": "https://tiktok.com/@wei.stories5/video/7722577090901478695",
+"thumb": "https://images.buffer.com/thumbnail/5f3kKes5zLbKxYdjJi8ux2KLw-taFLiL4lltYIkcnkY?url=https%3A%2F%2Fraw.githubusercontent.com%2FArtemPr0%2Fhacker-wei-autopost%2Fcc6a28773f3ec9aadff66805a871c8a58685bf4e%2Fvault%2Fstories%2F20261223-1900-tt-probationvidep5.mp4",
+"metrics": {
+"reactions": 0,
+"comments": 0,
+"engagementRate": 0,
+"views": 0,
+"shares": 0,
+"reach": 0,
+"totalTimeWatched": 0,
+"averageTimeWatched": 0
+},
+"metrics_at": "2026-12-22T22:14:47.205Z",
+"fmt": "video",
+"series": "Probation",
+"hook": "statement",
+"tagged": true
+},
 {
 "id": "6b2858a30a2e7b2b42a08b3b",
 "at": "2026-12-21T19:05:07.260Z",
