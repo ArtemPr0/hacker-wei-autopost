@@ -4,21 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**13 waiting** (13 from the vault). 65 posted by the system so far.
-
-### vault/20261225-1500-tt-hackcompanieshouse
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-if they want money from you, it's not a job.
-
-#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
-```
-
-</details>
+**12 waiting** (12 from the vault). 66 posted by the system so far.
 
 ### vault/20261227-1500-tt-hackglassdoorinterview
 
@@ -190,21 +176,7 @@ managers often post on linkedin before the advert goes up.
 
 ## Pirate Wei
 
-**13 waiting** (13 from the vault). 25 posted by the system so far.
-
-### vault/20261225-1100-tt-samoffer
-
-<a href="vault/pirate/20261225-1100-tt-samoffer_1.jpg"><img src="vault/pirate/20261225-1100-tt-samoffer_1.jpg" width="110"></a> <a href="vault/pirate/20261225-1100-tt-samoffer_2.jpg"><img src="vault/pirate/20261225-1100-tt-samoffer_2.jpg" width="110"></a> <a href="vault/pirate/20261225-1100-tt-samoffer_3.jpg"><img src="vault/pirate/20261225-1100-tt-samoffer_3.jpg" width="110"></a> <a href="vault/pirate/20261225-1100-tt-samoffer_4.jpg"><img src="vault/pirate/20261225-1100-tt-samoffer_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-sam missed the call. then saw the email.
-
-#joboffer #graduatejobs #storytime #jobsearch #christmas
-```
-
-</details>
+**12 waiting** (12 from the vault). 26 posted by the system so far.
 
 ### vault/20261227-1100-tt-memeoutofoffice
 
