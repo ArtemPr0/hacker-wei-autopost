@@ -348,21 +348,7 @@ graduate role. 3 years experience. make it make sense.
 
 ## The Only Wei
 
-**13 waiting** (13 from the vault). 17 posted by the system so far.
-
-### vault/20261225-1100-tt-gateslousyteachervideo
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-bill gates thinks success is a bad teacher. here's why that's good news after a rejection.
-
-#billgates #quotes #mindset #careeradvice #graduates
-```
-
-</details>
+**12 waiting** (12 from the vault). 18 posted by the system so far.
 
 ### vault/20261227-1100-tt-buffetttree
 
@@ -540,21 +526,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**15 waiting** (15 from the vault). 17 posted by the system so far.
-
-### vault/20261225-1900-tt-probationvidep6
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-her probation review had one question. nobody had ever answered it like this. (ep 6)
-
-#scarystories #officehorror #animation #story #corporatelife #horrorstory
-```
-
-</details>
+**14 waiting** (14 from the vault). 18 posted by the system so far.
 
 ### vault/20261227-1900-tt-probationvidep7
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:47:25Z",
+ "updated": "2026-12-24T19:01:09Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -448,28 +448,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 13,
-   "vault_waiting": 13,
-   "posted": 17,
+   "waiting": 12,
+   "vault_waiting": 12,
+   "posted": 18,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261225-1100-tt-gateslousyteachervideo",
-     "title": "bill gates thinks success is a bad teacher. here's why that's good news after a rejection.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Real quotes",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-12-25T11:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261227-1100-tt-buffetttree",
      "title": "the warren buffett line about trees that explains your whole career.",
@@ -544,10 +529,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20270103-1100-tt-buffettsleep_1.jpg",
      "at": "2027-01-03T11:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270104-1100-tt-buffettactivityvideo",
+     "title": "mass applying or tailoring every one? warren buffett settled it in 1998.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Real quotes",
+      "hook": "number"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-04T11:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261225-1100-tt-gateslousyteachervideo",
+     "title": "bill gates thinks success is a bad teacher. here's why that's good news after a rejection.",
+     "date": "2026-12-25",
+     "at": "2026-12-25T15:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-25T15:00:00.000Z, post 6b2d6be89b795f9a8dbb8207)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261223-1100-tt-muskodds",
      "title": "spacex failed three times before it reached orbit. this is how musk explained carrying on.",
@@ -624,17 +635,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261213-1100-tt-rowlingfailure_1.jpg"
-    },
-    {
-     "id": "vault/20261211-1100-tt-bezoskindness",
-     "title": "jeff bezos made his grandmother cry when he was 10. his grandfather's reply stuck with him for life.",
-     "date": "2026-12-11",
-     "at": "2026-12-11T15:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-11T15:00:00.000Z, post 6b1b7ce58bef3245b3570427)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261211-1100-tt-bezoskindness_1.jpg"
     }
    ],
    "connected": {
@@ -779,28 +779,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 15,
-   "vault_waiting": 15,
-   "posted": 17,
+   "waiting": 14,
+   "vault_waiting": 14,
+   "posted": 18,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261225-1900-tt-probationvidep6",
-     "title": "her probation review had one question. nobody had ever answered it like this. (ep 6)",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Probation",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-12-25T19:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261227-1900-tt-probationvidep7",
      "title": "maya finally found rule 40. it was in her contract all along. (ep 7)",
@@ -875,10 +860,36 @@
      "cover": null,
      "at": "2027-01-03T19:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270104-1900-tt-lastinterviewvidep4",
+     "title": "the waiting room was full of candidates. all of them were him. (ep 4)",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "The Last Interview",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-04T19:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261225-1900-tt-probationvidep6",
+     "title": "her probation review had one question. nobody had ever answered it like this. (ep 6)",
+     "date": "2026-12-25",
+     "at": "2026-12-25T19:00:00Z",
+     "instagram": false,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-25T19:00:00.000Z, post 6b2d6beb799bc4be8f31e15a)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261223-1900-tt-probationvidep5",
      "title": "maya followed the footsteps up to floor 9. she wasn't supposed to. (ep 5)",
@@ -955,17 +966,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261213-1900-tt-probationep2_1.jpg"
-    },
-    {
-     "id": "vault/20261211-1900-tt-probationep1",
-     "title": "maya started a new job. the office was on a floor the lift didn't go to. (ep 1)",
-     "date": "2026-12-11",
-     "at": "2026-12-11T19:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-11T19:00:00.000Z, post 6b1b7ce604d05f6a736d6ff5)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261211-1900-tt-probationep1_1.jpg"
     }
    ],
    "connected": {

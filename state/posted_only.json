@@ -169,6 +169,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-23T15:00:00.000Z, post 6b2aaceaa43febbcaf823163)",
    "planned_at": "2026-12-23T11:00:00Z"
+  },
+  {
+   "post": "vault/20261225-1100-tt-gateslousyteachervideo",
+   "date": "2026-12-25",
+   "at": "2026-12-25T15:00:00Z",
+   "media_id": null,
+   "title": "bill gates thinks success is a bad teacher. here's why that's good news after a rejection.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-25T15:00:00.000Z, post 6b2d6be89b795f9a8dbb8207)",
+   "planned_at": "2026-12-25T11:00:00Z"
   }
  ]
 }
