@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:06:52Z",
+ "updated": "2026-12-25T18:59:51Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -214,7 +214,7 @@
     }
    ],
    "connected": {
-    "instagram": false,
+    "instagram": true,
     "tiktok": true
    }
   },
@@ -426,7 +426,7 @@
     }
    ],
    "connected": {
-    "instagram": false,
+    "instagram": true,
     "tiktok": true
    }
   },
@@ -638,7 +638,7 @@
     }
    ],
    "connected": {
-    "instagram": false,
+    "instagram": true,
     "tiktok": true
    }
   },
@@ -969,7 +969,7 @@
     }
    ],
    "connected": {
-    "instagram": false,
+    "instagram": true,
     "tiktok": true
    }
   },
@@ -1094,7 +1094,7 @@
    ],
    "recent": [],
    "connected": {
-    "instagram": false,
+    "instagram": true,
     "tiktok": true
    }
   },
@@ -1114,7 +1114,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 19:00 UTC today (best two windows plus one new time)",
    "waiting": 15,
    "vault_waiting": 15,
    "posted": 36,
@@ -1305,7 +1305,7 @@
     }
    ],
    "connected": {
-    "instagram": false
+    "instagram": true
    }
   },
   {
@@ -1324,7 +1324,7 @@
    "has_writer": false,
    "active": true,
    "paused": false,
-   "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
+   "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
    "waiting": 11,
    "vault_waiting": 11,
    "posted": 7,
@@ -1504,7 +1504,7 @@
     }
    ],
    "connected": {
-    "instagram": false
+    "instagram": true
    }
   },
   {
@@ -1715,8 +1715,8 @@
     }
    ],
    "connected": {
-    "instagram": false,
-    "linkedin": false
+    "instagram": true,
+    "linkedin": true
    }
   },
   {
@@ -1803,6 +1803,15 @@
   "tiktok yourareunemployed",
   "tiktok pathwei_ai",
   "tiktok pirate.wei",
-  "tiktok wei.stories5"
+  "tiktok wei.stories5",
+  "instagram weigradjobs",
+  "instagram pirate.wei",
+  "instagram hacker.weii",
+  "instagram pathwei.ai",
+  "instagram cheff.wei",
+  "instagram weistories",
+  "linkedin mr-wei",
+  "instagram mr.pathwei",
+  "instagram pathwei.app"
  ]
 }
