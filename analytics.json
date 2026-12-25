@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T14:57:35Z",
+"updated": "2026-12-25T18:06:42Z",
 "days": 90,
 "channels": [
 {
@@ -20,6 +20,28 @@
 }
 ],
 "posts": [
+{
+"id": "6b2d6be89b795f9a8dbb8207",
+"at": "2026-12-25T15:04:14.768Z",
+"text": "bill gates thinks success is a bad teacher. here's why that's good news after a rejection.",
+"link": "https://tiktok.com/@the.only.wei/video/7723257383077596449",
+"thumb": "https://images.buffer.com/thumbnail/Y3pdN5ipkQpThs2clBGqZ3zimxLSe7aolUOUrFD6St0?url=https%3A%2F%2Fraw.githubusercontent.com%2FArtemPr0%2Fhacker-wei-autopost%2Fdf1ad9d096a9368f5ac21499a7789851c70a2b12%2Fvault%2Fonly%2F20261225-1100-tt-gateslousyteachervideo.mp4",
+"metrics": {
+"reactions": 0,
+"comments": 0,
+"engagementRate": 0,
+"views": 0,
+"shares": 0,
+"reach": 0,
+"totalTimeWatched": 0,
+"averageTimeWatched": 0
+},
+"metrics_at": "2026-12-24T19:00:56.988Z",
+"fmt": "video",
+"series": "Real quotes",
+"hook": "statement",
+"tagged": true
+},
 {
 "id": "6b2aaceaa43febbcaf823163",
 "at": "2026-12-23T15:05:45.477Z",
@@ -5890,5 +5912,21 @@
 "BUFFER_API_KEY_4: Buffer HTTP 401: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
 "BUFFER_API_KEY_5: Buffer HTTP 401: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
 ],
-"alerts": []
+"alerts": [
+{
+"kind": "key",
+"channel": "BUFFER_API_KEY_3",
+"reason": "Buffer API key expired or revoked"
+},
+{
+"kind": "key",
+"channel": "BUFFER_API_KEY_4",
+"reason": "Buffer API key expired or revoked"
+},
+{
+"kind": "key",
+"channel": "BUFFER_API_KEY_5",
+"reason": "Buffer API key expired or revoked"
+}
+]
 }

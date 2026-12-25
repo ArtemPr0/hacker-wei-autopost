@@ -176,7 +176,7 @@ managers often post on linkedin before the advert goes up.
 
 ## Pirate Wei
 
-**12 waiting** (12 from the vault). 26 posted by the system so far.
+**13 waiting** (13 from the vault). 26 posted by the system so far.
 
 ### vault/20261227-1100-tt-memeoutofoffice
 
@@ -188,6 +188,20 @@ managers often post on linkedin before the advert goes up.
 set up an out of office for my lunch break. felt powerful.
 
 #firstjob #corporatelife #officememes #workhumor #graduates
+```
+
+</details>
+
+### vault/20261227-1100-tt-samfinalinterviewretry
+
+<a href="vault/pirate/20261227-1100-tt-samfinalinterviewretry_1.jpg"><img src="vault/pirate/20261227-1100-tt-samfinalinterviewretry_1.jpg" width="110"></a> <a href="vault/pirate/20261227-1100-tt-samfinalinterviewretry_2.jpg"><img src="vault/pirate/20261227-1100-tt-samfinalinterviewretry_2.jpg" width="110"></a> <a href="vault/pirate/20261227-1100-tt-samfinalinterviewretry_3.jpg"><img src="vault/pirate/20261227-1100-tt-samfinalinterviewretry_3.jpg" width="110"></a> <a href="vault/pirate/20261227-1100-tt-samfinalinterviewretry_4.jpg"><img src="vault/pirate/20261227-1100-tt-samfinalinterviewretry_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+'do you have any questions for us?' sam had prepared one.
+
+#interviewtips #finalinterview #graduatejobs #storytime #jobsearch
 ```
 
 </details>
@@ -348,7 +362,21 @@ graduate role. 3 years experience. make it make sense.
 
 ## The Only Wei
 
-**12 waiting** (12 from the vault). 18 posted by the system so far.
+**13 waiting** (13 from the vault). 18 posted by the system so far.
+
+### vault/20261227-1100-tt-buffettreputationretry
+
+<a href="vault/only/20261227-1100-tt-buffettreputationretry_1.jpg"><img src="vault/only/20261227-1100-tt-buffettreputationretry_1.jpg" width="110"></a> <a href="vault/only/20261227-1100-tt-buffettreputationretry_2.jpg"><img src="vault/only/20261227-1100-tt-buffettreputationretry_2.jpg" width="110"></a> <a href="vault/only/20261227-1100-tt-buffettreputationretry_3.jpg"><img src="vault/only/20261227-1100-tt-buffettreputationretry_3.jpg" width="110"></a> <a href="vault/only/20261227-1100-tt-buffettreputationretry_4.jpg"><img src="vault/only/20261227-1100-tt-buffettreputationretry_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+the warren buffett line every graduate should read before their first day.
+
+#warrenbuffett #quotes #mindset #careeradvice #graduates
+```
+
+</details>
 
 ### vault/20261227-1100-tt-buffetttree
 
@@ -788,37 +816,9 @@ recruiters every single week with a new rule
 
 **15 waiting** (15 from the vault). 36 posted by the system so far.
 
-### vault/20261221-1700-ig-sausagecasserole
+### vault/20261227-1700-ig-applecrumble
 
-<a href="vault/chef/20261221-1700-ig-sausagecasserole_1.jpg"><img src="vault/chef/20261221-1700-ig-sausagecasserole_1.jpg" width="110"></a> <a href="vault/chef/20261221-1700-ig-sausagecasserole_2.jpg"><img src="vault/chef/20261221-1700-ig-sausagecasserole_2.jpg" width="110"></a> <a href="vault/chef/20261221-1700-ig-sausagecasserole_3.jpg"><img src="vault/chef/20261221-1700-ig-sausagecasserole_3.jpg" width="110"></a> <a href="vault/chef/20261221-1700-ig-sausagecasserole_4.jpg"><img src="vault/chef/20261221-1700-ig-sausagecasserole_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Cosy, cheap and made in one pan. Sausage and bean casserole for two, or one with leftovers for tomorrow.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
-
-### vault/20261223-1700-ig-spanishomelette
-
-<a href="vault/chef/20261223-1700-ig-spanishomelette_1.jpg"><img src="vault/chef/20261223-1700-ig-spanishomelette_1.jpg" width="110"></a> <a href="vault/chef/20261223-1700-ig-spanishomelette_2.jpg"><img src="vault/chef/20261223-1700-ig-spanishomelette_2.jpg" width="110"></a> <a href="vault/chef/20261223-1700-ig-spanishomelette_3.jpg"><img src="vault/chef/20261223-1700-ig-spanishomelette_3.jpg" width="110"></a> <a href="vault/chef/20261223-1700-ig-spanishomelette_4.jpg"><img src="vault/chef/20261223-1700-ig-spanishomelette_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Eggs, potatoes, an onion. The Spanish omelette is proof that cheap food can be the best food.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
-
-### vault/20261225-1700-ig-applecrumble
-
-<a href="vault/chef/20261225-1700-ig-applecrumble_1.jpg"><img src="vault/chef/20261225-1700-ig-applecrumble_1.jpg" width="110"></a> <a href="vault/chef/20261225-1700-ig-applecrumble_2.jpg"><img src="vault/chef/20261225-1700-ig-applecrumble_2.jpg" width="110"></a> <a href="vault/chef/20261225-1700-ig-applecrumble_3.jpg"><img src="vault/chef/20261225-1700-ig-applecrumble_3.jpg" width="110"></a> <a href="vault/chef/20261225-1700-ig-applecrumble_4.jpg"><img src="vault/chef/20261225-1700-ig-applecrumble_4.jpg" width="110"></a>
+<a href="vault/chef/20261227-1700-ig-applecrumble_1.jpg"><img src="vault/chef/20261227-1700-ig-applecrumble_1.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-applecrumble_2.jpg"><img src="vault/chef/20261227-1700-ig-applecrumble_2.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-applecrumble_3.jpg"><img src="vault/chef/20261227-1700-ig-applecrumble_3.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-applecrumble_4.jpg"><img src="vault/chef/20261227-1700-ig-applecrumble_4.jpg" width="110"></a>
 
 <details><summary>Caption</summary>
 
@@ -838,6 +838,34 @@ Merry Christmas from Chef Wei. A warm apple crumble for one, because you deserve
 
 ```
 Don't bin the Christmas leftovers. Bubble and squeak with a fried egg is the best meal of the week.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20261227-1700-ig-sausagecasserole
+
+<a href="vault/chef/20261227-1700-ig-sausagecasserole_1.jpg"><img src="vault/chef/20261227-1700-ig-sausagecasserole_1.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-sausagecasserole_2.jpg"><img src="vault/chef/20261227-1700-ig-sausagecasserole_2.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-sausagecasserole_3.jpg"><img src="vault/chef/20261227-1700-ig-sausagecasserole_3.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-sausagecasserole_4.jpg"><img src="vault/chef/20261227-1700-ig-sausagecasserole_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Cosy, cheap and made in one pan. Sausage and bean casserole for two, or one with leftovers for tomorrow.
+
+#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
+```
+
+</details>
+
+### vault/20261227-1700-ig-spanishomelette
+
+<a href="vault/chef/20261227-1700-ig-spanishomelette_1.jpg"><img src="vault/chef/20261227-1700-ig-spanishomelette_1.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-spanishomelette_2.jpg"><img src="vault/chef/20261227-1700-ig-spanishomelette_2.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-spanishomelette_3.jpg"><img src="vault/chef/20261227-1700-ig-spanishomelette_3.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-spanishomelette_4.jpg"><img src="vault/chef/20261227-1700-ig-spanishomelette_4.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+Eggs, potatoes, an onion. The Spanish omelette is proof that cheap food can be the best food.
 
 #studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
 ```
@@ -1000,44 +1028,30 @@ A warm chocolate cake in two minutes, made in a mug. Under 50p.
 
 ## Pathwei App
 
-**12 waiting** (12 from the vault). 7 posted by the system so far.
+**11 waiting** (11 from the vault). 7 posted by the system so far.
 
-### vault/20261221-1500-ig-christmasapplications
+### vault/20261228-1500-ig-newyearcvreset
 
-<a href="vault/pathweiapp/20261221-1500-ig-christmasapplications_1.jpg"><img src="vault/pathweiapp/20261221-1500-ig-christmasapplications_1.jpg" width="110"></a> <a href="vault/pathweiapp/20261221-1500-ig-christmasapplications_2.jpg"><img src="vault/pathweiapp/20261221-1500-ig-christmasapplications_2.jpg" width="110"></a> <a href="vault/pathweiapp/20261221-1500-ig-christmasapplications_3.jpg"><img src="vault/pathweiapp/20261221-1500-ig-christmasapplications_3.jpg" width="110"></a> <a href="vault/pathweiapp/20261221-1500-ig-christmasapplications_4.jpg"><img src="vault/pathweiapp/20261221-1500-ig-christmasapplications_4.jpg" width="110"></a> <a href="vault/pathweiapp/20261221-1500-ig-christmasapplications_5.jpg"><img src="vault/pathweiapp/20261221-1500-ig-christmasapplications_5.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-The quiet weeks before January are the best time to get ahead. Three ways to use them (one of them is rest).
-
-#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
-```
-
-</details>
-
-### vault/20261223-1500-ig-questionstoask
-
-<a href="vault/pathweiapp/20261223-1500-ig-questionstoask_1.jpg"><img src="vault/pathweiapp/20261223-1500-ig-questionstoask_1.jpg" width="110"></a> <a href="vault/pathweiapp/20261223-1500-ig-questionstoask_2.jpg"><img src="vault/pathweiapp/20261223-1500-ig-questionstoask_2.jpg" width="110"></a> <a href="vault/pathweiapp/20261223-1500-ig-questionstoask_3.jpg"><img src="vault/pathweiapp/20261223-1500-ig-questionstoask_3.jpg" width="110"></a> <a href="vault/pathweiapp/20261223-1500-ig-questionstoask_4.jpg"><img src="vault/pathweiapp/20261223-1500-ig-questionstoask_4.jpg" width="110"></a> <a href="vault/pathweiapp/20261223-1500-ig-questionstoask_5.jpg"><img src="vault/pathweiapp/20261223-1500-ig-questionstoask_5.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-The last question of every interview is your chance to stand out. Three to have ready.
-
-#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
-```
-
-</details>
-
-### vault/20261225-1500-ig-newyearcvreset
-
-<a href="vault/pathweiapp/20261225-1500-ig-newyearcvreset_1.jpg"><img src="vault/pathweiapp/20261225-1500-ig-newyearcvreset_1.jpg" width="110"></a> <a href="vault/pathweiapp/20261225-1500-ig-newyearcvreset_2.jpg"><img src="vault/pathweiapp/20261225-1500-ig-newyearcvreset_2.jpg" width="110"></a> <a href="vault/pathweiapp/20261225-1500-ig-newyearcvreset_3.jpg"><img src="vault/pathweiapp/20261225-1500-ig-newyearcvreset_3.jpg" width="110"></a> <a href="vault/pathweiapp/20261225-1500-ig-newyearcvreset_4.jpg"><img src="vault/pathweiapp/20261225-1500-ig-newyearcvreset_4.jpg" width="110"></a> <a href="vault/pathweiapp/20261225-1500-ig-newyearcvreset_5.jpg"><img src="vault/pathweiapp/20261225-1500-ig-newyearcvreset_5.jpg" width="110"></a>
+<a href="vault/pathweiapp/20261228-1500-ig-newyearcvreset_1.jpg"><img src="vault/pathweiapp/20261228-1500-ig-newyearcvreset_1.jpg" width="110"></a> <a href="vault/pathweiapp/20261228-1500-ig-newyearcvreset_2.jpg"><img src="vault/pathweiapp/20261228-1500-ig-newyearcvreset_2.jpg" width="110"></a> <a href="vault/pathweiapp/20261228-1500-ig-newyearcvreset_3.jpg"><img src="vault/pathweiapp/20261228-1500-ig-newyearcvreset_3.jpg" width="110"></a> <a href="vault/pathweiapp/20261228-1500-ig-newyearcvreset_4.jpg"><img src="vault/pathweiapp/20261228-1500-ig-newyearcvreset_4.jpg" width="110"></a> <a href="vault/pathweiapp/20261228-1500-ig-newyearcvreset_5.jpg"><img src="vault/pathweiapp/20261228-1500-ig-newyearcvreset_5.jpg" width="110"></a>
 
 <details><summary>Caption</summary>
 
 ```
 Before the January rush, give your CV a proper reset. Three changes that make the biggest difference.
+
+#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
+```
+
+</details>
+
+### vault/20261228-1500-ig-questionstoask
+
+<a href="vault/pathweiapp/20261228-1500-ig-questionstoask_1.jpg"><img src="vault/pathweiapp/20261228-1500-ig-questionstoask_1.jpg" width="110"></a> <a href="vault/pathweiapp/20261228-1500-ig-questionstoask_2.jpg"><img src="vault/pathweiapp/20261228-1500-ig-questionstoask_2.jpg" width="110"></a> <a href="vault/pathweiapp/20261228-1500-ig-questionstoask_3.jpg"><img src="vault/pathweiapp/20261228-1500-ig-questionstoask_3.jpg" width="110"></a> <a href="vault/pathweiapp/20261228-1500-ig-questionstoask_4.jpg"><img src="vault/pathweiapp/20261228-1500-ig-questionstoask_4.jpg" width="110"></a> <a href="vault/pathweiapp/20261228-1500-ig-questionstoask_5.jpg"><img src="vault/pathweiapp/20261228-1500-ig-questionstoask_5.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+The last question of every interview is your chance to stand out. Three to have ready.
 
 #graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
 ```
@@ -1172,11 +1186,11 @@ A phone screen is usually 15 to 30 minutes. Here's how to make it count.
 
 ## Mr Wei
 
-**24 waiting** (24 from the vault). 17 posted by the system so far.
+**20 waiting** (20 from the vault). 17 posted by the system so far.
 
-### vault/20261221-1900-ig-outuntiljanuary
+### vault/20261227-1900-ig-outuntiljanuary
 
-<a href="vault/mrpathwei/20261221-1900-ig-outuntiljanuary_1.jpg"><img src="vault/mrpathwei/20261221-1900-ig-outuntiljanuary_1.jpg" width="110"></a>
+<a href="vault/mrpathwei/20261227-1900-ig-outuntiljanuary_1.jpg"><img src="vault/mrpathwei/20261227-1900-ig-outuntiljanuary_1.jpg" width="110"></a>
 
 <details><summary>Caption</summary>
 
@@ -1186,9 +1200,9 @@ out of office until january
 
 </details>
 
-### vault/20261222-0845-li-yearinnumbers
+### vault/20261228-0845-li-yearinnumbers
 
-<a href="vault/mrpathwei/20261222-0845-li-yearinnumbers_1.jpg"><img src="vault/mrpathwei/20261222-0845-li-yearinnumbers_1.jpg" width="110"></a>
+<a href="vault/mrpathwei/20261228-0845-li-yearinnumbers_1.jpg"><img src="vault/mrpathwei/20261228-0845-li-yearinnumbers_1.jpg" width="110"></a>
 
 <details><summary>Caption</summary>
 
@@ -1213,77 +1227,6 @@ What number would you add to yours?
 
 Regards,
 Mr Wei
-```
-
-</details>
-
-### vault/20261223-0845-li-christmasbox
-
-<a href="vault/mrpathwei/20261223-0845-li-christmasbox_1.jpg"><img src="vault/mrpathwei/20261223-0845-li-christmasbox_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-My mother asked what I wanted for Christmas.
-
-I said a graduate job.
-
-She posted me back to Earth in a box. Inside was a note: "Try again in January."
-
-Most people pause their job search in December. I paused mine by accident. I was in a box.
-
-What are you asking for this Christmas?
-
-Regards,
-Mr Wei
-```
-
-</details>
-
-### vault/20261223-1900-ig-officeparty
-
-<a href="vault/mrpathwei/20261223-1900-ig-officeparty_1.jpg"><img src="vault/mrpathwei/20261223-1900-ig-officeparty_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-went to an office christmas party. i don't work here
-```
-
-</details>
-
-### vault/20261224-0845-li-outofoffice
-
-<a href="vault/mrpathwei/20261224-0845-li-outofoffice_1.jpg"><img src="vault/mrpathwei/20261224-0845-li-outofoffice_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Out-of-office replies I received this week:
-
-"I am away until 4 January."
-"I am away until 5 January."
-"I am away. Please contact my colleague." (Also away.)
-"I am currently out of the office with limited access to email." (Replied in 4 minutes. Rejection.)
-
-On my planet we do not have an out-of-office. We have an out-of-orbit. It is mostly the same.
-
-Happy Christmas Eve to everyone still checking their inbox.
-
-Regards,
-Mr Wei
-```
-
-</details>
-
-### vault/20261225-1900-ig-merrychristmas
-
-<a href="vault/mrpathwei/20261225-1900-ig-merrychristmas_1.jpg"><img src="vault/mrpathwei/20261225-1900-ig-merrychristmas_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-merry christmas from a very unemployed alien
 ```
 
 </details>
@@ -1545,7 +1488,78 @@ Mr Wei
 
 </details>
 
-...and 4 more after these.
+### vault/20270113-0845-li-askedforfeedback
+
+<a href="vault/mrpathwei/20270113-0845-li-askedforfeedback_1.jpg"><img src="vault/mrpathwei/20270113-0845-li-askedforfeedback_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+I asked a company for feedback after a rejection.
+
+They replied:
+
+"Unfortunately, due to the high volume of applications, we are unable to provide individual feedback."
+
+So I asked for group feedback.
+
+They have not replied.
+
+To every recruiter who does give feedback: it helps more than you know. Thank you.
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20270113-1900-ig-commutehome
+
+<a href="vault/mrpathwei/20270113-1900-ig-commutehome_1.jpg"><img src="vault/mrpathwei/20270113-1900-ig-commutehome_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+commuting home from a job i don't have
+```
+
+</details>
+
+### vault/20270114-0845-li-januaryinnumbers
+
+<a href="vault/mrpathwei/20270114-0845-li-januaryinnumbers_1.jpg"><img src="vault/mrpathwei/20270114-0845-li-januaryinnumbers_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+My January so far, in numbers:
+
+Applications sent: 9 (down from 31 in November)
+Replies: 4 (up from 2)
+Interviews: 1
+Buses taken to think about life: 6
+
+Fewer applications. More replies. I think this is what you call "quality over quantity".
+
+Is anyone else seeing the same thing this month?
+
+Regards,
+Mr Wei
+```
+
+</details>
+
+### vault/20270115-1900-ig-fridayqueue
+
+<a href="vault/mrpathwei/20270115-1900-ig-fridayqueue_1.jpg"><img src="vault/mrpathwei/20270115-1900-ig-fridayqueue_1.jpg" width="110"></a>
+
+<details><summary>Caption</summary>
+
+```
+friday coffee. still no lanyard
+```
+
+</details>
 
 ## Pathwei LinkedIn
 

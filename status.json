@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:57:43Z",
+ "updated": "2026-12-25T18:06:52Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -236,8 +236,8 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
-   "waiting": 12,
-   "vault_waiting": 12,
+   "waiting": 13,
+   "vault_waiting": 13,
    "posted": 26,
    "manual": false,
    "off": false,
@@ -255,6 +255,21 @@
      "video": true,
      "vault": true,
      "cover": null,
+     "at": "2026-12-27T11:00:00Z",
+     "platform": "tiktok"
+    },
+    {
+     "id": "vault/20261227-1100-tt-samfinalinterviewretry",
+     "title": "'do you have any questions for us?' sam had prepared one.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Sam's inbox",
+      "hook": "question"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261227-1100-tt-samfinalinterviewretry_1.jpg",
      "at": "2026-12-27T11:00:00Z",
      "platform": "tiktok"
     },
@@ -316,21 +331,6 @@
      "vault": true,
      "cover": null,
      "at": "2027-01-03T11:00:00Z",
-     "platform": "tiktok"
-    },
-    {
-     "id": "vault/20270104-1100-tt-memereference",
-     "title": "'they were there.' thanks for the reference.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Work memes",
-      "hook": "pov"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2027-01-04T11:00:00Z",
      "platform": "tiktok"
     }
    ],
@@ -448,13 +448,28 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 15:00 UTC today (best two windows plus one new time)",
-   "waiting": 12,
-   "vault_waiting": 12,
+   "waiting": 13,
+   "vault_waiting": 13,
    "posted": 18,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
+    {
+     "id": "vault/20261227-1100-tt-buffettreputationretry",
+     "title": "the warren buffett line every graduate should read before their first day.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Real quotes",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261227-1100-tt-buffettreputationretry_1.jpg",
+     "at": "2026-12-27T11:00:00Z",
+     "platform": "tiktok"
+    },
     {
      "id": "vault/20261227-1100-tt-buffetttree",
      "title": "the warren buffett line about trees that explains your whole career.",
@@ -528,21 +543,6 @@
      "vault": true,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20270103-1100-tt-buffettsleep_1.jpg",
      "at": "2027-01-03T11:00:00Z",
-     "platform": "tiktok"
-    },
-    {
-     "id": "vault/20270104-1100-tt-buffettactivityvideo",
-     "title": "mass applying or tailoring every one? warren buffett settled it in 1998.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Real quotes",
-      "hook": "number"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2027-01-04T11:00:00Z",
      "platform": "tiktok"
     }
    ],
@@ -1123,37 +1123,7 @@
    "mirror": false,
    "next": [
     {
-     "id": "vault/20261221-1700-ig-sausagecasserole",
-     "title": "Cosy, cheap and made in one pan. Sausage and bean casserole for two, or one with leftovers for tomorrow.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Under \u00a31",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261221-1700-ig-sausagecasserole_1.jpg",
-     "at": "2026-12-21T17:00:00Z",
-     "platform": "instagram"
-    },
-    {
-     "id": "vault/20261223-1700-ig-spanishomelette",
-     "title": "Eggs, potatoes, an onion. The Spanish omelette is proof that cheap food can be the best food.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Under \u00a31",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261223-1700-ig-spanishomelette_1.jpg",
-     "at": "2026-12-23T17:00:00Z",
-     "platform": "instagram"
-    },
-    {
-     "id": "vault/20261225-1700-ig-applecrumble",
+     "id": "vault/20261227-1700-ig-applecrumble",
      "title": "Merry Christmas from Chef Wei. A warm apple crumble for one, because you deserve pudding too.",
      "slides": 4,
      "tags": {
@@ -1163,8 +1133,8 @@
      },
      "video": false,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261225-1700-ig-applecrumble_1.jpg",
-     "at": "2026-12-25T17:00:00Z",
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261227-1700-ig-applecrumble_1.jpg",
+     "at": "2026-12-27T17:00:00Z",
      "platform": "instagram"
     },
     {
@@ -1179,6 +1149,36 @@
      "video": false,
      "vault": true,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261227-1700-ig-bubbleandsqueak_1.jpg",
+     "at": "2026-12-27T17:00:00Z",
+     "platform": "instagram"
+    },
+    {
+     "id": "vault/20261227-1700-ig-sausagecasserole",
+     "title": "Cosy, cheap and made in one pan. Sausage and bean casserole for two, or one with leftovers for tomorrow.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Under \u00a31",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261227-1700-ig-sausagecasserole_1.jpg",
+     "at": "2026-12-27T17:00:00Z",
+     "platform": "instagram"
+    },
+    {
+     "id": "vault/20261227-1700-ig-spanishomelette",
+     "title": "Eggs, potatoes, an onion. The Spanish omelette is proof that cheap food can be the best food.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Under \u00a31",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261227-1700-ig-spanishomelette_1.jpg",
      "at": "2026-12-27T17:00:00Z",
      "platform": "instagram"
     },
@@ -1325,45 +1325,15 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 07:30 UTC today (best two windows plus one new time)",
-   "waiting": 12,
-   "vault_waiting": 12,
+   "waiting": 11,
+   "vault_waiting": 11,
    "posted": 7,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
     {
-     "id": "vault/20261221-1500-ig-christmasapplications",
-     "title": "The quiet weeks before January are the best time to get ahead. Three ways to use them (one of them is rest).",
-     "slides": 5,
-     "tags": {
-      "format": "carousel",
-      "series": "Applications",
-      "hook": "question"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20261221-1500-ig-christmasapplications_1.jpg",
-     "at": "2026-12-21T15:00:00Z",
-     "platform": "instagram"
-    },
-    {
-     "id": "vault/20261223-1500-ig-questionstoask",
-     "title": "The last question of every interview is your chance to stand out. Three to have ready.",
-     "slides": 5,
-     "tags": {
-      "format": "carousel",
-      "series": "Interview prep",
-      "hook": "question"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20261223-1500-ig-questionstoask_1.jpg",
-     "at": "2026-12-23T15:00:00Z",
-     "platform": "instagram"
-    },
-    {
-     "id": "vault/20261225-1500-ig-newyearcvreset",
+     "id": "vault/20261228-1500-ig-newyearcvreset",
      "title": "Before the January rush, give your CV a proper reset. Three changes that make the biggest difference.",
      "slides": 5,
      "tags": {
@@ -1373,8 +1343,23 @@
      },
      "video": false,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20261225-1500-ig-newyearcvreset_1.jpg",
-     "at": "2026-12-25T15:00:00Z",
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20261228-1500-ig-newyearcvreset_1.jpg",
+     "at": "2026-12-28T15:00:00Z",
+     "platform": "instagram"
+    },
+    {
+     "id": "vault/20261228-1500-ig-questionstoask",
+     "title": "The last question of every interview is your chance to stand out. Three to have ready.",
+     "slides": 5,
+     "tags": {
+      "format": "carousel",
+      "series": "Interview prep",
+      "hook": "question"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20261228-1500-ig-questionstoask_1.jpg",
+     "at": "2026-12-28T15:00:00Z",
      "platform": "instagram"
     },
     {
@@ -1420,6 +1405,21 @@
      "vault": true,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20270101-1500-ig-assessmentcentre_1.jpg",
      "at": "2027-01-01T15:00:00Z",
+     "platform": "instagram"
+    },
+    {
+     "id": "vault/20270104-1500-ig-linkedinheadline",
+     "title": "Recruiters see your headline before anything else. Five minutes, three changes.",
+     "slides": 5,
+     "tags": {
+      "format": "carousel",
+      "series": "LinkedIn",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pathweiapp/20270104-1500-ig-linkedinheadline_1.jpg",
+     "at": "2027-01-04T15:00:00Z",
      "platform": "instagram"
     }
    ],
@@ -1525,15 +1525,15 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 18:30 UTC today (best two windows plus one new time)",
-   "waiting": 24,
-   "vault_waiting": 24,
+   "waiting": 20,
+   "vault_waiting": 20,
    "posted": 17,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
     {
-     "id": "vault/20261221-1900-ig-outuntiljanuary",
+     "id": "vault/20261227-1900-ig-outuntiljanuary",
      "title": "out of office until january",
      "slides": 1,
      "tags": {
@@ -1543,12 +1543,12 @@
      },
      "video": false,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261221-1900-ig-outuntiljanuary_1.jpg",
-     "at": "2026-12-21T19:00:00Z",
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261227-1900-ig-outuntiljanuary_1.jpg",
+     "at": "2026-12-27T19:00:00Z",
      "platform": "instagram"
     },
     {
-     "id": "vault/20261222-0845-li-yearinnumbers",
+     "id": "vault/20261228-0845-li-yearinnumbers",
      "title": "My year of job searching, in numbers.",
      "slides": 1,
      "tags": {
@@ -1558,28 +1558,13 @@
      },
      "video": false,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261222-0845-li-yearinnumbers_1.jpg",
-     "at": "2026-12-22T08:45:00Z",
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261228-0845-li-yearinnumbers_1.jpg",
+     "at": "2026-12-28T08:45:00Z",
      "platform": "linkedin"
     },
     {
-     "id": "vault/20261223-0845-li-christmasbox",
-     "title": "My mother asked what I wanted for Christmas.",
-     "slides": 1,
-     "tags": {
-      "format": "photo",
-      "series": "Mr Wei job hunt",
-      "hook": "number"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261223-0845-li-christmasbox_1.jpg",
-     "at": "2026-12-23T08:45:00Z",
-     "platform": "linkedin"
-    },
-    {
-     "id": "vault/20261223-1900-ig-officeparty",
-     "title": "went to an office christmas party. i don't work here",
+     "id": "vault/20261228-1900-ig-cafeapplications",
+     "title": "applying from a caf\u00e9 so it feels like a job",
      "slides": 1,
      "tags": {
       "format": "photo",
@@ -1588,38 +1573,53 @@
      },
      "video": false,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261223-1900-ig-officeparty_1.jpg",
-     "at": "2026-12-23T19:00:00Z",
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261228-1900-ig-cafeapplications_1.jpg",
+     "at": "2026-12-28T19:00:00Z",
      "platform": "instagram"
     },
     {
-     "id": "vault/20261224-0845-li-outofoffice",
-     "title": "Out-of-office replies I received this week:",
+     "id": "vault/20261229-0845-li-betweenchristmas",
+     "title": "The week between Christmas and New Year is strange.",
      "slides": 1,
      "tags": {
       "format": "photo",
       "series": "Mr Wei job hunt",
-      "hook": "list"
+      "hook": "statement"
      },
      "video": false,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261224-0845-li-outofoffice_1.jpg",
-     "at": "2026-12-24T08:45:00Z",
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261229-0845-li-betweenchristmas_1.jpg",
+     "at": "2026-12-29T08:45:00Z",
      "platform": "linkedin"
     },
     {
-     "id": "vault/20261225-1900-ig-merrychristmas",
-     "title": "merry christmas from a very unemployed alien",
+     "id": "vault/20261230-0845-li-inboxdetox",
+     "title": "I stopped checking my email for 48 hours.",
      "slides": 1,
      "tags": {
       "format": "photo",
+      "series": "Mr Wei job hunt",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261230-0845-li-inboxdetox_1.jpg",
+     "at": "2026-12-30T08:45:00Z",
+     "platform": "linkedin"
+    },
+    {
+     "id": "vault/20261230-1900-ig-recap2026",
+     "title": "2026 recap. 0 jobs. many photos",
+     "slides": 6,
+     "tags": {
+      "format": "carousel",
       "series": "Mr Wei in London",
       "hook": "statement"
      },
      "video": false,
      "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261225-1900-ig-merrychristmas_1.jpg",
-     "at": "2026-12-25T19:00:00Z",
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261230-1900-ig-recap2026_1.jpg",
+     "at": "2026-12-30T19:00:00Z",
      "platform": "instagram"
     }
    ],
