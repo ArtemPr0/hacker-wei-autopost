@@ -146,6 +146,9 @@ def main():
         for p in c.get("problems", []):
             if (p.get("at") or "") >= day_ago:
                 alerts.append({"kind": "failed", "channel": who, "at": p["at"][:16], "text": p.get("text", "")[:80], "reason": p.get("reason") or ""})
+    for e in out.get("errors", []):
+        if "401" in e or "UNAUTHENTICATED" in e or "not valid" in e:
+            alerts.append({"kind": "key", "channel": e.split(":")[0], "reason": "Buffer API key expired or revoked"})
     out["alerts"] = alerts
     json.dump(out, open(os.path.join(ROOT, "analytics.json"), "w"), indent=0, ensure_ascii=False)
     log(f"analytics.json written: {len(out['channels'])} channels, {sum(len(c['posts']) for c in out['channels'])} posts, {len(out['errors'])} errors")
