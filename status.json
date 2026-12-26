@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:22:51Z",
+ "updated": "2026-12-26T18:59:05Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -448,28 +448,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 13,
-   "vault_waiting": 13,
-   "posted": 18,
+   "waiting": 12,
+   "vault_waiting": 12,
+   "posted": 19,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261227-1100-tt-buffettreputationretry",
-     "title": "the warren buffett line every graduate should read before their first day.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Real quotes",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261227-1100-tt-buffettreputationretry_1.jpg",
-     "at": "2026-12-27T11:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261227-1100-tt-buffetttree",
      "title": "the warren buffett line about trees that explains your whole career.",
@@ -544,10 +529,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20270103-1100-tt-buffettsleep_1.jpg",
      "at": "2027-01-03T11:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270104-1100-tt-buffettactivityvideo",
+     "title": "mass applying or tailoring every one? warren buffett settled it in 1998.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Real quotes",
+      "hook": "number"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-04T11:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261227-1100-tt-buffettreputationretry",
+     "title": "the warren buffett line every graduate should read before their first day.",
+     "date": "2026-12-27",
+     "at": "2026-12-27T15:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-27T15:00:00.000Z, post 6b300e696a8dfd2bf7588d54)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261227-1100-tt-buffettreputationretry_1.jpg"
+    },
     {
      "id": "vault/20261225-1100-tt-gateslousyteachervideo",
      "title": "bill gates thinks success is a bad teacher. here's why that's good news after a rejection.",
@@ -624,17 +635,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261214-1100-tt-mcravenbed_1.jpg"
-    },
-    {
-     "id": "vault/20261213-1100-tt-rowlingfailure",
-     "title": "before harry potter, j.k. rowling called herself the biggest failure she knew. here's what she told harvard.",
-     "date": "2026-12-13",
-     "at": "2026-12-13T15:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-13T15:00:00.000Z, post 6b1e22c774fb133409303ac7)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261213-1100-tt-rowlingfailure_1.jpg"
     }
    ],
    "connected": {

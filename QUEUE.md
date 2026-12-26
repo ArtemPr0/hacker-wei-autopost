@@ -334,21 +334,7 @@ graduate role. 3 years experience. make it make sense.
 
 ## The Only Wei
 
-**13 waiting** (13 from the vault). 18 posted by the system so far.
-
-### vault/20261227-1100-tt-buffettreputationretry
-
-<a href="vault/only/20261227-1100-tt-buffettreputationretry_1.jpg"><img src="vault/only/20261227-1100-tt-buffettreputationretry_1.jpg" width="110"></a> <a href="vault/only/20261227-1100-tt-buffettreputationretry_2.jpg"><img src="vault/only/20261227-1100-tt-buffettreputationretry_2.jpg" width="110"></a> <a href="vault/only/20261227-1100-tt-buffettreputationretry_3.jpg"><img src="vault/only/20261227-1100-tt-buffettreputationretry_3.jpg" width="110"></a> <a href="vault/only/20261227-1100-tt-buffettreputationretry_4.jpg"><img src="vault/only/20261227-1100-tt-buffettreputationretry_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-the warren buffett line every graduate should read before their first day.
-
-#warrenbuffett #quotes #mindset #careeradvice #graduates
-```
-
-</details>
+**12 waiting** (12 from the vault). 19 posted by the system so far.
 
 ### vault/20261227-1100-tt-buffetttree
 
