@@ -617,6 +617,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-25T11:00:00.000Z, post 6b2d0644cf4001168b743af7)",
    "planned_at": "2026-12-25T15:00:00Z"
+  },
+  {
+   "post": "vault/20261227-1500-tt-hackglassdoorinterview",
+   "date": "2026-12-27",
+   "at": "2026-12-27T11:00:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-12-27T11:00:00.000Z, post 6b2fcdac73b72b98a425c02b)",
+   "title": "other candidates already wrote down the questions.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-27T11:00:00.000Z, post 6b2fcdab9150bd720ab6f669)",
+   "planned_at": "2026-12-27T15:00:00Z"
   }
  ]
 }

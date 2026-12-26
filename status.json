@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:29:26Z",
+ "updated": "2026-12-26T14:22:51Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,28 +24,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 12,
-   "vault_waiting": 12,
-   "posted": 66,
+   "waiting": 11,
+   "vault_waiting": 11,
+   "posted": 67,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261227-1500-tt-hackglassdoorinterview",
-     "title": "other candidates already wrote down the questions.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-12-27T15:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261228-1500-tt-hackbooleanlinkedin",
      "title": "no more 'graduate role, 5 years experience'.",
@@ -120,10 +105,36 @@
      "cover": null,
      "at": "2027-01-04T15:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270106-1500-tt-hackcvkeywords",
+     "title": "the advert tells you what to write. most people skim it.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-06T15:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261227-1500-tt-hackglassdoorinterview",
+     "title": "other candidates already wrote down the questions.",
+     "date": "2026-12-27",
+     "at": "2026-12-27T11:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-27T11:00:00.000Z, post 6b2fcdab9150bd720ab6f669)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261225-1500-tt-hackcompanieshouse",
      "title": "if they want money from you, it's not a job.",
@@ -200,17 +211,6 @@
      "timed": true,
      "by_hand": false,
      "cover": null
-    },
-    {
-     "id": "053",
-     "title": "Sitting stuck on a task at work feels awful. Here is how to ask for help like a pro without looking lost.",
-     "date": "2026-12-08",
-     "at": "2026-12-08T19:00:00Z",
-     "instagram": false,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-08T19:00:00.000Z, post 6b17472b471145638bda4a78)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {
@@ -236,28 +236,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 13,
-   "vault_waiting": 13,
-   "posted": 26,
+   "waiting": 12,
+   "vault_waiting": 12,
+   "posted": 27,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261227-1100-tt-memeoutofoffice",
-     "title": "set up an out of office for my lunch break. felt powerful.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Work memes",
-      "hook": "pov"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-12-27T11:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261227-1100-tt-samfinalinterviewretry",
      "title": "'do you have any questions for us?' sam had prepared one.",
@@ -332,10 +317,36 @@
      "cover": null,
      "at": "2027-01-03T11:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270104-1100-tt-memereference",
+     "title": "'they were there.' thanks for the reference.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Work memes",
+      "hook": "pov"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-04T11:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261227-1100-tt-memeoutofoffice",
+     "title": "set up an out of office for my lunch break. felt powerful.",
+     "date": "2026-12-27",
+     "at": "2026-12-27T07:30:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-27T07:30:00.000Z, post 6b2fcdac2b0a8710744a4fe3)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261225-1100-tt-samoffer",
      "title": "sam missed the call. then saw the email.",
@@ -412,17 +423,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261214-1100-tt-samvideointerview_1.jpg"
-    },
-    {
-     "id": "vault/20261213-1100-tt-samonlinetest",
-     "title": "sam's online test had 3 sections. sam finished 2.",
-     "date": "2026-12-13",
-     "at": "2026-12-13T11:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-13T11:00:00.000Z, post 6b1d35e06424bceeb213bc37)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261213-1100-tt-samonlinetest_1.jpg"
     }
    ],
    "connected": {

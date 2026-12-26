@@ -256,6 +256,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-25T07:30:00.000Z, post 6b2d0645f4651c6202f4ea68)",
    "planned_at": "2026-12-25T11:00:00Z"
+  },
+  {
+   "post": "vault/20261227-1100-tt-memeoutofoffice",
+   "date": "2026-12-27",
+   "at": "2026-12-27T07:30:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-12-27T07:30:00.000Z, post 6b2fcdadb240e18b87f8a80d)",
+   "title": "set up an out of office for my lunch break. felt powerful.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-27T07:30:00.000Z, post 6b2fcdac2b0a8710744a4fe3)",
+   "planned_at": "2026-12-27T11:00:00Z"
   }
  ]
 }

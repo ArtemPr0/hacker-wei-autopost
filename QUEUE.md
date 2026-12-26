@@ -4,21 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**12 waiting** (12 from the vault). 66 posted by the system so far.
-
-### vault/20261227-1500-tt-hackglassdoorinterview
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-other candidates already wrote down the questions.
-
-#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
-```
-
-</details>
+**11 waiting** (11 from the vault). 67 posted by the system so far.
 
 ### vault/20261228-1500-tt-hackbooleanlinkedin
 
@@ -176,21 +162,7 @@ managers often post on linkedin before the advert goes up.
 
 ## Pirate Wei
 
-**13 waiting** (13 from the vault). 26 posted by the system so far.
-
-### vault/20261227-1100-tt-memeoutofoffice
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-set up an out of office for my lunch break. felt powerful.
-
-#firstjob #corporatelife #officememes #workhumor #graduates
-```
-
-</details>
+**12 waiting** (12 from the vault). 27 posted by the system so far.
 
 ### vault/20261227-1100-tt-samfinalinterviewretry
 
