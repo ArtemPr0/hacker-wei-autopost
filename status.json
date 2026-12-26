@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:59:05Z",
+ "updated": "2026-12-26T22:54:20Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -779,28 +779,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 14,
-   "vault_waiting": 14,
-   "posted": 18,
+   "waiting": 13,
+   "vault_waiting": 13,
+   "posted": 19,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20261227-1900-tt-probationvidep7",
-     "title": "maya finally found rule 40. it was in her contract all along. (ep 7)",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Probation",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2026-12-27T19:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20261228-1900-tt-probationvidep8",
      "title": "day 90. maya made her decision. (final episode)",
@@ -875,10 +860,36 @@
      "cover": null,
      "at": "2027-01-04T19:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270106-1900-tt-lastinterviewvidep5",
+     "title": "every version of him had been called. now it was number 212's turn. (ep 5)",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "The Last Interview",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-06T19:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261227-1900-tt-probationvidep7",
+     "title": "maya finally found rule 40. it was in her contract all along. (ep 7)",
+     "date": "2026-12-27",
+     "at": "2026-12-27T19:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2026-12-27T19:00:00.000Z, post 6b30458c3c62c36970d43fbe)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20261225-1900-tt-probationvidep6",
      "title": "her probation review had one question. nobody had ever answered it like this. (ep 6)",
@@ -955,17 +966,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261214-1900-tt-probationep3_1.jpg"
-    },
-    {
-     "id": "vault/20261213-1900-tt-probationep2",
-     "title": "the handbook had 40 rules. rule 40 was blacked out. (ep 2)",
-     "date": "2026-12-13",
-     "at": "2026-12-13T19:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-13T19:00:00.000Z, post 6b1e22c874fb133409303ac9)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/stories/20261213-1900-tt-probationep2_1.jpg"
     }
    ],
    "connected": {
@@ -1115,28 +1115,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 15,
-   "vault_waiting": 15,
-   "posted": 36,
+   "waiting": 14,
+   "vault_waiting": 14,
+   "posted": 37,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261227-1700-ig-applecrumble",
-     "title": "Merry Christmas from Chef Wei. A warm apple crumble for one, because you deserve pudding too.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Under \u00a31",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261227-1700-ig-applecrumble_1.jpg",
-     "at": "2026-12-27T17:00:00Z",
-     "platform": "instagram"
-    },
     {
      "id": "vault/20261227-1700-ig-bubbleandsqueak",
      "title": "Don't bin the Christmas leftovers. Bubble and squeak with a fried egg is the best meal of the week.",
@@ -1211,10 +1196,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261230-1700-ig-potatocakes_1.jpg",
      "at": "2026-12-30T17:00:00Z",
      "platform": "instagram"
+    },
+    {
+     "id": "vault/20270101-1700-ig-bananapancakes",
+     "title": "Three ingredients. Ten minutes. The pancakes that use up your brown bananas.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Under \u00a31",
+      "hook": "number"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20270101-1700-ig-bananapancakes_1.jpg",
+     "at": "2027-01-01T17:00:00Z",
+     "platform": "instagram"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261227-1700-ig-applecrumble",
+     "title": "Merry Christmas from Chef Wei. A warm apple crumble for one, because you deserve pudding too.",
+     "date": "2026-12-27",
+     "at": "2026-12-27T19:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261227-1700-ig-applecrumble_1.jpg"
+    },
     {
      "id": "vault/20261220-1700-ig-leekpotatosoup",
      "title": "Three bowls of soup for under \u00a31 each. Leek and potato, the cosiest thing you can make in December.",
@@ -1291,17 +1302,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261130-1100-ig-tunasweetcornpastasalad_1.jpg"
-    },
-    {
-     "id": "vault/20261130-0730-ig-overnightoats",
-     "title": "Make breakfast tonight, eat it tomorrow. Overnight oats for under \u00a31.",
-     "date": "2026-11-30",
-     "at": "2026-11-30T07:30:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261130-0730-ig-overnightoats_1.jpg"
     }
    ],
    "connected": {
@@ -1525,28 +1525,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 18:30 UTC today (best two windows plus one new time)",
-   "waiting": 20,
-   "vault_waiting": 20,
-   "posted": 17,
+   "waiting": 19,
+   "vault_waiting": 19,
+   "posted": 18,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261227-1900-ig-outuntiljanuary",
-     "title": "out of office until january",
-     "slides": 1,
-     "tags": {
-      "format": "photo",
-      "series": "Mr Wei in London",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261227-1900-ig-outuntiljanuary_1.jpg",
-     "at": "2026-12-27T19:00:00Z",
-     "platform": "instagram"
-    },
     {
      "id": "vault/20261228-0845-li-yearinnumbers",
      "title": "My year of job searching, in numbers.",
@@ -1621,10 +1606,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261230-1900-ig-recap2026_1.jpg",
      "at": "2026-12-30T19:00:00Z",
      "platform": "instagram"
+    },
+    {
+     "id": "vault/20261231-0845-li-resolutions",
+     "title": "My job search resolutions for 2027:",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei job hunt",
+      "hook": "list"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261231-0845-li-resolutions_1.jpg",
+     "at": "2026-12-31T08:45:00Z",
+     "platform": "linkedin"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261227-1900-ig-outuntiljanuary",
+     "title": "out of office until january",
+     "date": "2026-12-27",
+     "at": "2026-12-27T19:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261227-1900-ig-outuntiljanuary_1.jpg"
+    },
     {
      "id": "vault/20261217-0845-li-nobodyhiresindecember",
      "title": "Everyone tells me nobody hires in December.",
@@ -1701,17 +1712,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261130-1100-ig-photojobcentre_1.jpg"
-    },
-    {
-     "id": "vault/20261129-1500-ig-photophonebox",
-     "title": "no umbrella. no reply either",
-     "date": "2026-11-29",
-     "at": "2026-11-29T11:00:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261129-1500-ig-photophonebox_1.jpg"
     }
    ],
    "connected": {

@@ -512,21 +512,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**14 waiting** (14 from the vault). 18 posted by the system so far.
-
-### vault/20261227-1900-tt-probationvidep7
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-maya finally found rule 40. it was in her contract all along. (ep 7)
-
-#scarystories #officehorror #animation #story #corporatelife #horrorstory
-```
-
-</details>
+**13 waiting** (13 from the vault). 19 posted by the system so far.
 
 ### vault/20261228-1900-tt-probationvidep8
 
@@ -772,21 +758,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**15 waiting** (15 from the vault). 36 posted by the system so far.
-
-### vault/20261227-1700-ig-applecrumble
-
-<a href="vault/chef/20261227-1700-ig-applecrumble_1.jpg"><img src="vault/chef/20261227-1700-ig-applecrumble_1.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-applecrumble_2.jpg"><img src="vault/chef/20261227-1700-ig-applecrumble_2.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-applecrumble_3.jpg"><img src="vault/chef/20261227-1700-ig-applecrumble_3.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-applecrumble_4.jpg"><img src="vault/chef/20261227-1700-ig-applecrumble_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Merry Christmas from Chef Wei. A warm apple crumble for one, because you deserve pudding too.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
+**14 waiting** (14 from the vault). 37 posted by the system so far.
 
 ### vault/20261227-1700-ig-bubbleandsqueak
 
@@ -1144,19 +1116,7 @@ A phone screen is usually 15 to 30 minutes. Here's how to make it count.
 
 ## Mr Wei
 
-**20 waiting** (20 from the vault). 17 posted by the system so far.
-
-### vault/20261227-1900-ig-outuntiljanuary
-
-<a href="vault/mrpathwei/20261227-1900-ig-outuntiljanuary_1.jpg"><img src="vault/mrpathwei/20261227-1900-ig-outuntiljanuary_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-out of office until january
-```
-
-</details>
+**19 waiting** (19 from the vault). 18 posted by the system so far.
 
 ### vault/20261228-0845-li-yearinnumbers
 
