@@ -627,6 +627,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-27T11:00:00.000Z, post 6b2fcdab9150bd720ab6f669)",
    "planned_at": "2026-12-27T15:00:00Z"
+  },
+  {
+   "post": "vault/20261228-1500-tt-hackbooleanlinkedin",
+   "date": "2026-12-28",
+   "at": "2026-12-28T17:00:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-12-28T17:00:00.000Z, post 6b314a7a4276e63d639f4b4d)",
+   "title": "no more 'graduate role, 5 years experience'.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-28T17:00:00.000Z, post 6b314a7a099bea9d031e66d2)",
+   "planned_at": "2026-12-28T15:00:00Z"
   }
  ]
 }

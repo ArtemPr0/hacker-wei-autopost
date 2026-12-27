@@ -4,21 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**11 waiting** (11 from the vault). 67 posted by the system so far.
-
-### vault/20261228-1500-tt-hackbooleanlinkedin
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-no more 'graduate role, 5 years experience'.
-
-#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
-```
-
-</details>
+**10 waiting** (10 from the vault). 68 posted by the system so far.
 
 ### vault/20261230-1500-tt-hackteamtailor
 
@@ -162,7 +148,7 @@ managers often post on linkedin before the advert goes up.
 
 ## Pirate Wei
 
-**12 waiting** (12 from the vault). 27 posted by the system so far.
+**11 waiting** (11 from the vault). 28 posted by the system so far.
 
 ### vault/20261227-1100-tt-samfinalinterviewretry
 
@@ -174,20 +160,6 @@ managers often post on linkedin before the advert goes up.
 'do you have any questions for us?' sam had prepared one.
 
 #interviewtips #finalinterview #graduatejobs #storytime #jobsearch
-```
-
-</details>
-
-### vault/20261228-1100-tt-samnegotiation
-
-<a href="vault/pirate/20261228-1100-tt-samnegotiation_1.jpg"><img src="vault/pirate/20261228-1100-tt-samnegotiation_1.jpg" width="110"></a> <a href="vault/pirate/20261228-1100-tt-samnegotiation_2.jpg"><img src="vault/pirate/20261228-1100-tt-samnegotiation_2.jpg" width="110"></a> <a href="vault/pirate/20261228-1100-tt-samnegotiation_3.jpg"><img src="vault/pirate/20261228-1100-tt-samnegotiation_3.jpg" width="110"></a> <a href="vault/pirate/20261228-1100-tt-samnegotiation_4.jpg"><img src="vault/pirate/20261228-1100-tt-samnegotiation_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-sam's dad said 'always negotiate'. sam tried.
-
-#salary #negotiation #graduatejobs #storytime #firstjob
 ```
 
 </details>
@@ -334,7 +306,7 @@ graduate role. 3 years experience. make it make sense.
 
 ## The Only Wei
 
-**12 waiting** (12 from the vault). 19 posted by the system so far.
+**11 waiting** (11 from the vault). 20 posted by the system so far.
 
 ### vault/20261227-1100-tt-buffetttree
 
@@ -346,20 +318,6 @@ graduate role. 3 years experience. make it make sense.
 the warren buffett line about trees that explains your whole career.
 
 #warrenbuffett #quotes #mindset #careeradvice #graduates
-```
-
-</details>
-
-### vault/20261228-1100-tt-bransonmistakesvideo
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-richard branson on the one thing he's certain of in business.
-
-#richardbranson #quotes #mindset #careeradvice #graduates
 ```
 
 </details>
@@ -512,21 +470,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**13 waiting** (13 from the vault). 19 posted by the system so far.
-
-### vault/20261228-1900-tt-probationvidep8
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-day 90. maya made her decision. (final episode)
-
-#scarystories #officehorror #animation #story #corporatelife #horrorstory
-```
-
-</details>
+**12 waiting** (12 from the vault). 20 posted by the system so far.
 
 ### vault/20261230-1900-tt-lastinterviewvidep1
 
@@ -758,21 +702,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**14 waiting** (14 from the vault). 37 posted by the system so far.
-
-### vault/20261227-1700-ig-bubbleandsqueak
-
-<a href="vault/chef/20261227-1700-ig-bubbleandsqueak_1.jpg"><img src="vault/chef/20261227-1700-ig-bubbleandsqueak_1.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-bubbleandsqueak_2.jpg"><img src="vault/chef/20261227-1700-ig-bubbleandsqueak_2.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-bubbleandsqueak_3.jpg"><img src="vault/chef/20261227-1700-ig-bubbleandsqueak_3.jpg" width="110"></a> <a href="vault/chef/20261227-1700-ig-bubbleandsqueak_4.jpg"><img src="vault/chef/20261227-1700-ig-bubbleandsqueak_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Don't bin the Christmas leftovers. Bubble and squeak with a fried egg is the best meal of the week.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
+**13 waiting** (13 from the vault). 38 posted by the system so far.
 
 ### vault/20261227-1700-ig-sausagecasserole
 
@@ -958,21 +888,7 @@ A warm chocolate cake in two minutes, made in a mug. Under 50p.
 
 ## Pathwei App
 
-**11 waiting** (11 from the vault). 7 posted by the system so far.
-
-### vault/20261228-1500-ig-newyearcvreset
-
-<a href="vault/pathweiapp/20261228-1500-ig-newyearcvreset_1.jpg"><img src="vault/pathweiapp/20261228-1500-ig-newyearcvreset_1.jpg" width="110"></a> <a href="vault/pathweiapp/20261228-1500-ig-newyearcvreset_2.jpg"><img src="vault/pathweiapp/20261228-1500-ig-newyearcvreset_2.jpg" width="110"></a> <a href="vault/pathweiapp/20261228-1500-ig-newyearcvreset_3.jpg"><img src="vault/pathweiapp/20261228-1500-ig-newyearcvreset_3.jpg" width="110"></a> <a href="vault/pathweiapp/20261228-1500-ig-newyearcvreset_4.jpg"><img src="vault/pathweiapp/20261228-1500-ig-newyearcvreset_4.jpg" width="110"></a> <a href="vault/pathweiapp/20261228-1500-ig-newyearcvreset_5.jpg"><img src="vault/pathweiapp/20261228-1500-ig-newyearcvreset_5.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Before the January rush, give your CV a proper reset. Three changes that make the biggest difference.
-
-#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
-```
-
-</details>
+**10 waiting** (10 from the vault). 8 posted by the system so far.
 
 ### vault/20261228-1500-ig-questionstoask
 
