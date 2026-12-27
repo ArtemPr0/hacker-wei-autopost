@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:41:48Z",
+ "updated": "2026-12-27T10:34:30Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -1525,28 +1525,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 18:30 UTC today (best two windows plus one new time)",
-   "waiting": 19,
-   "vault_waiting": 19,
-   "posted": 18,
+   "waiting": 18,
+   "vault_waiting": 18,
+   "posted": 19,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261228-0845-li-yearinnumbers",
-     "title": "My year of job searching, in numbers.",
-     "slides": 1,
-     "tags": {
-      "format": "photo",
-      "series": "Mr Wei job hunt",
-      "hook": "number"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261228-0845-li-yearinnumbers_1.jpg",
-     "at": "2026-12-28T08:45:00Z",
-     "platform": "linkedin"
-    },
     {
      "id": "vault/20261228-1900-ig-cafeapplications",
      "title": "applying from a caf\u00e9 so it feels like a job",
@@ -1621,10 +1606,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261231-0845-li-resolutions_1.jpg",
      "at": "2026-12-31T08:45:00Z",
      "platform": "linkedin"
+    },
+    {
+     "id": "vault/20270101-1900-ig-newyearsamebench",
+     "title": "new year. same bench. new applications",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei in London",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20270101-1900-ig-newyearsamebench_1.jpg",
+     "at": "2027-01-01T19:00:00Z",
+     "platform": "instagram"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261228-0845-li-yearinnumbers",
+     "title": "My year of job searching, in numbers.",
+     "date": "2026-12-28",
+     "at": "2026-12-28T08:45:00Z",
+     "instagram": false,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261228-0845-li-yearinnumbers_1.jpg"
+    },
     {
      "id": "vault/20261227-1900-ig-outuntiljanuary",
      "title": "out of office until january",
@@ -1701,17 +1712,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261130-1100-li-adviceihavereceived_1.jpg"
-    },
-    {
-     "id": "vault/20261130-1100-ig-photojobcentre",
-     "title": "back again",
-     "date": "2026-11-30",
-     "at": "2026-11-30T15:00:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261130-1100-ig-photojobcentre_1.jpg"
     }
    ],
    "connected": {

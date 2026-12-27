@@ -1116,38 +1116,7 @@ A phone screen is usually 15 to 30 minutes. Here's how to make it count.
 
 ## Mr Wei
 
-**19 waiting** (19 from the vault). 18 posted by the system so far.
-
-### vault/20261228-0845-li-yearinnumbers
-
-<a href="vault/mrpathwei/20261228-0845-li-yearinnumbers_1.jpg"><img src="vault/mrpathwei/20261228-0845-li-yearinnumbers_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-My year of job searching, in numbers.
-
-Applications sent: 118
-Interviews: 6
-Rejections: 41
-Ghosted: 71
-Personality tests failed: 3
-Connection requests accepted: 41
-Coffees had: 0
-Times I was called "a strong candidate": 9
-
-Best feedback: "Very close."
-Worst feedback: most did not send any.
-
-Next year I will apply less and prepare more. I am told this is how Earth works.
-
-What number would you add to yours?
-
-Regards,
-Mr Wei
-```
-
-</details>
+**18 waiting** (18 from the vault). 19 posted by the system so far.
 
 ### vault/20261228-1900-ig-cafeapplications
 
