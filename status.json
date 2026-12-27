@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:27:37Z",
+ "updated": "2026-12-27T21:31:11Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -1536,28 +1536,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 18:30 UTC today (best two windows plus one new time)",
-   "waiting": 18,
-   "vault_waiting": 18,
-   "posted": 19,
+   "waiting": 17,
+   "vault_waiting": 17,
+   "posted": 20,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261228-1900-ig-cafeapplications",
-     "title": "applying from a caf\u00e9 so it feels like a job",
-     "slides": 1,
-     "tags": {
-      "format": "photo",
-      "series": "Mr Wei in London",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261228-1900-ig-cafeapplications_1.jpg",
-     "at": "2026-12-28T19:00:00Z",
-     "platform": "instagram"
-    },
     {
      "id": "vault/20261229-0845-li-betweenchristmas",
      "title": "The week between Christmas and New Year is strange.",
@@ -1632,10 +1617,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20270101-1900-ig-newyearsamebench_1.jpg",
      "at": "2027-01-01T19:00:00Z",
      "platform": "instagram"
+    },
+    {
+     "id": "vault/20270104-1900-ig-groupexercise",
+     "title": "group exercise. i said one thing in 40 minutes. it was good though",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei in London",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20270104-1900-ig-groupexercise_1.jpg",
+     "at": "2027-01-04T19:00:00Z",
+     "platform": "instagram"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261228-1900-ig-cafeapplications",
+     "title": "applying from a caf\u00e9 so it feels like a job",
+     "date": "2026-12-28",
+     "at": "2026-12-28T19:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261228-1900-ig-cafeapplications_1.jpg"
+    },
     {
      "id": "vault/20261228-0845-li-yearinnumbers",
      "title": "My year of job searching, in numbers.",
@@ -1712,17 +1723,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261209-0845-li-entrylevel_1.jpg"
-    },
-    {
-     "id": "vault/20261130-1100-li-adviceihavereceived",
-     "title": "Advice I have received from humans this month:",
-     "date": "2026-11-30",
-     "at": "2026-11-30T15:00:00Z",
-     "instagram": false,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261130-1100-li-adviceihavereceived_1.jpg"
     }
    ],
    "connected": {

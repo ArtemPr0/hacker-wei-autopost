@@ -1032,19 +1032,7 @@ A phone screen is usually 15 to 30 minutes. Here's how to make it count.
 
 ## Mr Wei
 
-**18 waiting** (18 from the vault). 19 posted by the system so far.
-
-### vault/20261228-1900-ig-cafeapplications
-
-<a href="vault/mrpathwei/20261228-1900-ig-cafeapplications_1.jpg"><img src="vault/mrpathwei/20261228-1900-ig-cafeapplications_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-applying from a café so it feels like a job
-```
-
-</details>
+**17 waiting** (17 from the vault). 20 posted by the system so far.
 
 ### vault/20261229-0845-li-betweenchristmas
 
