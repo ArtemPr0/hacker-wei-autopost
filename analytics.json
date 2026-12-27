@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T22:54:07Z",
+"updated": "2026-12-27T02:41:35Z",
 "days": 90,
 "channels": [
 {
@@ -7834,14 +7834,14 @@
 "reactions": 0,
 "comments": 0,
 "engagementRate": 0,
-"views": 2,
+"views": 3,
 "shares": 0,
 "saves": 0,
-"totalTimeWatched": 0.04,
-"averageTimeWatched": 1.26,
-"reach": 2
+"totalTimeWatched": 0.05,
+"averageTimeWatched": 1.04,
+"reach": 3
 },
-"metrics_at": "2026-12-26T12:34:12.311Z",
+"metrics_at": "2026-12-26T23:34:20.987Z",
 "fmt": "video",
 "series": "Job hacks",
 "hook": "statement",
@@ -7864,7 +7864,7 @@
 "averageTimeWatched": 1.58,
 "reach": 16
 },
-"metrics_at": "2026-12-26T12:34:12.360Z",
+"metrics_at": "2026-12-26T23:34:20.987Z",
 "fmt": "video",
 "series": "Job hacks",
 "hook": "statement",
@@ -7887,7 +7887,7 @@
 "averageTimeWatched": 1.79,
 "reach": 99
 },
-"metrics_at": "2026-12-26T12:34:12.345Z",
+"metrics_at": "2026-12-26T23:34:20.987Z",
 "fmt": "video",
 "series": "Job hacks",
 "hook": "statement",
@@ -7910,7 +7910,7 @@
 "averageTimeWatched": 3.38,
 "reach": 17
 },
-"metrics_at": "2026-12-26T12:34:12.344Z",
+"metrics_at": "2026-12-26T23:34:20.987Z",
 "fmt": "video",
 "series": "Job hacks",
 "hook": "statement",
@@ -7933,7 +7933,7 @@
 "averageTimeWatched": 4.01,
 "reach": 110
 },
-"metrics_at": "2026-12-26T12:34:12.326Z",
+"metrics_at": "2026-12-26T23:34:20.987Z",
 "fmt": "video",
 "series": "Hacker tips",
 "hook": "statement",
@@ -7956,7 +7956,7 @@
 "averageTimeWatched": 4,
 "reach": 94
 },
-"metrics_at": "2026-12-26T12:34:12.343Z",
+"metrics_at": "2026-12-26T23:34:20.987Z",
 "fmt": "video",
 "series": "Hacker tips",
 "hook": "question",
@@ -8513,14 +8513,14 @@
 "metrics": {
 "reactions": 8,
 "comments": 0,
-"engagementRate": 6.94,
-"views": 309,
+"engagementRate": 6.9,
+"views": 311,
 "shares": 0,
 "saves": 0,
 "follows": 0,
-"reach": 144
+"reach": 145
 },
-"metrics_at": "2026-12-26T15:52:13.599Z",
+"metrics_at": "2026-12-27T02:40:35.437Z",
 "fmt": "photo",
 "series": "",
 "hook": "",
@@ -8562,7 +8562,7 @@
 "averageTimeWatched": 13.95,
 "reach": 264
 },
-"metrics_at": "2026-12-26T15:52:13.589Z",
+"metrics_at": "2026-12-27T02:40:35.437Z",
 "fmt": "video",
 "series": "",
 "hook": "confession",
@@ -9345,7 +9345,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-26T19:17:47.358Z",
+"metrics_at": "2026-12-27T01:06:44.245Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "number",
@@ -9367,7 +9367,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-26T19:17:47.395Z",
+"metrics_at": "2026-12-27T01:06:44.245Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "statement",
@@ -9389,7 +9389,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-26T19:17:47.353Z",
+"metrics_at": "2026-12-27T01:06:44.245Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "number",
@@ -9411,7 +9411,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-26T19:17:47.354Z",
+"metrics_at": "2026-12-27T01:06:44.245Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "statement",
@@ -9433,7 +9433,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-26T19:17:47.324Z",
+"metrics_at": "2026-12-27T01:06:44.245Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "statement",
@@ -9455,7 +9455,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-26T19:17:47.409Z",
+"metrics_at": "2026-12-27T01:06:44.245Z",
 "fmt": "carousel",
 "series": "",
 "hook": "number",
@@ -9477,7 +9477,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-26T19:17:47.406Z",
+"metrics_at": "2026-12-27T01:06:44.245Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -9499,7 +9499,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-26T19:17:47.359Z",
+"metrics_at": "2026-12-27T01:06:44.245Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -9521,7 +9521,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-26T19:17:47.392Z",
+"metrics_at": "2026-12-27T01:06:44.245Z",
 "fmt": "carousel",
 "series": "",
 "hook": "statement",
@@ -9543,7 +9543,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-26T19:17:47.332Z",
+"metrics_at": "2026-12-27T01:06:44.245Z",
 "fmt": "carousel",
 "series": "Budget meals",
 "hook": "statement",
@@ -9565,7 +9565,7 @@
 "follows": 0,
 "reach": 0
 },
-"metrics_at": "2026-12-26T19:17:47.362Z",
+"metrics_at": "2026-12-27T01:06:44.245Z",
 "fmt": "carousel",
 "series": "Under £1",
 "hook": "statement",
@@ -10136,7 +10136,7 @@
 "averageTimeWatched": 0,
 "reach": 2
 },
-"metrics_at": "2026-12-26T19:17:47.648Z",
+"metrics_at": "2026-12-27T01:47:20.833Z",
 "fmt": "video",
 "series": "Probation",
 "hook": "statement",
@@ -10159,7 +10159,7 @@
 "averageTimeWatched": 6.85,
 "reach": 74
 },
-"metrics_at": "2026-12-26T19:17:47.684Z",
+"metrics_at": "2026-12-27T01:47:20.833Z",
 "fmt": "video",
 "series": "Probation",
 "hook": "statement",
@@ -10182,7 +10182,7 @@
 "averageTimeWatched": 5.51,
 "reach": 101
 },
-"metrics_at": "2026-12-26T19:17:47.679Z",
+"metrics_at": "2026-12-27T01:47:20.834Z",
 "fmt": "video",
 "series": "Probation",
 "hook": "statement",
@@ -10205,7 +10205,7 @@
 "averageTimeWatched": 4.21,
 "reach": 24
 },
-"metrics_at": "2026-12-26T19:17:47.654Z",
+"metrics_at": "2026-12-27T01:47:20.834Z",
 "fmt": "video",
 "series": "Probation",
 "hook": "statement",
@@ -10227,7 +10227,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-26T19:17:47.653Z",
+"metrics_at": "2026-12-27T01:47:20.834Z",
 "fmt": "carousel",
 "series": "Probation",
 "hook": "statement",
@@ -10249,7 +10249,7 @@
 "follows": 0,
 "reach": 1
 },
-"metrics_at": "2026-12-26T19:17:47.641Z",
+"metrics_at": "2026-12-27T01:47:20.834Z",
 "fmt": "carousel",
 "series": "Probation",
 "hook": "statement",
@@ -10271,7 +10271,7 @@
 "follows": 0,
 "reach": 3
 },
-"metrics_at": "2026-12-26T19:17:47.686Z",
+"metrics_at": "2026-12-27T01:47:20.834Z",
 "fmt": "carousel",
 "series": "Probation",
 "hook": "statement",
@@ -10294,7 +10294,7 @@
 "averageTimeWatched": 26.46,
 "reach": 113
 },
-"metrics_at": "2026-12-26T19:17:47.674Z",
+"metrics_at": "2026-12-27T01:47:20.834Z",
 "fmt": "video",
 "series": "The Other Candidate",
 "hook": "statement",
@@ -10317,7 +10317,7 @@
 "averageTimeWatched": 7.37,
 "reach": 119
 },
-"metrics_at": "2026-12-26T19:17:47.670Z",
+"metrics_at": "2026-12-27T01:47:20.834Z",
 "fmt": "video",
 "series": "The Other Candidate",
 "hook": "statement",
