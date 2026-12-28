@@ -1032,33 +1032,7 @@ A phone screen is usually 15 to 30 minutes. Here's how to make it count.
 
 ## Mr Wei
 
-**17 waiting** (17 from the vault). 20 posted by the system so far.
-
-### vault/20261229-0845-li-betweenchristmas
-
-<a href="vault/mrpathwei/20261229-0845-li-betweenchristmas_1.jpg"><img src="vault/mrpathwei/20261229-0845-li-betweenchristmas_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-The week between Christmas and New Year is strange.
-
-Nobody is hiring. Nobody is rejecting. Nobody is replying.
-
-For the first time since September, my inbox and I are at peace.
-
-I am using it to do three things:
-1. Rewrite my CV for the roles I actually want.
-2. Delete 14 applications I sent "just in case".
-3. Sit on this bench and look at the river.
-
-How are you spending the quiet week?
-
-Regards,
-Mr Wei
-```
-
-</details>
+**16 waiting** (16 from the vault). 21 posted by the system so far.
 
 ### vault/20261230-0845-li-inboxdetox
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:15:23Z",
+ "updated": "2026-12-28T10:02:42Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -1536,28 +1536,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 18:30 UTC today (best two windows plus one new time)",
-   "waiting": 17,
-   "vault_waiting": 17,
-   "posted": 20,
+   "waiting": 16,
+   "vault_waiting": 16,
+   "posted": 21,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261229-0845-li-betweenchristmas",
-     "title": "The week between Christmas and New Year is strange.",
-     "slides": 1,
-     "tags": {
-      "format": "photo",
-      "series": "Mr Wei job hunt",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261229-0845-li-betweenchristmas_1.jpg",
-     "at": "2026-12-29T08:45:00Z",
-     "platform": "linkedin"
-    },
     {
      "id": "vault/20261230-0845-li-inboxdetox",
      "title": "I stopped checking my email for 48 hours.",
@@ -1632,10 +1617,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20270104-1900-ig-groupexercise_1.jpg",
      "at": "2027-01-04T19:00:00Z",
      "platform": "instagram"
+    },
+    {
+     "id": "vault/20270105-0845-li-firstcommute",
+     "title": "First commute of the year.",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei job hunt",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20270105-0845-li-firstcommute_1.jpg",
+     "at": "2027-01-05T08:45:00Z",
+     "platform": "linkedin"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261229-0845-li-betweenchristmas",
+     "title": "The week between Christmas and New Year is strange.",
+     "date": "2026-12-29",
+     "at": "2026-12-29T08:45:00Z",
+     "instagram": false,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261229-0845-li-betweenchristmas_1.jpg"
+    },
     {
      "id": "vault/20261228-1900-ig-cafeapplications",
      "title": "applying from a caf\u00e9 so it feels like a job",
@@ -1712,17 +1723,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261210-0845-li-competitivesalary_1.jpg"
-    },
-    {
-     "id": "vault/20261209-0845-li-entrylevel",
-     "title": "Today I applied for an entry-level role.",
-     "date": "2026-12-09",
-     "at": "2026-12-09T08:45:00Z",
-     "instagram": false,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261209-0845-li-entrylevel_1.jpg"
     }
    ],
    "connected": {
