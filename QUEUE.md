@@ -948,19 +948,7 @@ A phone screen is usually 15 to 30 minutes. Here's how to make it count.
 
 ## Mr Wei
 
-**15 waiting** (15 from the vault). 22 posted by the system so far.
-
-### vault/20261230-1900-ig-recap2026
-
-<a href="vault/mrpathwei/20261230-1900-ig-recap2026_1.jpg"><img src="vault/mrpathwei/20261230-1900-ig-recap2026_1.jpg" width="110"></a> <a href="vault/mrpathwei/20261230-1900-ig-recap2026_2.jpg"><img src="vault/mrpathwei/20261230-1900-ig-recap2026_2.jpg" width="110"></a> <a href="vault/mrpathwei/20261230-1900-ig-recap2026_3.jpg"><img src="vault/mrpathwei/20261230-1900-ig-recap2026_3.jpg" width="110"></a> <a href="vault/mrpathwei/20261230-1900-ig-recap2026_4.jpg"><img src="vault/mrpathwei/20261230-1900-ig-recap2026_4.jpg" width="110"></a> <a href="vault/mrpathwei/20261230-1900-ig-recap2026_5.jpg"><img src="vault/mrpathwei/20261230-1900-ig-recap2026_5.jpg" width="110"></a> <a href="vault/mrpathwei/20261230-1900-ig-recap2026_6.jpg"><img src="vault/mrpathwei/20261230-1900-ig-recap2026_6.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-2026 recap. 0 jobs. many photos
-```
-
-</details>
+**14 waiting** (14 from the vault). 23 posted by the system so far.
 
 ### vault/20261231-0845-li-resolutions
 

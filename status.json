@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:53:19Z",
+ "updated": "2026-12-29T20:53:25Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -1536,28 +1536,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 18:30 UTC today (best two windows plus one new time)",
-   "waiting": 15,
-   "vault_waiting": 15,
-   "posted": 22,
+   "waiting": 14,
+   "vault_waiting": 14,
+   "posted": 23,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20261230-1900-ig-recap2026",
-     "title": "2026 recap. 0 jobs. many photos",
-     "slides": 6,
-     "tags": {
-      "format": "carousel",
-      "series": "Mr Wei in London",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261230-1900-ig-recap2026_1.jpg",
-     "at": "2026-12-30T19:00:00Z",
-     "platform": "instagram"
-    },
     {
      "id": "vault/20261231-0845-li-resolutions",
      "title": "My job search resolutions for 2027:",
@@ -1632,10 +1617,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20270106-0845-li-everyoneinthequeue_1.jpg",
      "at": "2027-01-06T08:45:00Z",
      "platform": "linkedin"
+    },
+    {
+     "id": "vault/20270106-1900-ig-quickchat",
+     "title": "recruiter: \"just a quick chat\". 47 minutes later",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei in London",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20270106-1900-ig-quickchat_1.jpg",
+     "at": "2027-01-06T19:00:00Z",
+     "platform": "instagram"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20261230-1900-ig-recap2026",
+     "title": "2026 recap. 0 jobs. many photos",
+     "date": "2026-12-30",
+     "at": "2026-12-30T19:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261230-1900-ig-recap2026_1.jpg"
+    },
     {
      "id": "vault/20261230-0845-li-inboxdetox",
      "title": "I stopped checking my email for 48 hours.",
@@ -1712,17 +1723,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261216-0845-li-quickchat_1.jpg"
-    },
-    {
-     "id": "vault/20261215-0845-li-groupexercise",
-     "title": "Today I attended an assessment centre.",
-     "date": "2026-12-15",
-     "at": "2026-12-15T08:45:00Z",
-     "instagram": false,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261215-0845-li-groupexercise_1.jpg"
     }
    ],
    "connected": {
