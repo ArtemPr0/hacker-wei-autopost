@@ -197,6 +197,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2026-12-28T17:00:00.000Z, post 6b314a7dbecfa982018d651c)",
    "planned_at": "2026-12-28T19:00:00Z"
+  },
+  {
+   "post": "vault/20261230-1900-tt-lastinterviewvidep1",
+   "date": "2026-12-30",
+   "at": "2026-12-30T07:30:00Z",
+   "media_id": "sent (scheduled in Buffer for 2026-12-30T07:30:00.000Z, post 6b33ad2e2a68e87cc6519108)",
+   "title": "dev applied for 212 jobs. one replied with an interview at midnight. (ep 1)",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2026-12-30T07:30:00.000Z, post 6b33ad2e131484acaef5e873)",
+   "planned_at": "2026-12-30T19:00:00Z"
   }
  ]
 }

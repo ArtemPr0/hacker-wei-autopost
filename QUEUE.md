@@ -4,21 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**10 waiting** (10 from the vault). 68 posted by the system so far.
-
-### vault/20261230-1500-tt-hackteamtailor
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-smaller companies hire through these pages.
-
-#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
-```
-
-</details>
+**9 waiting** (9 from the vault). 69 posted by the system so far.
 
 ### vault/20270101-1500-tt-hackcareerspage
 
@@ -148,7 +134,7 @@ managers often post on linkedin before the advert goes up.
 
 ## Pirate Wei
 
-**11 waiting** (11 from the vault). 28 posted by the system so far.
+**10 waiting** (10 from the vault). 29 posted by the system so far.
 
 ### vault/20261227-1100-tt-samfinalinterviewretry
 
@@ -160,20 +146,6 @@ managers often post on linkedin before the advert goes up.
 'do you have any questions for us?' sam had prepared one.
 
 #interviewtips #finalinterview #graduatejobs #storytime #jobsearch
-```
-
-</details>
-
-### vault/20261230-1100-tt-memefridayping
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-4:58pm. 'before you go, could you just'
-
-#fridayfeeling #corporatelife #officememes #workhumor #firstjob
 ```
 
 </details>
@@ -306,7 +278,7 @@ graduate role. 3 years experience. make it make sense.
 
 ## The Only Wei
 
-**11 waiting** (11 from the vault). 20 posted by the system so far.
+**10 waiting** (10 from the vault). 21 posted by the system so far.
 
 ### vault/20261227-1100-tt-buffetttree
 
@@ -318,20 +290,6 @@ graduate role. 3 years experience. make it make sense.
 the warren buffett line about trees that explains your whole career.
 
 #warrenbuffett #quotes #mindset #careeradvice #graduates
-```
-
-</details>
-
-### vault/20261230-1100-tt-bezosflexible
-
-<a href="vault/only/20261230-1100-tt-bezosflexible_1.jpg"><img src="vault/only/20261230-1100-tt-bezosflexible_1.jpg" width="110"></a> <a href="vault/only/20261230-1100-tt-bezosflexible_2.jpg"><img src="vault/only/20261230-1100-tt-bezosflexible_2.jpg" width="110"></a> <a href="vault/only/20261230-1100-tt-bezosflexible_3.jpg"><img src="vault/only/20261230-1100-tt-bezosflexible_3.jpg" width="110"></a> <a href="vault/only/20261230-1100-tt-bezosflexible_4.jpg"><img src="vault/only/20261230-1100-tt-bezosflexible_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-jeff bezos on being stubborn and flexible at the same time.
-
-#jeffbezos #quotes #mindset #careeradvice #graduates
 ```
 
 </details>
@@ -470,21 +428,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**12 waiting** (12 from the vault). 20 posted by the system so far.
-
-### vault/20261230-1900-tt-lastinterviewvidep1
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-dev applied for 212 jobs. one replied with an interview at midnight. (ep 1)
-
-#scarystories #officehorror #animation #story #corporatelife #horrorstory
-```
-
-</details>
+**11 waiting** (11 from the vault). 21 posted by the system so far.
 
 ### vault/20270101-1900-tt-lastinterviewvidep2
 
@@ -702,7 +646,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**13 waiting** (13 from the vault). 38 posted by the system so far.
+**12 waiting** (12 from the vault). 39 posted by the system so far.
 
 ### vault/20261227-1700-ig-sausagecasserole
 
@@ -740,20 +684,6 @@ Eggs, potatoes, an onion. The Spanish omelette is proof that cheap food can be t
 
 ```
 Instant noodles, but make it a meal. Four upgrades that cost almost nothing.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
-
-### vault/20261230-1700-ig-potatocakes
-
-<a href="vault/chef/20261230-1700-ig-potatocakes_1.jpg"><img src="vault/chef/20261230-1700-ig-potatocakes_1.jpg" width="110"></a> <a href="vault/chef/20261230-1700-ig-potatocakes_2.jpg"><img src="vault/chef/20261230-1700-ig-potatocakes_2.jpg" width="110"></a> <a href="vault/chef/20261230-1700-ig-potatocakes_3.jpg"><img src="vault/chef/20261230-1700-ig-potatocakes_3.jpg" width="110"></a> <a href="vault/chef/20261230-1700-ig-potatocakes_4.jpg"><img src="vault/chef/20261230-1700-ig-potatocakes_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Got leftover mash? Turn it into crispy cheese and onion potato cakes in 20 minutes.
 
 #studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
 ```
@@ -888,7 +818,7 @@ A warm chocolate cake in two minutes, made in a mug. Under 50p.
 
 ## Pathwei App
 
-**10 waiting** (10 from the vault). 8 posted by the system so far.
+**9 waiting** (9 from the vault). 9 posted by the system so far.
 
 ### vault/20261228-1500-ig-questionstoask
 
@@ -912,20 +842,6 @@ The last question of every interview is your chance to stand out. Three to have 
 
 ```
 Talking to a camera with no one on the other side is strange for everyone. Three things that make it easier.
-
-#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
-```
-
-</details>
-
-### vault/20261230-1500-ig-ghostedafterinterview
-
-<a href="vault/pathweiapp/20261230-1500-ig-ghostedafterinterview_1.jpg"><img src="vault/pathweiapp/20261230-1500-ig-ghostedafterinterview_1.jpg" width="110"></a> <a href="vault/pathweiapp/20261230-1500-ig-ghostedafterinterview_2.jpg"><img src="vault/pathweiapp/20261230-1500-ig-ghostedafterinterview_2.jpg" width="110"></a> <a href="vault/pathweiapp/20261230-1500-ig-ghostedafterinterview_3.jpg"><img src="vault/pathweiapp/20261230-1500-ig-ghostedafterinterview_3.jpg" width="110"></a> <a href="vault/pathweiapp/20261230-1500-ig-ghostedafterinterview_4.jpg"><img src="vault/pathweiapp/20261230-1500-ig-ghostedafterinterview_4.jpg" width="110"></a> <a href="vault/pathweiapp/20261230-1500-ig-ghostedafterinterview_5.jpg"><img src="vault/pathweiapp/20261230-1500-ig-ghostedafterinterview_5.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Silence after an interview is painful. Here's how long to wait and exactly what to send.
 
 #graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
 ```
@@ -1032,31 +948,7 @@ A phone screen is usually 15 to 30 minutes. Here's how to make it count.
 
 ## Mr Wei
 
-**16 waiting** (16 from the vault). 21 posted by the system so far.
-
-### vault/20261230-0845-li-inboxdetox
-
-<a href="vault/mrpathwei/20261230-0845-li-inboxdetox_1.jpg"><img src="vault/mrpathwei/20261230-0845-li-inboxdetox_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-I stopped checking my email for 48 hours.
-
-Here is everything I missed:
-A newsletter.
-A newsletter about the first newsletter.
-A survey asking how I found the application process for a job I was rejected from.
-
-I rated it 3 stars. It felt fair.
-
-I recommend the detox. On Earth you call it "a day off". I had to look it up.
-
-Regards,
-Mr Wei
-```
-
-</details>
+**15 waiting** (15 from the vault). 22 posted by the system so far.
 
 ### vault/20261230-1900-ig-recap2026
 
