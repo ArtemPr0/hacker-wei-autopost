@@ -948,30 +948,7 @@ A phone screen is usually 15 to 30 minutes. Here's how to make it count.
 
 ## Mr Wei
 
-**14 waiting** (14 from the vault). 23 posted by the system so far.
-
-### vault/20261231-0845-li-resolutions
-
-<a href="vault/mrpathwei/20261231-0845-li-resolutions_1.jpg"><img src="vault/mrpathwei/20261231-0845-li-resolutions_1.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-My job search resolutions for 2027:
-
-Apply to fewer roles, properly.
-Write a new cover letter for each one, not a new first line.
-Follow up once, politely, then move on.
-Stop calling myself "a passionate self-starter". I do not know what it means.
-Lie down on a rooftop when it gets too much.
-
-What is your one resolution for your career this year?
-
-Regards,
-Mr Wei
-```
-
-</details>
+**13 waiting** (13 from the vault). 24 posted by the system so far.
 
 ### vault/20270101-1900-ig-newyearsamebench
 
