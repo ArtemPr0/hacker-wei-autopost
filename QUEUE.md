@@ -4,21 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**9 waiting** (9 from the vault). 69 posted by the system so far.
-
-### vault/20270101-1500-tt-hackcareerspage
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-their careers page shows jobs before any job board does.
-
-#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
-```
-
-</details>
+**8 waiting** (8 from the vault). 70 posted by the system so far.
 
 ### vault/20270103-1500-tt-hackrecruiterfind
 
@@ -134,7 +120,7 @@ managers often post on linkedin before the advert goes up.
 
 ## Pirate Wei
 
-**10 waiting** (10 from the vault). 29 posted by the system so far.
+**9 waiting** (9 from the vault). 30 posted by the system so far.
 
 ### vault/20261227-1100-tt-samfinalinterviewretry
 
@@ -146,20 +132,6 @@ managers often post on linkedin before the advert goes up.
 'do you have any questions for us?' sam had prepared one.
 
 #interviewtips #finalinterview #graduatejobs #storytime #jobsearch
-```
-
-</details>
-
-### vault/20270101-1100-tt-samdayone
-
-<a href="vault/pirate/20270101-1100-tt-samdayone_1.jpg"><img src="vault/pirate/20270101-1100-tt-samdayone_1.jpg" width="110"></a> <a href="vault/pirate/20270101-1100-tt-samdayone_2.jpg"><img src="vault/pirate/20270101-1100-tt-samdayone_2.jpg" width="110"></a> <a href="vault/pirate/20270101-1100-tt-samdayone_3.jpg"><img src="vault/pirate/20270101-1100-tt-samdayone_3.jpg" width="110"></a> <a href="vault/pirate/20270101-1100-tt-samdayone_4.jpg"><img src="vault/pirate/20270101-1100-tt-samdayone_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-sam's first day. the welcome email had 14 attachments.
-
-#firstjob #graduatejobs #storytime #firstday #corporatelife
 ```
 
 </details>
@@ -278,7 +250,7 @@ graduate role. 3 years experience. make it make sense.
 
 ## The Only Wei
 
-**10 waiting** (10 from the vault). 21 posted by the system so far.
+**9 waiting** (9 from the vault). 22 posted by the system so far.
 
 ### vault/20261227-1100-tt-buffetttree
 
@@ -290,20 +262,6 @@ graduate role. 3 years experience. make it make sense.
 the warren buffett line about trees that explains your whole career.
 
 #warrenbuffett #quotes #mindset #careeradvice #graduates
-```
-
-</details>
-
-### vault/20270101-1100-tt-obamahardshipsvideo
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-had a hard year? michelle obama on what to do with it.
-
-#michelleobama #quotes #mindset #careeradvice #graduates
 ```
 
 </details>
@@ -428,21 +386,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**11 waiting** (11 from the vault). 21 posted by the system so far.
-
-### vault/20270101-1900-tt-lastinterviewvidep2
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-the panel asked about his weakness. 'perfectionism' was the wrong answer. (ep 2)
-
-#scarystories #officehorror #animation #story #corporatelife #horrorstory
-```
-
-</details>
+**10 waiting** (10 from the vault). 22 posted by the system so far.
 
 ### vault/20270103-1900-tt-lastinterviewvidep3
 
@@ -646,7 +590,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**12 waiting** (12 from the vault). 39 posted by the system so far.
+**11 waiting** (11 from the vault). 40 posted by the system so far.
 
 ### vault/20261227-1700-ig-sausagecasserole
 
@@ -684,20 +628,6 @@ Eggs, potatoes, an onion. The Spanish omelette is proof that cheap food can be t
 
 ```
 Instant noodles, but make it a meal. Four upgrades that cost almost nothing.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
-
-### vault/20270101-1700-ig-bananapancakes
-
-<a href="vault/chef/20270101-1700-ig-bananapancakes_1.jpg"><img src="vault/chef/20270101-1700-ig-bananapancakes_1.jpg" width="110"></a> <a href="vault/chef/20270101-1700-ig-bananapancakes_2.jpg"><img src="vault/chef/20270101-1700-ig-bananapancakes_2.jpg" width="110"></a> <a href="vault/chef/20270101-1700-ig-bananapancakes_3.jpg"><img src="vault/chef/20270101-1700-ig-bananapancakes_3.jpg" width="110"></a> <a href="vault/chef/20270101-1700-ig-bananapancakes_4.jpg"><img src="vault/chef/20270101-1700-ig-bananapancakes_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Three ingredients. Ten minutes. The pancakes that use up your brown bananas.
 
 #studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
 ```
@@ -818,7 +748,7 @@ A warm chocolate cake in two minutes, made in a mug. Under 50p.
 
 ## Pathwei App
 
-**9 waiting** (9 from the vault). 9 posted by the system so far.
+**8 waiting** (8 from the vault). 10 posted by the system so far.
 
 ### vault/20261228-1500-ig-questionstoask
 
@@ -842,20 +772,6 @@ The last question of every interview is your chance to stand out. Three to have 
 
 ```
 Talking to a camera with no one on the other side is strange for everyone. Three things that make it easier.
-
-#graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
-```
-
-</details>
-
-### vault/20270101-1500-ig-assessmentcentre
-
-<a href="vault/pathweiapp/20270101-1500-ig-assessmentcentre_1.jpg"><img src="vault/pathweiapp/20270101-1500-ig-assessmentcentre_1.jpg" width="110"></a> <a href="vault/pathweiapp/20270101-1500-ig-assessmentcentre_2.jpg"><img src="vault/pathweiapp/20270101-1500-ig-assessmentcentre_2.jpg" width="110"></a> <a href="vault/pathweiapp/20270101-1500-ig-assessmentcentre_3.jpg"><img src="vault/pathweiapp/20270101-1500-ig-assessmentcentre_3.jpg" width="110"></a> <a href="vault/pathweiapp/20270101-1500-ig-assessmentcentre_4.jpg"><img src="vault/pathweiapp/20270101-1500-ig-assessmentcentre_4.jpg" width="110"></a> <a href="vault/pathweiapp/20270101-1500-ig-assessmentcentre_5.jpg"><img src="vault/pathweiapp/20270101-1500-ig-assessmentcentre_5.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-Assessment centres feel like a test of everything. Here's what assessors are usually looking for.
 
 #graduatejobs #careeradvice #ukstudents #jobsearch #pathwei
 ```

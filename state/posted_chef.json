@@ -342,6 +342,15 @@
    "title": "Got leftover mash? Turn it into crispy cheese and onion potato cakes in 20 minutes.",
    "timed": true,
    "planned_at": "2026-12-30T17:00:00Z"
+  },
+  {
+   "post": "vault/20270101-1700-ig-bananapancakes",
+   "date": "2027-01-01",
+   "at": "2027-01-01T15:00:00Z",
+   "media_id": "sent (scheduled in Buffer for 2027-01-01T15:00:00.000Z, post 6b3675602d966fc1e3416f92)",
+   "title": "Three ingredients. Ten minutes. The pancakes that use up your brown bananas.",
+   "timed": true,
+   "planned_at": "2027-01-01T17:00:00Z"
   }
  ]
 }
