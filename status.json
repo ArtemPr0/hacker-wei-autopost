@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:31:55Z",
+ "updated": "2026-12-31T22:00:17Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -1536,28 +1536,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at 18:30 UTC today (best two windows plus one new time)",
-   "waiting": 13,
-   "vault_waiting": 13,
-   "posted": 24,
+   "waiting": 12,
+   "vault_waiting": 12,
+   "posted": 25,
    "manual": false,
    "off": false,
    "mirror": false,
    "next": [
-    {
-     "id": "vault/20270101-1900-ig-newyearsamebench",
-     "title": "new year. same bench. new applications",
-     "slides": 1,
-     "tags": {
-      "format": "photo",
-      "series": "Mr Wei in London",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20270101-1900-ig-newyearsamebench_1.jpg",
-     "at": "2027-01-01T19:00:00Z",
-     "platform": "instagram"
-    },
     {
      "id": "vault/20270104-1900-ig-groupexercise",
      "title": "group exercise. i said one thing in 40 minutes. it was good though",
@@ -1632,10 +1617,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20270107-0845-li-theysaidtheydcall_1.jpg",
      "at": "2027-01-07T08:45:00Z",
      "platform": "linkedin"
+    },
+    {
+     "id": "vault/20270108-1900-ig-firstrejection2027",
+     "title": "first rejection of 2027. personal best: 3 minutes",
+     "slides": 1,
+     "tags": {
+      "format": "photo",
+      "series": "Mr Wei in London",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20270108-1900-ig-firstrejection2027_1.jpg",
+     "at": "2027-01-08T19:00:00Z",
+     "platform": "instagram"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20270101-1900-ig-newyearsamebench",
+     "title": "new year. same bench. new applications",
+     "date": "2027-01-01",
+     "at": "2027-01-01T19:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20270101-1900-ig-newyearsamebench_1.jpg"
+    },
     {
      "id": "vault/20261231-0845-li-resolutions",
      "title": "My job search resolutions for 2027:",
@@ -1712,17 +1723,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261227-1900-ig-outuntiljanuary_1.jpg"
-    },
-    {
-     "id": "vault/20261217-0845-li-nobodyhiresindecember",
-     "title": "Everyone tells me nobody hires in December.",
-     "date": "2026-12-17",
-     "at": "2026-12-17T08:45:00Z",
-     "instagram": false,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/mrpathwei/20261217-0845-li-nobodyhiresindecember_1.jpg"
     }
    ],
    "connected": {
