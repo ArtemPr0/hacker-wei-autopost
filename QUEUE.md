@@ -4,21 +4,7 @@ Vault posts (added by hand) go first, then the AI-written queue. To stop a post,
 
 ## Hacker Wei
 
-**8 waiting** (8 from the vault). 70 posted by the system so far.
-
-### vault/20270103-1500-tt-hackrecruiterfind
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-a 2 line message can move you up the pile.
-
-#graduatejobs #jobsearchtips #jobsearch #careertips #ukjobs
-```
-
-</details>
+**7 waiting** (7 from the vault). 71 posted by the system so far.
 
 ### vault/20270104-1500-tt-hackcivilservice
 
@@ -120,7 +106,7 @@ managers often post on linkedin before the advert goes up.
 
 ## Pirate Wei
 
-**9 waiting** (9 from the vault). 30 posted by the system so far.
+**8 waiting** (8 from the vault). 31 posted by the system so far.
 
 ### vault/20261227-1100-tt-samfinalinterviewretry
 
@@ -132,20 +118,6 @@ managers often post on linkedin before the advert goes up.
 'do you have any questions for us?' sam had prepared one.
 
 #interviewtips #finalinterview #graduatejobs #storytime #jobsearch
-```
-
-</details>
-
-### vault/20270103-1100-tt-memerecruiterdm
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-'great exposure' is not a salary.
-
-#linkedin #jobsearch #recruiters #graduatejobs #workhumor
 ```
 
 </details>
@@ -250,7 +222,7 @@ graduate role. 3 years experience. make it make sense.
 
 ## The Only Wei
 
-**9 waiting** (9 from the vault). 22 posted by the system so far.
+**8 waiting** (8 from the vault). 23 posted by the system so far.
 
 ### vault/20261227-1100-tt-buffetttree
 
@@ -260,20 +232,6 @@ graduate role. 3 years experience. make it make sense.
 
 ```
 the warren buffett line about trees that explains your whole career.
-
-#warrenbuffett #quotes #mindset #careeradvice #graduates
-```
-
-</details>
-
-### vault/20270103-1100-tt-buffettsleep
-
-<a href="vault/only/20270103-1100-tt-buffettsleep_1.jpg"><img src="vault/only/20270103-1100-tt-buffettsleep_1.jpg" width="110"></a> <a href="vault/only/20270103-1100-tt-buffettsleep_2.jpg"><img src="vault/only/20270103-1100-tt-buffettsleep_2.jpg" width="110"></a> <a href="vault/only/20270103-1100-tt-buffettsleep_3.jpg"><img src="vault/only/20270103-1100-tt-buffettsleep_3.jpg" width="110"></a> <a href="vault/only/20270103-1100-tt-buffettsleep_4.jpg"><img src="vault/only/20270103-1100-tt-buffettsleep_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-even warren buffett won't trade his sleep for more money. remember that in january.
 
 #warrenbuffett #quotes #mindset #careeradvice #graduates
 ```
@@ -386,21 +344,7 @@ Nothing waiting.
 
 ## Wei Stories
 
-**10 waiting** (10 from the vault). 22 posted by the system so far.
-
-### vault/20270103-1900-tt-lastinterviewvidep3
-
-(video)
-
-<details><summary>Caption</summary>
-
-```
-dev told the truth about his weakness. a door opened. (ep 3)
-
-#scarystories #officehorror #animation #story #corporatelife #horrorstory
-```
-
-</details>
+**9 waiting** (9 from the vault). 23 posted by the system so far.
 
 ### vault/20270104-1900-tt-lastinterviewvidep4
 
@@ -590,7 +534,7 @@ recruiters every single week with a new rule
 
 ## Chef Wei
 
-**11 waiting** (11 from the vault). 40 posted by the system so far.
+**10 waiting** (10 from the vault). 41 posted by the system so far.
 
 ### vault/20261227-1700-ig-sausagecasserole
 
@@ -628,20 +572,6 @@ Eggs, potatoes, an onion. The Spanish omelette is proof that cheap food can be t
 
 ```
 Instant noodles, but make it a meal. Four upgrades that cost almost nothing.
-
-#studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
-```
-
-</details>
-
-### vault/20270103-1700-ig-blackbeanchilli
-
-<a href="vault/chef/20270103-1700-ig-blackbeanchilli_1.jpg"><img src="vault/chef/20270103-1700-ig-blackbeanchilli_1.jpg" width="110"></a> <a href="vault/chef/20270103-1700-ig-blackbeanchilli_2.jpg"><img src="vault/chef/20270103-1700-ig-blackbeanchilli_2.jpg" width="110"></a> <a href="vault/chef/20270103-1700-ig-blackbeanchilli_3.jpg"><img src="vault/chef/20270103-1700-ig-blackbeanchilli_3.jpg" width="110"></a> <a href="vault/chef/20270103-1700-ig-blackbeanchilli_4.jpg"><img src="vault/chef/20270103-1700-ig-blackbeanchilli_4.jpg" width="110"></a>
-
-<details><summary>Caption</summary>
-
-```
-No meat, no problem. Black bean chilli for three, under £1 a portion.
 
 #studentrecipes #cheapmeals #budgetmeals #easyrecipes #ukstudents
 ```

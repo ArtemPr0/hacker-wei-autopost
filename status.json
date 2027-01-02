@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:56:02Z",
+ "updated": "2027-01-02T15:35:28Z",
  "repo": "ArtemPr0/hacker-wei-autopost",
  "paused": false,
  "slots": "07:30, 12:30 and 18:30 UK time for AI posts; vault posts go at their own times",
@@ -24,28 +24,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 8,
-   "vault_waiting": 8,
-   "posted": 70,
+   "waiting": 7,
+   "vault_waiting": 7,
+   "posted": 71,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20270103-1500-tt-hackrecruiterfind",
-     "title": "a 2 line message can move you up the pile.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Job hacks",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2027-01-03T15:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20270104-1500-tt-hackcivilservice",
      "title": "decent pay, real training, and most grads ignore them.",
@@ -120,10 +105,36 @@
      "cover": null,
      "at": "2027-01-11T15:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270113-1500-tt-hacklever",
+     "title": "another hiring system nobody searches.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Job hacks",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-13T15:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20270103-1500-tt-hackrecruiterfind",
+     "title": "a 2 line message can move you up the pile.",
+     "date": "2027-01-03",
+     "at": "2027-01-03T09:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2027-01-03T09:00:00.000Z, post 6b39192b5871fb99d510d466)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20270101-1500-tt-hackcareerspage",
      "title": "their careers page shows jobs before any job board does.",
@@ -200,17 +211,6 @@
      "timed": true,
      "by_hand": false,
      "cover": null
-    },
-    {
-     "id": "vault/20261220-1500-tt-hackgooglealerts",
-     "title": "stop checking. let google check for you.",
-     "date": "2026-12-20",
-     "at": "2026-12-20T17:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-20T17:00:00.000Z, post 6b26cf2ccdca2b4c2a2f5389)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {
@@ -236,9 +236,9 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 9,
-   "vault_waiting": 9,
-   "posted": 30,
+   "waiting": 8,
+   "vault_waiting": 8,
+   "posted": 31,
    "manual": false,
    "off": false,
    "mirror": true,
@@ -256,21 +256,6 @@
      "vault": true,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261227-1100-tt-samfinalinterviewretry_1.jpg",
      "at": "2026-12-27T11:00:00Z",
-     "platform": "tiktok"
-    },
-    {
-     "id": "vault/20270103-1100-tt-memerecruiterdm",
-     "title": "'great exposure' is not a salary.",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "Work memes",
-      "hook": "pov"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2027-01-03T11:00:00Z",
      "platform": "tiktok"
     },
     {
@@ -332,10 +317,36 @@
      "cover": null,
      "at": "2027-01-10T11:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270111-1100-tt-memeonewayvideo",
+     "title": "30 seconds to explain my whole personality. fine.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Work memes",
+      "hook": "pov"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-11T11:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20270103-1100-tt-memerecruiterdm",
+     "title": "'great exposure' is not a salary.",
+     "date": "2027-01-03",
+     "at": "2027-01-03T09:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2027-01-03T09:00:00.000Z, post 6b39192c6f411e80c72188dc)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20270101-1100-tt-samdayone",
      "title": "sam's first day. the welcome email had 14 attachments.",
@@ -412,17 +423,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/pirate/20261221-1100-tt-samfinalinterview_1.jpg"
-    },
-    {
-     "id": "vault/20261220-1100-tt-memequickchat",
-     "title": "no agenda. friday. 4:45pm.",
-     "date": "2026-12-20",
-     "at": "2026-12-20T17:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-20T17:00:00.000Z, post 6b26cf2dc7a6e541bde08def)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
     }
    ],
    "connected": {
@@ -448,9 +448,9 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 9,
-   "vault_waiting": 9,
-   "posted": 22,
+   "waiting": 8,
+   "vault_waiting": 8,
+   "posted": 23,
    "manual": false,
    "off": false,
    "mirror": true,
@@ -468,21 +468,6 @@
      "vault": true,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261227-1100-tt-buffetttree_1.jpg",
      "at": "2026-12-27T11:00:00Z",
-     "platform": "tiktok"
-    },
-    {
-     "id": "vault/20270103-1100-tt-buffettsleep",
-     "title": "even warren buffett won't trade his sleep for more money. remember that in january.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Real quotes",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20270103-1100-tt-buffettsleep_1.jpg",
-     "at": "2027-01-03T11:00:00Z",
      "platform": "tiktok"
     },
     {
@@ -544,10 +529,36 @@
      "cover": null,
      "at": "2027-01-10T11:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270111-1100-tt-rhimesdreamsvideo",
+     "title": "the creator of grey's anatomy on dreams vs work.",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "Real quotes",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-11T11:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20270103-1100-tt-buffettsleep",
+     "title": "even warren buffett won't trade his sleep for more money. remember that in january.",
+     "date": "2027-01-03",
+     "at": "2027-01-03T09:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2027-01-03T09:00:00.000Z, post 6b39192e6f411e80c7218ae0)",
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20270103-1100-tt-buffettsleep_1.jpg"
+    },
     {
      "id": "vault/20270101-1100-tt-obamahardshipsvideo",
      "title": "had a hard year? michelle obama on what to do with it.",
@@ -624,17 +635,6 @@
      "timed": true,
      "by_hand": false,
      "cover": null
-    },
-    {
-     "id": "vault/20261220-1100-tt-buffettreputation",
-     "title": "the warren buffett line every graduate should read before their first day.",
-     "date": "2026-12-20",
-     "at": "2026-12-20T17:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-20T17:00:00.000Z, post 6b26cf2e8853afb10bdd2ef7)",
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/only/20261220-1100-tt-buffettreputation_1.jpg"
     }
    ],
    "connected": {
@@ -779,28 +779,13 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 10,
-   "vault_waiting": 10,
-   "posted": 22,
+   "waiting": 9,
+   "vault_waiting": 9,
+   "posted": 23,
    "manual": false,
    "off": false,
    "mirror": true,
    "next": [
-    {
-     "id": "vault/20270103-1900-tt-lastinterviewvidep3",
-     "title": "dev told the truth about his weakness. a door opened. (ep 3)",
-     "slides": 1,
-     "tags": {
-      "format": "video",
-      "series": "The Last Interview",
-      "hook": "statement"
-     },
-     "video": true,
-     "vault": true,
-     "cover": null,
-     "at": "2027-01-03T19:00:00Z",
-     "platform": "tiktok"
-    },
     {
      "id": "vault/20270104-1900-tt-lastinterviewvidep4",
      "title": "the waiting room was full of candidates. all of them were him. (ep 4)",
@@ -875,10 +860,36 @@
      "cover": null,
      "at": "2027-01-11T19:00:00Z",
      "platform": "tiktok"
+    },
+    {
+     "id": "vault/20270113-1900-tt-thereferencevidep1",
+     "title": "she gave them two references. they got three. (ep 1)",
+     "slides": 1,
+     "tags": {
+      "format": "video",
+      "series": "The Reference",
+      "hook": "statement"
+     },
+     "video": true,
+     "vault": true,
+     "cover": null,
+     "at": "2027-01-13T19:00:00Z",
+     "platform": "tiktok"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20270103-1900-tt-lastinterviewvidep3",
+     "title": "dev told the truth about his weakness. a door opened. (ep 3)",
+     "date": "2027-01-03",
+     "at": "2027-01-03T09:00:00Z",
+     "instagram": true,
+     "tiktok": "sent (scheduled in Buffer for 2027-01-03T09:00:00.000Z, post 6b39192f85d68a419cdb59b1)",
+     "timed": true,
+     "by_hand": false,
+     "cover": null
+    },
     {
      "id": "vault/20270101-1900-tt-lastinterviewvidep2",
      "title": "the panel asked about his weakness. 'perfectionism' was the wrong answer. (ep 2)",
@@ -952,17 +963,6 @@
      "at": "2026-12-21T19:00:00Z",
      "instagram": false,
      "tiktok": "sent (scheduled in Buffer for 2026-12-21T19:00:00.000Z, post 6b2858a30a2e7b2b42a08b3b)",
-     "timed": true,
-     "by_hand": false,
-     "cover": null
-    },
-    {
-     "id": "vault/20261220-1900-tt-probationvidep3",
-     "title": "maya used the kettle after 4pm. everyone stopped typing. (ep 3)",
-     "date": "2026-12-20",
-     "at": "2026-12-20T17:00:00Z",
-     "instagram": true,
-     "tiktok": "sent (scheduled in Buffer for 2026-12-20T17:00:00.000Z, post 6b26cf2fcdca2b4c2a2f54a1)",
      "timed": true,
      "by_hand": false,
      "cover": null
@@ -1115,9 +1115,9 @@
    "active": true,
    "paused": false,
    "schedule": "Up to 1 a day at  UTC today (best two windows plus one new time)",
-   "waiting": 11,
-   "vault_waiting": 11,
-   "posted": 40,
+   "waiting": 10,
+   "vault_waiting": 10,
+   "posted": 41,
    "manual": false,
    "off": false,
    "mirror": false,
@@ -1168,21 +1168,6 @@
      "platform": "instagram"
     },
     {
-     "id": "vault/20270103-1700-ig-blackbeanchilli",
-     "title": "No meat, no problem. Black bean chilli for three, under \u00a31 a portion.",
-     "slides": 4,
-     "tags": {
-      "format": "carousel",
-      "series": "Under \u00a31",
-      "hook": "statement"
-     },
-     "video": false,
-     "vault": true,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20270103-1700-ig-blackbeanchilli_1.jpg",
-     "at": "2027-01-03T17:00:00Z",
-     "platform": "instagram"
-    },
-    {
      "id": "vault/20270104-1700-ig-redlentildhal",
      "title": "The cheapest comfort food there is. Red lentil dhal for three, under \u00a31 a portion.",
      "slides": 4,
@@ -1211,10 +1196,36 @@
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20270106-1700-ig-tunamelt_1.jpg",
      "at": "2027-01-06T17:00:00Z",
      "platform": "instagram"
+    },
+    {
+     "id": "vault/20270108-1700-ig-eggspinachcurry",
+     "title": "Cheaper than any takeaway and ready in 25 minutes. Egg and spinach curry.",
+     "slides": 4,
+     "tags": {
+      "format": "carousel",
+      "series": "Under \u00a31",
+      "hook": "statement"
+     },
+     "video": false,
+     "vault": true,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20270108-1700-ig-eggspinachcurry_1.jpg",
+     "at": "2027-01-08T17:00:00Z",
+     "platform": "instagram"
     }
    ],
    "hand": [],
    "recent": [
+    {
+     "id": "vault/20270103-1700-ig-blackbeanchilli",
+     "title": "No meat, no problem. Black bean chilli for three, under \u00a31 a portion.",
+     "date": "2027-01-03",
+     "at": "2027-01-03T09:00:00Z",
+     "instagram": true,
+     "tiktok": null,
+     "timed": true,
+     "by_hand": false,
+     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20270103-1700-ig-blackbeanchilli_1.jpg"
+    },
     {
      "id": "vault/20270101-1700-ig-bananapancakes",
      "title": "Three ingredients. Ten minutes. The pancakes that use up your brown bananas.",
@@ -1291,17 +1302,6 @@
      "timed": true,
      "by_hand": false,
      "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261216-1700-ig-pestopeas_1.jpg"
-    },
-    {
-     "id": "vault/20261213-1700-ig-shakshuka",
-     "title": "Eggs, a tin of tomatoes and 20 minutes. This is the one-pan dinner that looks far fancier than it is.",
-     "date": "2026-12-13",
-     "at": "2026-12-13T19:00:00Z",
-     "instagram": true,
-     "tiktok": null,
-     "timed": true,
-     "by_hand": false,
-     "cover": "https://raw.githubusercontent.com/ArtemPr0/hacker-wei-autopost/main/vault/chef/20261213-1700-ig-shakshuka_1.jpg"
     }
    ],
    "connected": {

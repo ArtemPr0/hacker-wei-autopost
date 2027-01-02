@@ -219,6 +219,16 @@
    "timed": true,
    "tiktok": "sent (scheduled in Buffer for 2027-01-01T15:00:00.000Z, post 6b36755ebb0f54f22df0039a)",
    "planned_at": "2027-01-01T11:00:00Z"
+  },
+  {
+   "post": "vault/20270103-1100-tt-buffettsleep",
+   "date": "2027-01-03",
+   "at": "2027-01-03T09:00:00Z",
+   "media_id": "sent (scheduled in Buffer for 2027-01-03T09:00:00.000Z, post 6b39192e85d68a419cdb59a9)",
+   "title": "even warren buffett won't trade his sleep for more money. remember that in january.",
+   "timed": true,
+   "tiktok": "sent (scheduled in Buffer for 2027-01-03T09:00:00.000Z, post 6b39192e6f411e80c7218ae0)",
+   "planned_at": "2027-01-03T11:00:00Z"
   }
  ]
 }
